@@ -1,3 +1,9 @@
+## Pedido de 17/12/2026 (20:56 e 21:01) — WhatsApp Business
+- [ ] Ligar WhatsApp Business pelo fluxo Lovable: cartão de conexão recusado; aguarda o dono concluir a ligação.
+- [ ] Avisos com consentimento nas Definições e número próprio: conquistas, 3 dias sem estudo, resumo semanal e novidades importantes; máximo 2 por semana, sem noite/madrugada nem repetição.
+- [ ] Boas-vindas após ativação com número do suporte; aguarda conexão, número real de suporte e aprovação Meta do modelo. Respeitar horários e limite semanal também na boas-vindas.
+- [ ] Implementar receção persistente de mensagens/estados, reconciliação e recuperação; criar modelos Meta, tarefa autenticada e verificar envio/entrega após publicação autorizada.
+
 ## Pedido de 17/12/2026 (20:18) — computador e definições
 - [x] Visual próprio no computador, mantendo o telemóvel: menu lateral, Início em grade e painel de progresso.
 - [x] Aulas, Teacher Nano, jogos, diálogos e Definições adaptados ao computador; atalhos 1–4 e Enter.
