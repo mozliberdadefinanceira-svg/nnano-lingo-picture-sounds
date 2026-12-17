@@ -4,7 +4,7 @@ import type { Database } from "@/integrations/supabase/types";
 import type { NotificationDraft } from "@/lib/notifications";
 const send = vi.hoisted(() => vi.fn());
 vi.mock("@noble/curves/nist.js", () => ({ p256: { getPublicKey: () => new Uint8Array(65) } }));
-vi.mock("web-push", () => ({ default: { setVapidDetails: vi.fn(), sendNotification: send } }));
+vi.mock("@/lib/web-push.server", () => ({ sendWebPush: send }));
 import { deliverNotification } from "@/lib/notifications.server";
 const notice: NotificationDraft = { kind: "area_event", category: "account", dedupeKey: "test:notice", title: "Nova conta", body: "Conta criada", url: "/administracao", ttl: 3600, localDay: null };
 function fixture(logError: { code: string } | null = null) {

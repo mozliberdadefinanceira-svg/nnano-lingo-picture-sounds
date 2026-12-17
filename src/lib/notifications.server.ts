@@ -21,10 +21,10 @@ export function vapidPublicKey(): string {
   return Buffer.from(p256.getPublicKey(bytes, false)).toString("base64url");
 }
 
-async function sender() {
-  const webpush = (await import("web-push")).default;
-  webpush.setVapidDetails(process.env["VAPID_SUBJECT"] || "mailto:mozliberdadefinanceira@gmail.com", vapidPublicKey(), privateKey());
-  return webpush;
+/** Checked before a notice is logged, so a missing key never leaves a false "sent" record. */
+function pushOptions() {
+  vapidPublicKey();
+  return { subject: process.env["VAPID_SUBJECT"] || "mailto:mozliberdadefinanceira@gmail.com", privateKey: privateKey() };
 }
 
 async function preferences(admin: Admin, userId: string) {
@@ -41,7 +41,8 @@ export async function deliverNotification(admin: Admin, userId: string, item: No
   if (deviceError) throw new Error("Não foi possível consultar os aparelhos.");
   if (!devices?.length) return { status: "no-devices", delivered: 0, devices: 0 };
 
-  const webpush = await sender();
+  const options = pushOptions();
+  const { sendWebPush } = await import("./web-push.server");
   const { data: log, error: logError } = await admin.from("notification_log").insert({ user_id: userId, kind: item.kind, category: item.category, dedupe_key: item.dedupeKey, title: item.title, body: item.body, url: item.url, local_day: item.localDay }).select("id").maybeSingle();
   if (logError?.code === "23505") return { status: "duplicate", delivered: 0, devices: devices.length };
   if (logError || !log) throw new Error("Não foi possível registar a notificação.");
@@ -51,11 +52,12 @@ export async function deliverNotification(admin: Admin, userId: string, item: No
   let delivered = 0;
   for (const device of devices) {
     try {
-      await webpush.sendNotification({ endpoint: device.endpoint, keys: { p256dh: device.p256dh, auth: device.auth } }, payload, { TTL: Math.max(1, Math.floor(item.ttl)) });
+      await sendWebPush(device, payload, { ...options, ttl: Math.max(1, Math.floor(item.ttl)) });
       delivered += 1;
       await admin.from("push_subscriptions").update({ last_success_at: new Date().toISOString(), failed_count: 0 }).eq("id", device.id);
     } catch (error) {
       const status = typeof error === "object" && error && "statusCode" in error ? Number(error.statusCode) : 0;
+      console.error("Push delivery failed", status, error instanceof Error ? error.message : "unknown");
       if (status === 404 || status === 410) {
         await admin.from("push_subscriptions").delete().eq("id", device.id);
       } else {

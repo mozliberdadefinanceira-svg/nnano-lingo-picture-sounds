@@ -11,6 +11,10 @@ self.addEventListener("push", (event) => {
     icon: "/icon-192.png",
     badge: "/favicon.png",
     tag: typeof data.logId === "string" ? `nanolingo-${data.logId}` : "nanolingo",
+    // Each notice rings and vibrates like a normal message, also when the app is open.
+    renotify: true,
+    silent: false,
+    vibrate: [200, 100, 200],
     data: { url: path, logId: data.logId, signature: data.signature, kind: data.kind, category: data.category },
   }));
 });

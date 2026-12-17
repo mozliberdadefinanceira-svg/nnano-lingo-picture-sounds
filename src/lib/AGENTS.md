@@ -72,6 +72,7 @@
 - Render launch offers once in the signed-in root so onboarding and trial journeys share the same server-owned deadline.
 
 # Area notifications and onboarding
+- Web Push is sent by `web-push.server.ts` (Web Crypto + fetch); never add the Node `web-push` package, because it cannot load on the published Workers runtime.
 
 - Area notifications are recipient-owned Cloud rows; claim push deliveries in bounded, leased batches and acknowledge only actual delivery, so failures retry without duplicate pushes.
 - Notification read acknowledgements carry the inbox observation time, so later arrivals remain unseen; red badges use the exact unread count and disappear at zero.
