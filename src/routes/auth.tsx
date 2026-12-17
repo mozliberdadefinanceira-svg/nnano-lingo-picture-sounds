@@ -12,7 +12,6 @@ import { Label } from "@/components/ui/label";
 import { Cloud, Eye, EyeOff, LoaderCircle } from "lucide-react";
 import { Select, SelectContent, SelectItem, SelectTrigger } from "@/components/ui/select";
 import { signupCampaignMetadata } from "@/lib/campaign-attribution";
-import { cloudConnected, DEMO_ACCOUNT_ID } from "@/lib/cloud-status";
 
 export const Route = createFileRoute("/auth")({
   head: () => ({ meta: [
@@ -101,7 +100,6 @@ function AuthPage() {
     setError("");
     const result = authFormSchema.safeParse({ mode, method, country, name, contact, password, confirmPw });
     if (!result.success) return setError(result.error.issues.map((issue) => issue.message).join(" "));
-    if (!cloudConnected()) return setError("Demonstração: as contas ainda não estão ligadas neste projeto.");
     if (!navigator.onLine) return setError("Precisas de internet ou dados móveis para entrar pela primeira vez.");
     const login = method === "phone" ? phoneLogin(contact, c.dial) : contact.trim().toLowerCase();
     const fail = (message: string) => { entering = false; setBusy(false); setError(message); };
@@ -204,12 +202,6 @@ function AuthPage() {
         <Button type="submit" disabled={busy} className="h-10 w-full text-sm font-bold">{busy ? "Um momento…" : mode === "signup" ? "Criar conta" : "Entrar"}</Button>
       </form>
       {!error && !(refCode && mode === "signup") && !(confirmPw && confirmPw !== password) && <CloudSyncNote />}
-      {!cloudConnected() && (
-        <div role="note" className="mt-2 rounded-xl border border-border bg-secondary px-3 py-2 text-center">
-          <p className="text-[11px] font-semibold leading-tight text-secondary-foreground">Demonstração: criar conta e entrar ainda não estão ligados neste projeto. Nada do que escreveres aqui é guardado na nuvem.</p>
-          <Button type="button" variant="outline" className="mt-1.5 h-8 w-full text-xs font-bold" onClick={() => { activateLocalAccount(DEMO_ACCOUNT_ID); void nav({ to: "/boas-vindas", replace: true }); }}>Explorar sem conta (só neste aparelho)</Button>
-        </div>
-      )}
       <button type="button" onClick={switchMode} className="mt-2 h-7 shrink-0 text-center text-xs font-bold text-primary">
         {mode === "signup" ? "Já tenho conta · Entrar" : "Ainda não tenho conta · Criar conta"}
       </button>

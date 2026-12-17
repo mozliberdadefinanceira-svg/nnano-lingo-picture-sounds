@@ -90,4 +90,3 @@ use the editor.
 - Class journeys follow src/lib/AGENTS.md to prevent bypasses.
 - Lilas money moves only via security-definer RPCs; failed tutor replies never charge.
 - Free games use device-local `free-games.ts`, never the wallet.
-- Gate browser Cloud calls that run at startup on `cloudConnected()` (`src/lib/cloud-status.ts`) and keep `cloud-public.ts` for this project's own backend only, so the app opens before Cloud is connected and never talks to another project's data.

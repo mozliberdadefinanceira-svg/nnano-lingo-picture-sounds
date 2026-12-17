@@ -18,12 +18,11 @@ export default defineConfig({
     serverFns: { generateFunctionId: portableFunctionId },
   },
   vite: {
-    // Only bake the values in when this file carries them; otherwise the platform's own VITE_* values apply.
-    define: CLOUD_PUBLIC.backendUrl ? {
+    define: {
       "import.meta.env.VITE_SUPABASE_URL": JSON.stringify(CLOUD_PUBLIC.backendUrl),
       "import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY": JSON.stringify(CLOUD_PUBLIC.publishableKey),
       "import.meta.env.VITE_SUPABASE_PROJECT_ID": JSON.stringify(CLOUD_PUBLIC.backendId),
-    } : {},
+    },
     plugins: [
       liveVoiceDev(),
       VitePWA({

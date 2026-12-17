@@ -1,4 +1,3 @@
-import { cloudConnected } from "./cloud-status";
 import { useSyncExternalStore } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import type { Json } from "@/integrations/supabase/types";
@@ -111,7 +110,6 @@ export async function signedInUserId(): Promise<string | null> {
     const owner = localStorage.getItem("nanolingo:owner");
     if (owner) { activateLocalAccount(owner); return owner; }
   }
-  if (!cloudConnected()) return null;
   const { data } = await supabase.auth.getSession();
   if (!data.session) return null;
   if (typeof navigator !== "undefined" && !navigator.onLine) { activateLocalAccount(data.session.user.id); return data.session.user.id; }

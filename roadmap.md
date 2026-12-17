@@ -4,9 +4,12 @@
 - [x] Página de vendas, entrada (marcada como demonstração) e página do aluno abrem na pré-visualização.
 - [x] Testes do projeto original executados aqui: 1.197 passam, 7 ignorados, 1 falha.
 - [ ] Teste que falha (voice-plan: elogio em português espera a voz Francisca e recebe Sulafat); não toquei nessa regra — confirmar com o dono qual voz é a certa.
-- [ ] Ligar Lovable Cloud e aplicar as 28 migrações guardadas em `.lovable/migrate-external-project/sql` (aguarda o dono).
+- [x] Lovable Cloud ligado; as 33 alterações de base de dados do ZIP (0000–0032) aplicadas sem mudanças; tabelas e funções conferidas iguais às do original.
+- [x] Pastas privadas de comprovativos e imagens de pagamento criadas; entrada por e-mail/telemóvel ligada com confirmação automática; tarefa de notificações de 15 minutos criada; nova chave de notificações gerada.
+- [x] Configuração (CLOUD_PUBLIC) aponta para o servidor deste projeto; ficheiros de entrada repostos como no original (sem modo demonstração).
+- [ ] OPENAI_API_KEY: o dono tem de a colocar no campo seguro (Teacher, defesa oral, exame por voz, análise de comprovativos dependem dela).
+- [ ] Conta do dono como admin: criar a conta mozliberdadefinanceira@gmail.com na app e depois atribuir o papel.
 - [ ] Utilizadores e dados: dependem da exportação das tabelas e das contas do projeto original (aguarda o dono).
-- [ ] Depois do Cloud: pedir OPENAI_API_KEY pelo campo seguro, nova chave de notificações, tarefa de 15 minutos, conta do dono como admin.
 
 ## Classes 2–7 no modelo completo da Classe 1 — 17/12/2026
 - [x] Reutilizar a sala animada e dar explicação, exemplo e repetição sem microfone a todos os 742 itens.

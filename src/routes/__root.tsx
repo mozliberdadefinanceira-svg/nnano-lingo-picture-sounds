@@ -1,4 +1,3 @@
-import { cloudConnected } from "@/lib/cloud-status";
 import { primeSpeechOnFirstTap } from "@/lib/speech";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
@@ -172,8 +171,6 @@ function RootComponent() {
     return () => { clearTimeout(timer); window.removeEventListener("online", download); };
   }, [userId, mayPrepare, router, queryClient]);
   useEffect(() => {
-    // Without a connected backend there is no session to follow; the device account still works.
-    if (!cloudConnected()) return;
     const { data } = supabase.auth.onAuthStateChange((event, session) => {
       if (session?.user && (event === "INITIAL_SESSION" || event === "SIGNED_IN")) {
         if (localAccountId() !== session.user.id) { queryClient.clear(); activateLocalAccount(session.user.id); }
