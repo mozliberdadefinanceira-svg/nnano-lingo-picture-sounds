@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { ui } from "@/lib/classroom-ui";
 import { guide } from "@/lib/english-classroom";
 import { ArrowRight, Check, Mic, Volume2 } from "lucide-react";
 import { MicButton } from "@/components/Session";
@@ -93,32 +94,32 @@ export function FoundationSentenceBuilder({
   return (
     <section className="greetings-exercise flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto pb-2" data-foundation-sentences={combo.id}>
       <div className="text-center">
-        <p className="text-xs font-extrabold uppercase tracking-wide text-primary">Completar e formar frases</p>
-        <h2 className="mt-1 font-display text-xl font-bold">Frase {index + 1} de {combos.length}</h2>
+        <p className="text-xs font-extrabold uppercase tracking-wide text-primary">{ui("Completar e formar frases")}</p>
+        <h2 className="mt-1 font-display text-xl font-bold">{ui(`Frase ${index + 1} de ${combos.length}`)}</h2>
       </div>
       <div className="rounded-2xl bg-secondary p-4 text-center">
-        <p className="text-xs font-extrabold uppercase text-secondary-foreground/70">Significado</p>
+        <p className="text-xs font-extrabold uppercase text-secondary-foreground/70">{ui("Significado")}</p>
         <p className="mt-1 font-display text-xl font-bold text-secondary-foreground">{combo.pt}</p>
       </div>
       {stage === "intro" || stage === "build" ? (
         <SentenceOrder key={combo.id} sentence={combo.en} onSolved={() => setStage("listen")} />
       ) : (
         <div className="rounded-3xl border-2 border-primary/30 bg-card p-4 text-center">
-          <p className="text-xs font-bold uppercase text-primary">Frase completa</p>
+          <p className="text-xs font-bold uppercase text-primary">{ui("Frase completa")}</p>
           <p className="mt-2 break-words font-display text-2xl font-extrabold text-primary">{combo.en}</p>
           <Button type="button" variant="secondary" size="sm" className="mt-3" onClick={() => { setStage("listen"); setReplay((value) => value + 1); }}>
-            <Volume2 /> Ouvir a frase
+            <Volume2 /> {ui("Ouvir a frase")}
           </Button>
         </div>
       )}
-      {heard && <p className="text-center text-xs text-muted-foreground">Ouvi: “{heard}”</p>}
-      {feedback !== null && <p role="status" className="text-center font-bold text-success">{feedback ? <><Check className="inline" /> Muito bem!</> : "Vamos ouvir e tentar outra vez."}</p>}
-      {audioProblem && <Button type="button" variant="secondary" onClick={() => setReplay((value) => value + 1)}><Volume2 /> Tentar ouvir de novo</Button>}
+      {heard && <p className="text-center text-xs text-muted-foreground">{ui("Ouvi:")} “{heard}”</p>}
+      {feedback !== null && <p role="status" className="text-center font-bold text-success">{feedback ? <><Check className="inline" /> {ui("Muito bem!")}</> : ui("Vamos ouvir e tentar outra vez.")}</p>}
+      {audioProblem && <Button type="button" variant="secondary" onClick={() => setReplay((value) => value + 1)}><Volume2 /> {ui("Tentar ouvir de novo")}</Button>}
       {stage === "speak" && (
         <div className="mt-auto flex flex-col items-center gap-2">
-          <p className="text-center text-sm font-semibold"><Mic className="mr-1 inline h-4 w-4" /> Diz a frase completa em inglês</p>
+          <p className="text-center text-sm font-semibold"><Mic className="mr-1 inline h-4 w-4" /> {ui("Diz a frase completa em inglês")}</p>
           <MicButton key={`${combo.id}-${replay}`} lang="en-US" autoStart={automatic ? 1 : 0} onResult={answer} compact />
-          <button type="button" className="text-xs text-muted-foreground underline-offset-2 hover:underline" onClick={advance}>Agora não posso falar · continuar <ArrowRight className="inline h-3 w-3" /></button>
+          <button type="button" className="text-xs text-muted-foreground underline-offset-2 hover:underline" onClick={advance}>{ui("Agora não posso falar · continuar")} <ArrowRight className="inline h-3 w-3" /></button>
         </div>
       )}
     </section>

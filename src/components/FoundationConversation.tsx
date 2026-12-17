@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { ui } from "@/lib/classroom-ui";
 import { guide } from "@/lib/english-classroom";
 import { ArrowRight, Check, MessagesSquare, Mic, Volume2 } from "lucide-react";
 import { MicButton } from "@/components/Session";
@@ -117,37 +118,37 @@ export function FoundationConversation({
   return (
     <section className="greetings-exercise flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto pb-2" data-foundation-conversation={turn.id} data-conversation-stage={stage}>
       <div className="text-center">
-        <p className="text-xs font-extrabold uppercase tracking-wide text-primary"><MessagesSquare className="mr-1 inline h-4 w-4" /> Conversa simulada</p>
-        <h2 className="mt-1 font-display text-xl font-bold">Turno {index + 1} de {turns.length}</h2>
-        <p className="text-xs text-muted-foreground">{turn.topicId === topicId ? "Tema atual" : `Recordar o tema ${turn.topicId}`}</p>
+        <p className="text-xs font-extrabold uppercase tracking-wide text-primary"><MessagesSquare className="mr-1 inline h-4 w-4" /> {ui("Conversa simulada")}</p>
+        <h2 className="mt-1 font-display text-xl font-bold">{ui(`Turno ${index + 1} de ${turns.length}`)}</h2>
+        <p className="text-xs text-muted-foreground">{turn.topicId === topicId ? ui("Tema atual") : ui(`Recordar o tema ${turn.topicId}`)}</p>
       </div>
       <div className="rounded-3xl border-2 border-primary/30 bg-card p-4 text-center">
-        <p className="text-xs font-extrabold uppercase text-primary">A outra pessoa falou</p>
+        <p className="text-xs font-extrabold uppercase text-primary">{ui("A outra pessoa falou")}</p>
         <Button type="button" variant="secondary" className="mt-3" onClick={() => { setStage("listen"); setReplay((value) => value + 1); }}>
-          <Volume2 /> Ouvir outra vez
+          <Volume2 /> {ui("Ouvir outra vez")}
         </Button>
         {stage !== "listen" && <p className="mt-3 font-display text-xl font-bold">{turn.partnerEn}</p>}
       </div>
       {translationTurn ? (
-        <p className="text-center text-sm font-semibold">Diz em português o que ela disse.</p>
+        <p className="text-center text-sm font-semibold">{ui("Diz em português o que ela disse.")}</p>
       ) : stage !== "listen" ? (
         <div className="rounded-2xl bg-secondary p-3 text-center">
-          <p className="text-xs font-bold uppercase text-secondary-foreground/70">A tua resposta significa</p>
+          <p className="text-xs font-bold uppercase text-secondary-foreground/70">{ui("A tua resposta significa")}</p>
           <p className="mt-1 font-display text-lg font-bold text-secondary-foreground">{turn.replyPt}</p>
         </div>
       ) : null}
       {stage === "reply" && needsBuilding && !formed && <SentenceOrder sentence={turn.replyEn} onSolved={() => setFormed(true)} />}
       {stage === "reply" && (!needsBuilding || formed) && (
         <div className="flex justify-center">
-          <Button type="button" variant="ghost" size="sm" onClick={hearReply}><Volume2 /> Ouvir a resposta para treinar</Button>
+          <Button type="button" variant="ghost" size="sm" onClick={hearReply}><Volume2 /> {ui("Ouvir a resposta para treinar")}</Button>
         </div>
       )}
-      {heard && <p className="text-center text-xs text-muted-foreground">Ouvi: “{heard}”</p>}
-      {feedback !== null && <p role="status" className="text-center font-bold">{feedback ? <><Check className="inline text-success" /> Muito bem!</> : "Vamos tentar esta parte outra vez."}</p>}
-      {audioProblem && <Button type="button" variant="secondary" onClick={() => setReplay((value) => value + 1)}><Volume2 /> Tentar ouvir de novo</Button>}
+      {heard && <p className="text-center text-xs text-muted-foreground">{ui("Ouvi:")} “{heard}”</p>}
+      {feedback !== null && <p role="status" className="text-center font-bold">{feedback ? <><Check className="inline text-success" /> {ui("Muito bem!")}</> : ui("Vamos tentar esta parte outra vez.")}</p>}
+      {audioProblem && <Button type="button" variant="secondary" onClick={() => setReplay((value) => value + 1)}><Volume2 /> {ui("Tentar ouvir de novo")}</Button>}
       {(stage === "translate" || (stage === "reply" && replyAudioDone)) && (
         <div className="mt-auto flex flex-col items-center gap-2">
-          <p className="text-center text-sm font-semibold"><Mic className="mr-1 inline h-4 w-4" /> {stage === "translate" ? "Fala em português" : "Fala em inglês"}</p>
+          <p className="text-center text-sm font-semibold"><Mic className="mr-1 inline h-4 w-4" /> {stage === "translate" ? ui("Fala em português") : ui("Fala em inglês")}</p>
           <MicButton
             key={`${turn.id}-${stage}-${replay}-${formed}`}
             lang={stage === "translate" ? lang : "en-US"}
@@ -156,7 +157,7 @@ export function FoundationConversation({
             compact
           />
           <button type="button" className="text-xs text-muted-foreground underline-offset-2 hover:underline" onClick={() => stage === "translate" ? setStage("reply") : advance()}>
-            Agora não posso falar · continuar <ArrowRight className="inline h-3 w-3" />
+            {ui("Agora não posso falar · continuar")} <ArrowRight className="inline h-3 w-3" />
           </button>
         </div>
       )}

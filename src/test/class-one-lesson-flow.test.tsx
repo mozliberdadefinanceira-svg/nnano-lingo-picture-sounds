@@ -2,6 +2,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/re
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { ClassOneLesson } from "@/components/ClassOneLesson";
 import { classOneQuiz, classOneTopics } from "@/lib/class-one-lessons";
+import { LEVELS } from "@/lib/content";
 import * as speech from "@/lib/speech";
 
 // This test exercises scoring/recovery; the real 5/7-second clock has its own lifecycle tests.
@@ -149,4 +150,22 @@ describe("percurso completo da 1ª Classe", () => {
     })), { timeout: 8000 });
     expect(onFinish).toHaveBeenCalledTimes(1);
   }, 30000);
+});
+
+describe("textos fixos em inglês nas Classes 9–16", () => {
+  it.each([["9.1", "Start the lesson with sound", "Practice with help"], ["13.1", "Start the lesson with voice", "Guided practice"]])(
+    "shows the buttons of %s in English",
+    async (id, startLabel, practiceLabel) => {
+      const topic = LEVELS.flatMap((level) => level.topics).find((item) => item.id === id);
+      if (!topic) throw new Error(`Missing topic ${id}`);
+      render(<ClassOneLesson topic={topic} locale="mz" returning onFinish={vi.fn()} />);
+      fireEvent.click(screen.getByRole("button", { name: startLabel }));
+      await screen.findByText(practiceLabel, {}, { timeout: 8000 });
+      expect(await screen.findByText(/^Expression 1 of \d+$/)).toBeTruthy();
+      expect(screen.getByText("Speak in English")).toBeTruthy();
+      expect(screen.queryByText("Usar teclado")).toBeNull();
+      expect(screen.queryByText("Português")).toBeNull();
+    },
+    30000,
+  );
 });

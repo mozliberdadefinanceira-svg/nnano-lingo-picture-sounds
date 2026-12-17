@@ -1,4 +1,5 @@
 import { cancelSpeech } from "@/lib/speech";
+import { ui } from "@/lib/classroom-ui";
 import { guide } from "@/lib/english-classroom";
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeftRight, Check, Eye, Mic, Volume2, X } from "lucide-react";
@@ -150,38 +151,38 @@ export function GreetingsExercise({
       data-exercise-word={word.id}
     >
       <div className="greetings-exercise-heading">
-        <span><ArrowLeftRight aria-hidden="true" /> Exercício {direction === "en-pt" ? "1" : "2"} de 2</span>
-        <strong>{direction === "en-pt" ? "Inglês → Português" : "Português → Inglês"}</strong>
+        <span><ArrowLeftRight aria-hidden="true" /> {ui(`Exercício ${direction === "en-pt" ? "1" : "2"} de 2`)}</span>
+        <strong>{direction === "en-pt" ? ui("Inglês → Português") : ui("Português → Inglês")}</strong>
       </div>
-      <div className="greetings-exercise-progress" aria-label={`Expressão ${Math.min(index + 1, queue.length)} de ${queue.length}`}>
+      <div className="greetings-exercise-progress" aria-label={ui(`Expressão ${Math.min(index + 1, queue.length)} de ${queue.length}`)}>
         <span style={{ transform: `scaleX(${index / Math.max(queue.length, 1)})` }} />
       </div>
-      <p className="greetings-exercise-count">Expressão {Math.min(index + 1, queue.length)} de {queue.length}</p>
+      <p className="greetings-exercise-count">{ui(`Expressão ${Math.min(index + 1, queue.length)} de ${queue.length}`)}</p>
 
       <div className="greetings-exercise-card">
-        <p>{direction === "en-pt" ? "Ouve e diz o significado em português" : "Ouve e diz esta expressão em inglês"}</p>
+        <p>{direction === "en-pt" ? ui("Ouve e diz o significado em português") : ui("Ouve e diz esta expressão em inglês")}</p>
         <h2>{direction === "en-pt" ? word.en : ptOf(word, locale)}</h2>
         {direction === "en-pt" ? (
           <>
-            <small aria-label="Como se lê">🗣️ {pronunciationGuide(word.en)}</small>
+            <small aria-label={ui("Como se lê")}>🗣️ {pronunciationGuide(word.en)}</small>
             <Button type="button" variant="secondary" size="sm" onClick={() => setReplay((value) => value + 1)}>
-              <Volume2 /> Ouvir em inglês
+              <Volume2 /> {ui("Ouvir em inglês")}
             </Button>
           </>
         ) : (
           <>
           <Button type="button" variant="secondary" size="sm" onClick={() => setReplay((value) => value + 1)}>
-            <Volume2 /> Ouvir em português
+            <Volume2 /> {ui("Ouvir em português")}
           </Button>
           <Button type="button" variant="secondary" size="sm" onClick={help} aria-expanded={revealed}>
-            <Eye /> Ver e ouvir a resposta
+            <Eye /> {ui("Ver e ouvir a resposta")}
           </Button>
           </>
         )}
         {direction === "pt-en" && revealed && (
           <div className="greetings-exercise-answer" data-testid="greetings-answer-help">
             <strong>{word.en}</strong>
-            <small aria-label="Como se lê">🗣️ {pronunciationGuide(word.en)}</small>
+            <small aria-label={ui("Como se lê")}>🗣️ {pronunciationGuide(word.en)}</small>
           </div>
         )}
       </div>
@@ -190,11 +191,11 @@ export function GreetingsExercise({
         {feedback !== null && (
           <p role="status" data-correct={feedback}>
             {feedback ? <Check /> : <X />}
-            {feedback ? "Muito bem!" : "Esta expressão volta já a seguir."}
+            {feedback ? ui("Muito bem!") : ui("Esta expressão volta já a seguir.")}
           </p>
         )}
-        {heard && <small>Ouvi: “{heard}”</small>}
-        {audioProblem && <Button variant="secondary" size="sm" onClick={() => setReplay(value => value + 1)}><Volume2 />Tentar ouvir de novo</Button>}
+        {heard && <small>{ui("Ouvi:")} “{heard}”</small>}
+        {audioProblem && <Button variant="secondary" size="sm" onClick={() => setReplay(value => value + 1)}><Volume2 />{ui("Tentar ouvir de novo")}</Button>}
       </div>
 
       <div className="greetings-exercise-mic-zone">
@@ -206,7 +207,7 @@ export function GreetingsExercise({
           onClick={() => { setAutomatic((value) => !value); setAutoRequest(0); }}
         >
           <Mic className="h-4 w-4" />
-          {automatic ? "Microfone automático ligado" : "Ativar microfone automático"}
+          {automatic ? ui("Microfone automático ligado") : ui("Ativar microfone automático")}
         </Button>
         {feedback === null && (
           <MicButton
@@ -225,7 +226,7 @@ export function GreetingsExercise({
             onClick={() => { cancelSpeech(); advance(true); }}
             className="text-xs text-muted-foreground underline-offset-2 hover:underline"
           >
-            Agora não posso falar · continuar
+            {ui("Agora não posso falar · continuar")}
           </button>
         )}
       </div>

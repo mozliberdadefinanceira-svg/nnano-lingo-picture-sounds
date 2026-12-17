@@ -75,3 +75,18 @@ describe("língua da sala por nível (pedido do dono, 17/12/2026)", () => {
     }
   });
 });
+
+describe("fixed classroom texts", () => {
+  it("stay in Portuguese up to Class 8 and turn into English in B1 and B2", async () => {
+    const { ui, CLASSROOM_UI } = await import("@/lib/classroom-ui");
+    expect(ui("Usar teclado", "pt")).toBe("Usar teclado");
+    expect(ui("Usar teclado", "b1")).toBe("Use the keyboard");
+    expect(ui("Expressão 1 de 5", "b1")).toBe("Expression 1 of 5");
+    expect(ui("Provinha sem ajuda", "b1")).toBe("Quiz with no help");
+    expect(ui("Provinha sem ajuda", "b2")).toBe("Unaided quiz");
+    expect(ui("3 de 12", "b2")).toBe("3 of 12");
+    for (const [portuguese, english] of Object.entries(CLASSROOM_UI)) {
+      for (const text of typeof english === "string" ? [english] : english) expect(text, portuguese).not.toMatch(/[ãõçáéíóúâêô]/i);
+    }
+  });
+});

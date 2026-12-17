@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { ui } from "@/lib/classroom-ui";
 import { Timer } from 'lucide-react';
 import { repetitionCue } from '@/lib/repetition-clock';
 
@@ -28,9 +29,9 @@ export function ClassOneRepetition({ seconds, paused, onEnd }: { seconds: number
     }, 50);
     return () => clearInterval(id);
   }, [paused]);
-  return <div className="mt-3 flex items-center justify-center gap-4 rounded-lg border border-primary/25 bg-secondary px-4 py-3 text-secondary-foreground" role="timer" aria-label="Tempo para repetir sem microfone">
+  return <div className="mt-3 flex items-center justify-center gap-4 rounded-lg border border-primary/25 bg-secondary px-4 py-3 text-secondary-foreground" role="timer" aria-label={ui("Tempo para repetir sem microfone")}>
     <Timer className="h-8 w-8 text-primary" />
-    <div><p className="font-display text-lg font-bold">Agora é a tua vez</p><p className="text-sm">{paused ? 'Em pausa' : 'Repete em voz alta'}</p></div>
+    <div><p className="font-display text-lg font-bold">{ui("Agora é a tua vez")}</p><p className="text-sm">{paused ? ui("Em pausa") : ui("Repete em voz alta")}</p></div>
     <span className="w-14 text-center font-mono text-4xl font-extrabold tabular-nums">{remaining}</span>
   </div>;
 }

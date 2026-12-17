@@ -1,4 +1,5 @@
 import { WhyBox } from "@/components/WhyBox";
+import { ui } from "@/lib/classroom-ui";
 import { PhoneticDiagnosis } from "@/components/PhoneticDiagnosis";
 import { useEffect, useRef, useState } from "react";
 import { Mic, Volume2, Snail, HelpCircle, Check, X, Keyboard, ArrowRight, Star } from "lucide-react";
@@ -59,7 +60,7 @@ function LanguageCue({ lang, compact = false }: { lang: string; compact?: boolea
   return (
     <div role="status" className={`mic-language-cue ${english ? "ring-blue-500 border-blue-600" : "ring-green-500 border-green-600"} ${compact ? "flex items-center gap-2 rounded-2xl border-2 bg-accent px-3 py-1.5 text-accent-foreground ring-4 animate-pulse" : "flex items-center gap-3 rounded-3xl border-4 bg-accent px-6 py-3 text-accent-foreground ring-4 shadow-[var(--shadow-pop)] animate-pulse"}`}>
       <span className={compact ? "text-5xl leading-none drop-shadow-md" : "text-7xl leading-none drop-shadow-lg"} aria-hidden="true">{flag}</span>
-      <span className={compact ? "font-display text-sm font-extrabold uppercase tracking-wide" : "font-display text-xl font-extrabold uppercase tracking-wide"}>{english ? "Fale em Inglês" : "Fale em Português"}</span>
+      <span className={compact ? "font-display text-sm font-extrabold uppercase tracking-wide" : "font-display text-xl font-extrabold uppercase tracking-wide"}>{english ? ui("Fale em Inglês") : ui("Fale em Português")}</span>
       <Mic className={compact ? "h-4 w-4" : "h-5 w-5"} aria-hidden="true" />
     </div>
   );
@@ -133,15 +134,15 @@ function VoiceMicButton({ lang, onResult, disabled, answer, practice, autoStart 
     return () => { active = false; clearTimeout(delay); voice.abort(); };
   }, [autoStart, ready, kb, disabled, offline, supported, lang]);
   if (!ready)
-    return <div className={`flex flex-col items-center gap-3 ${className}`}><LanguageCue lang={lang} compact={compact} /><p className="rounded-2xl bg-muted px-5 py-3 text-sm font-semibold text-muted-foreground">A preparar o microfone…</p></div>;
+    return <div className={`flex flex-col items-center gap-3 ${className}`}><LanguageCue lang={lang} compact={compact} /><p className="rounded-2xl bg-muted px-5 py-3 text-sm font-semibold text-muted-foreground">{ui("A preparar o microfone…")}</p></div>;
   if (!supported || kb)
     return (
       <div className={`flex w-full flex-col items-center gap-3 ${className}`}>
         <LanguageCue lang={lang} compact={compact} />
         {answer && !writing ? <><KeyboardChoices answer={answer} english={!lang.toLowerCase().startsWith("pt")} disabled={disabled} onPick={(o) => onResult([o])} />
-          <button onClick={() => setWriting(true)} className="text-xs text-muted-foreground underline">Prefiro escrever</button></> : (
+          <button onClick={() => setWriting(true)} className="text-xs text-muted-foreground underline">{ui("Prefiro escrever")}</button></> : (
         <form className="flex w-full max-w-sm gap-2" onSubmit={(e) => { e.preventDefault(); if (typed.trim()) { onResult([typed.trim()]); setTyped(""); } }}>
-          <input autoFocus value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Escreve o que dirias…" aria-label="Resposta escrita"
+          <input autoFocus value={typed} onChange={(e) => setTyped(e.target.value)} placeholder={ui("Escreve o que dirias…")} aria-label={ui("Resposta escrita")}
             className="min-w-0 flex-1 rounded-2xl border-2 border-border bg-card px-4 py-3 text-lg outline-none focus:border-primary" />
           <button disabled={disabled} className="rounded-2xl bg-primary px-5 font-bold text-primary-foreground disabled:opacity-40">OK</button>
         </form>)}
@@ -159,13 +160,13 @@ function VoiceMicButton({ lang, onResult, disabled, answer, practice, autoStart 
           if (r.length) onResult(r);
         }}
         className={`grid ${compact ? "h-16 w-16" : "h-24 w-24"} place-items-center rounded-full text-primary-foreground shadow-[var(--shadow-pop)] transition active:scale-95 disabled:opacity-40 ${on ? "animate-pulse bg-accent" : "bg-primary"}`}
-        aria-label="Falar"
+        aria-label={ui("Falar")}
       >
         <Mic className={compact ? "h-7 w-7" : "h-11 w-11"} />
       </button>
-      <span role="status" className={compact ? "text-[11px] font-semibold text-muted-foreground" : "text-sm font-semibold text-muted-foreground"}>{disabled ? "A aguardar o áudio…" : on ? (voice.ready ? "🟢 Pode falar agora" : "🎙️ A abrir o microfone…") : "Toca no microfone e fala"}</span>
+      <span role="status" className={compact ? "text-[11px] font-semibold text-muted-foreground" : "text-sm font-semibold text-muted-foreground"}>{disabled ? ui("A aguardar o áudio…") : on ? (voice.ready ? ui("🟢 Pode falar agora") : ui("🎙️ A abrir o microfone…")) : ui("Toca no microfone e fala")}</span>
       <VoiceLive compact={compact} on={on} ready={voice.ready} speaking={voice.speaking} interim={voice.interim} message={voice.message} error={voice.error} answer={answer} practice={practice} onKeyboard={() => { keyboardPreferred = true; setKb(true); }} />
-      <button onClick={() => { keyboardPreferred = true; setKb(true); }} className={`flex items-center gap-1 ${compact ? "text-[10px]" : "text-xs"} text-muted-foreground underline`}><Keyboard className="h-3 w-3" />Usar teclado</button>
+      <button onClick={() => { keyboardPreferred = true; setKb(true); }} className={`flex items-center gap-1 ${compact ? "text-[10px]" : "text-xs"} text-muted-foreground underline`}><Keyboard className="h-3 w-3" />{ui("Usar teclado")}</button>
     </div>
   );
 }
@@ -173,8 +174,8 @@ function VoiceMicButton({ lang, onResult, disabled, answer, practice, autoStart 
 function AudioBtns({ text, lang, compact = false }: { text: string; lang: string; compact?: boolean }) {
   return (
     <div className={compact ? "flex justify-center gap-2" : "flex justify-center gap-3"}>
-      <Button variant="secondary" onClick={() => speak(text, { lang })} className={compact ? "h-9 rounded-full px-3.5 text-[13px] font-semibold" : "rounded-2xl font-semibold"}><Volume2 className={compact ? "h-4 w-4" : "h-5 w-5"} />Ouvir</Button>
-      <Button variant="secondary" onClick={() => speak(text, { slow: true, lang })} className={compact ? "h-9 rounded-full px-3.5 text-[13px] font-semibold" : "rounded-2xl font-semibold"}><Snail className={compact ? "h-4 w-4" : "h-5 w-5"} />Lento</Button>
+      <Button variant="secondary" onClick={() => speak(text, { lang })} className={compact ? "h-9 rounded-full px-3.5 text-[13px] font-semibold" : "rounded-2xl font-semibold"}><Volume2 className={compact ? "h-4 w-4" : "h-5 w-5"} />{ui("Ouvir")}</Button>
+      <Button variant="secondary" onClick={() => speak(text, { slow: true, lang })} className={compact ? "h-9 rounded-full px-3.5 text-[13px] font-semibold" : "rounded-2xl font-semibold"}><Snail className={compact ? "h-4 w-4" : "h-5 w-5"} />{ui("Lento")}</Button>
     </div>
   );
 }
@@ -226,7 +227,7 @@ function TapChoices({ step: s, loc, compact, known, onPick }: { step: Step; loc:
     <div className="flex w-full max-w-sm flex-col items-center gap-2">
       <p className="text-center text-sm font-semibold text-muted-foreground">{english ? "Escreve a expressão em inglês" : "Escreve a tradução em português"}</p>
       <form className="flex w-full gap-2" onSubmit={(event) => { event.preventDefault(); const value = typed.trim(); if (value) onPick(value.toLowerCase() === correct.toLowerCase(), value); }}>
-        <input autoFocus value={typed} onChange={(event) => setTyped(event.target.value)} aria-label="Resposta escrita" className="min-w-0 flex-1 rounded-2xl border-2 border-border bg-card px-4 py-3 outline-none focus:border-primary" />
+        <input autoFocus value={typed} onChange={(event) => setTyped(event.target.value)} aria-label={ui("Resposta escrita")} className="min-w-0 flex-1 rounded-2xl border-2 border-border bg-card px-4 py-3 outline-none focus:border-primary" />
         <button className="rounded-2xl bg-primary px-5 font-bold text-primary-foreground">OK</button>
       </form>
       <BackToMic onClick={() => update((q) => ({ ...q, noMic: false }))} />
@@ -249,7 +250,7 @@ function TapChoices({ step: s, loc, compact, known, onPick }: { step: Step; loc:
 }
 
 function BackToMic({ onClick }: { onClick: () => void }) {
-  return <button onClick={onClick} className="flex items-center gap-2 rounded-2xl border-2 border-primary bg-primary/10 px-5 py-3 font-bold text-primary active:scale-95"><Mic className="h-5 w-5" />Voltar para o microfone</button>;
+  return <button onClick={onClick} className="flex items-center gap-2 rounded-2xl border-2 border-primary bg-primary/10 px-5 py-3 font-bold text-primary active:scale-95"><Mic className="h-5 w-5" />{ui("Voltar para o microfone")}</button>;
 }
 
 /** Three tap options instead of free typing, which is hard on phones. */
@@ -260,7 +261,7 @@ function KeyboardChoices({ answer, english, disabled, onPick }: { answer: string
   });
   return (
     <div className="flex w-full max-w-sm flex-col gap-2">
-      <p className="text-center text-sm font-semibold text-muted-foreground">Toca na resposta certa</p>
+      <p className="text-center text-sm font-semibold text-muted-foreground">{ui("Toca na resposta certa")}</p>
       {options.map((o) => <button key={o} disabled={disabled} onClick={() => onPick(o)} className="rounded-2xl border-2 border-border bg-card p-3 text-lg font-semibold active:scale-95 disabled:opacity-40">{o}</button>)}
     </div>
   );
@@ -374,7 +375,7 @@ export function Session({ initial, allowHelp = true, requeue = true, timer, supp
         const shown = Date.now();
         let quick: ReturnType<typeof setTimeout> | undefined;
         const go = () => { quick = setTimeout(() => nextRef.current(), Math.max(0, 600 - (Date.now() - shown))); };
-        const stop = speakSequence([{ text: s.key % 2 ? "Correto!" : "Muito bem!", lang: speechLang("pt", loc) }], { onEnd: go, onError: go });
+        const stop = speakSequence([{ text: s.key % 2 ? "Correto!" : ui("Muito bem!"), lang: speechLang("pt", loc) }], { onEnd: go, onError: go });
         return () => { clearTimeout(quick); stop?.(); };
       }
       const started = Date.now();
@@ -539,7 +540,7 @@ export function Session({ initial, allowHelp = true, requeue = true, timer, supp
     sayEn: "Ouve e repete em inglês",
     sayPt: "Significado em português",
     listen: "Ouve e diz em português",
-    inverted: "Como se diz em inglês?",
+    inverted: ui("Como se diz em inglês?"),
   }[s.type];
 
   if (gated) return (
@@ -573,20 +574,20 @@ export function Session({ initial, allowHelp = true, requeue = true, timer, supp
 
       {!fb && s.type !== "sayEn" && <AudioInstruction compact={compact} auto={false} text={lessonInstruction(s.type, s.word, loc, automatic).map((part) => part.text).join(" ")} onPlay={() => handsFree ? instruction() : speakSequence(lessonInstruction(s.type, s.word, loc))} />}
       <p className={compact ? "shrink-0 text-center text-[11px] font-bold uppercase tracking-wide text-muted-foreground" : "text-center text-sm font-bold uppercase tracking-wider text-muted-foreground"}>{prompt}</p>
-      {s.type !== "sayEn" && <p aria-label="Como se lê" className="shrink-0 break-words text-center text-sm font-bold text-primary">🗣️ {pronunciationGuide(s.word.en)}</p>}
+      {s.type !== "sayEn" && <p aria-label={ui("Como se lê")} className="shrink-0 break-words text-center text-sm font-bold text-primary">🗣️ {pronunciationGuide(s.word.en)}</p>}
       <div className={compact ? "flex min-h-0 flex-1 flex-col items-center justify-center gap-2 text-center" : "flex min-h-0 flex-1 flex-col items-center justify-center gap-4 text-center"}>
         {s.type === "sayEn" && (
           <>
             {s.word.image || s.word.emoji ? <WordVisual word={s.word} size="small" /> : null}
             <div className="flex min-h-0 w-full flex-1 flex-col gap-2">
               <div className="size-container flex min-h-[7.5rem] flex-1 flex-col items-center justify-center gap-2 overflow-hidden rounded-3xl border-2 border-primary/30 bg-card px-4 py-3 text-center shadow-[var(--shadow-pop)]">
-                <span className="text-[11px] font-extrabold uppercase tracking-wide text-primary/70">Inglês</span>
+                <span className="text-[11px] font-extrabold uppercase tracking-wide text-primary/70">{ui("Inglês")}</span>
                 <h2 className={`break-words font-display font-extrabold leading-[0.95] tracking-tight text-primary ${heroSize(s.word.en)}`}>{s.word.en}</h2>
-                <p className={compact ? "mt-1 text-base font-bold text-muted-foreground" : "mt-2 text-xl font-bold text-muted-foreground"} aria-label="Como se lê">🗣️ {pronunciationGuide(s.word.en)}</p>
+                <p className={compact ? "mt-1 text-base font-bold text-muted-foreground" : "mt-2 text-xl font-bold text-muted-foreground"} aria-label={ui("Como se lê")}>🗣️ {pronunciationGuide(s.word.en)}</p>
                 <AudioBtns text={s.word.en} lang="en-US" compact={compact} />
               </div>
               <div className="size-container flex min-h-[7.5rem] flex-1 flex-col items-center justify-center gap-2 overflow-hidden rounded-3xl border-2 border-secondary bg-secondary px-4 py-3 text-center shadow-[var(--shadow-pop)]">
-                <span className="text-[11px] font-extrabold uppercase tracking-wide text-secondary-foreground/70">Português</span>
+                <span className="text-[11px] font-extrabold uppercase tracking-wide text-secondary-foreground/70">{ui("Português")}</span>
                 <h2 className={`break-words font-display font-extrabold leading-[0.95] tracking-tight text-secondary-foreground ${heroSize(pt)}`}>{pt}</h2>
                 <AudioBtns text={pt} lang={speechLang("pt", loc)} compact={compact} />
               </div>
@@ -614,7 +615,7 @@ export function Session({ initial, allowHelp = true, requeue = true, timer, supp
 
         {s.type === "listen" && (
           <div className="flex min-h-0 w-full flex-1 flex-col items-center justify-center gap-2">
-            <button onClick={() => speakThreeSpeeds(s.word.en)} className={compact ? "grid h-16 w-16 place-items-center rounded-2xl border border-primary/20 bg-card shadow-sm" : "grid h-28 w-28 place-items-center rounded-3xl border-2 border-primary/20 bg-card shadow-[var(--shadow-pop)]"} aria-label="Ouvir expressão em inglês"><Volume2 className={compact ? "h-8 w-8 text-primary" : "h-12 w-12 text-primary"} /></button>
+            <button onClick={() => speakThreeSpeeds(s.word.en)} className={compact ? "grid h-16 w-16 place-items-center rounded-2xl border border-primary/20 bg-card shadow-sm" : "grid h-28 w-28 place-items-center rounded-3xl border-2 border-primary/20 bg-card shadow-[var(--shadow-pop)]"} aria-label={ui("Ouvir expressão em inglês")}><Volume2 className={compact ? "h-8 w-8 text-primary" : "h-12 w-12 text-primary"} /></button>
             <button onClick={() => speak(s.word.en, { slow: true })} className="flex items-center gap-1 text-sm text-muted-foreground"><Snail className="h-4 w-4" />Mais lento</button>
           </div>
         )}
@@ -649,7 +650,7 @@ export function Session({ initial, allowHelp = true, requeue = true, timer, supp
 
       <div className={compact ? "flex shrink-0 flex-col items-center gap-1 pb-0" : `${handsFree ? "mt-4" : "mt-2"} flex flex-col items-center gap-4 pb-4`}>
         {handsFree && <div className={compact ? "flex w-full flex-wrap items-center justify-between gap-1 border-t border-border pt-1.5" : "flex w-full flex-wrap items-center justify-between gap-2 border-t border-border pt-3"}>
-          <Button variant="ghost" size="sm" aria-pressed={automatic} className={compact ? "h-7 px-2 text-[11px]" : undefined} onClick={() => { setAutomatic(!automatic); setAutoStep(null); setListening(false); }}><Mic className="h-4 w-4" />{automatic ? "Microfone automático ligado" : "Ativar microfone automático"}</Button>
+          <Button variant="ghost" size="sm" aria-pressed={automatic} className={compact ? "h-7 px-2 text-[11px]" : undefined} onClick={() => { setAutomatic(!automatic); setAutoStep(null); setListening(false); }}><Mic className="h-4 w-4" />{automatic ? ui("Microfone automático ligado") : ui("Ativar microfone automático")}</Button>
           {audioProblem && <Button variant="secondary" size="sm" onClick={() => { unlockHandsFree(false); instruction(); }}><Volume2 className="h-4 w-4" />Ativar áudio e tentar</Button>}
           {audioProblem && <p role="alert" className={compact ? "w-full text-[11px] leading-tight text-muted-foreground" : "w-full text-sm text-muted-foreground"}>O áudio ou o microfone não arrancou. Toca para tentar de novo ou permite o microfone no navegador.</p>}
         </div>}
@@ -672,7 +673,7 @@ export function Session({ initial, allowHelp = true, requeue = true, timer, supp
                 {fb.ok ? <Check className={compact ? "h-5 w-5" : "h-6 w-6"} /> : <X className={compact ? "h-5 w-5" : "h-6 w-6"} />}
               </span>
               <div className="text-left">
-                <p className={compact ? "font-display text-lg font-bold" : "font-display text-2xl font-bold"}>{fb.ok ? "Muito bem!" : isTeaching ? "Quase lá!" : "Agora já sabes! 💜"}</p>
+                <p className={compact ? "font-display text-lg font-bold" : "font-display text-2xl font-bold"}>{fb.ok ? ui("Muito bem!") : isTeaching ? "Quase lá!" : "Agora já sabes! 💜"}</p>
                  <p className={compact ? "text-[11px] text-muted-foreground" : "text-sm text-muted-foreground"}>{fb.ok ? "Resposta confirmada" : (s.type === "sayEn" || s.type === "sayPt") ? almost(i) : "Errar faz parte. Esta volta já já para treinares."}</p>
               </div>
             </div>
@@ -694,7 +695,7 @@ export function Session({ initial, allowHelp = true, requeue = true, timer, supp
               </div>
             ))}
             {!fb.ok && <Button onClick={next} className={compact ? "mt-1.5 h-9 w-full whitespace-normal py-2 text-xs font-bold" : "mt-4 h-auto w-full whitespace-normal py-3 font-bold"}>
-              {topicExam || !requeue ? "Continuar" : "Tentar de novo"}<ArrowRight className="h-5 w-5" />
+              {topicExam || !requeue ? ui("Continuar") : "Tentar de novo"}<ArrowRight className="h-5 w-5" />
             </Button>}
           </div>
         ) : (

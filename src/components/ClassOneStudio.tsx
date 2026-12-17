@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { ui } from "@/lib/classroom-ui";
 import { Captions, CaptionsOff, Pause, Play, RotateCcw, SlidersHorizontal } from "lucide-react";
 import { ClassOneStudioScene } from "@/components/ClassOneStudioScene";
 import { Button } from "@/components/ui/button";
@@ -69,13 +70,13 @@ export function ClassOneStudio({
   })();
   const englishWords = new Set(parts.filter(part => part.lang.startsWith("en")).flatMap(part => part.text.toLowerCase().replace(/[^a-z' ]/g, "").split(/\s+/)).filter(Boolean));
   return (
-    <section className="class-one-studio" aria-label={`Estúdio da aula: ${title}`} data-studio-topic={topicId}>
+    <section className="class-one-studio" aria-label={ui(`Estúdio da aula: ${title}`)} data-studio-topic={topicId}>
       <div className="studio-heading">
         <div>
           <p className="morning-eyebrow">{eyebrow}</p>
           <h2>{title}</h2>
         </div>
-        <span className="studio-live"><i aria-hidden="true" />{paused ? "Em pausa" : "Aula em estúdio"}</span>
+        <span className="studio-live"><i aria-hidden="true" />{paused ? ui("Em pausa") : ui("Aula em estúdio")}</span>
       </div>
       <div className="morning-stage studio-stage" data-speaking={!paused}>
         <ClassOneStudioScene
@@ -91,7 +92,7 @@ export function ClassOneStudio({
         <div className="morning-vignette" aria-hidden="true" />
         {highlight && (
           <div key={highlight.en} className="studio-highlight" data-testid="class-one-highlight">
-            <p className="studio-highlight-flag">🇺🇸 inglês</p>
+            <p className="studio-highlight-flag">{ui("🇺🇸 inglês")}</p>
             <p className="studio-highlight-en">{highlight.en}</p>
             {highlight.pt && <p className="studio-highlight-pt">= {highlight.pt}</p>}
           </div>
@@ -112,21 +113,21 @@ export function ClassOneStudio({
             ))}
           </p>
         )}
-        {paused && <div className="studio-paused-badge"><Pause size={15} /> Explicação em pausa</div>}
+        {paused && <div className="studio-paused-badge"><Pause size={15} /> {ui("Explicação em pausa")}</div>}
       </div>
       <div className="morning-controls studio-controls">
-        <Button type="button" variant="ghost" size="icon" onClick={onTogglePause} aria-label={paused ? "Continuar explicação" : "Pausar explicação"} title={paused ? "Continuar" : "Pausar"}>
+        <Button type="button" variant="ghost" size="icon" onClick={onTogglePause} aria-label={paused ? ui("Continuar explicação") : ui("Pausar explicação")} title={paused ? ui("Continuar") : ui("Pausar")}>
           {paused ? <Play /> : <Pause />}
         </Button>
-        <Button type="button" variant="ghost" size="icon" onClick={onReplay} aria-label="Ouvir explicação de novo" title="Ouvir de novo"><RotateCcw /></Button>
+        <Button type="button" variant="ghost" size="icon" onClick={onReplay} aria-label={ui("Ouvir explicação de novo")} title={ui("Ouvir de novo")}><RotateCcw /></Button>
         {showProgress && (
-          <div className="studio-progress-track" role="progressbar" aria-label="Progresso da explicação" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(frame.progress * 100)}>
+          <div className="studio-progress-track" role="progressbar" aria-label={ui("Progresso da explicação")} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(frame.progress * 100)}>
             <span style={{ transform: `scaleX(${frame.progress})` }} />
           </div>
         )}
         <span className="studio-beat">{Math.min(frame.beat + 1, parts.length)} / {parts.length}</span>
-        <Button type="button" variant="ghost" size="icon" aria-pressed={showProgress} onClick={onToggleProgress} aria-label={showProgress ? "Ocultar barra de progresso" : "Mostrar barra de progresso"} title="Barra de progresso"><SlidersHorizontal /></Button>
-        <Button type="button" variant="ghost" size="icon" aria-pressed={subtitles} onClick={onToggleSubtitles} aria-label={subtitles ? "Desligar legenda" : "Ligar legenda"} title={subtitles ? "Desligar legenda" : "Ligar legenda"}>
+        <Button type="button" variant="ghost" size="icon" aria-pressed={showProgress} onClick={onToggleProgress} aria-label={showProgress ? ui("Ocultar barra de progresso") : ui("Mostrar barra de progresso")} title={ui("Barra de progresso")}><SlidersHorizontal /></Button>
+        <Button type="button" variant="ghost" size="icon" aria-pressed={subtitles} onClick={onToggleSubtitles} aria-label={subtitles ? ui("Desligar legenda") : ui("Ligar legenda")} title={subtitles ? ui("Desligar legenda") : ui("Ligar legenda")}>
           {subtitles ? <Captions /> : <CaptionsOff />}
         </Button>
       </div>

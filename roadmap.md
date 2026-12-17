@@ -4,8 +4,8 @@
 - [x] Classes 13–16 (B2): mesma ordem; explicação, instruções e elogios em inglês do dia a dia; do português fica o significado.
 - [x] Falas: 7.652 linhas reaproveitadas; 633 falas novas em inglês gravadas em Sulafat (17 ficheiros english-classroom-sulafat-*), conferidas por transcrição; inclui "Of course" (10.3), que só tinha voz antiga.
 - [x] Verificado no navegador com voz: explicação completa das aulas 8.1, 9.1 e 13.1 até à prática guiada, sem falhas de áudio. Suite: 1.210 testes passam, 7 ignorados.
-- [ ] Não verificado no navegador: prática, traduções, frases, provinha e conversa das Classes 8–16 até ao fim (só os testes automáticos as cobrem).
-- [ ] Textos fixos dos botões e das etiquetas dos exercícios continuam em português no B1/B2 (ex.: "Usar teclado", "Expressão 1 de 5"); dizer se também devem passar a inglês.
+- [ ] Prática, traduções, frases, provinha e conversa das Classes 8–16 até ao fim: o dono testa ele próprio na app (pediu para não gastar créditos nisso, 17/12 18:45).
+- [x] Textos fixos dos botões e das etiquetas das Classes 9–16 em inglês (17/12, 18:43): B1 simples, B2 do dia a dia; lista em src/lib/classroom-ui.ts. Classes 1–8 continuam em português.
 - [ ] Conta de teste agent-b1-1797524449@example.com ficou criada (sem privilégios); apagar se o dono pedir.
 
 ## Correções pedidas em 17/12/2026 (12:35 e 12:39)

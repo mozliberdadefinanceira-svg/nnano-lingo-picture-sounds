@@ -1,4 +1,5 @@
 import { PassageWords, lessonPassageExamples } from "@/components/PassageWords";
+import { ui } from "@/lib/classroom-ui";
 import { useGreetingsAutoMic } from "@/lib/greetings-auto-mic";
 import { setVoiceScope } from "@/lib/voice-audio";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -356,22 +357,22 @@ export function ClassOneLesson({
 
   const phaseLabel =
     phase === "opening"
-      ? "Apresentação"
+      ? ui("Apresentação")
       : phase === "teach" || phase === "repeat"
-        ? "Explicação da professora"
+        ? ui("Explicação da professora")
         : phase === "practice"
-          ? "Prática guiada"
+          ? ui("Prática guiada")
           : phase === "exercise"
-            ? "Exercício de tradução"
+            ? ui("Exercício de tradução")
           : phase === "sentences"
-            ? "Completar e formar frases"
+            ? ui("Completar e formar frases")
           : phase === "conversation" || phase === "conversationIntro"
-            ? "Conversa simulada"
+            ? ui("Conversa simulada")
           : phase === "quiz"
-            ? "Provinha"
+            ? ui("Provinha")
             : phase === "complete"
-              ? "Tema conquistado"
-              : "Preparar a provinha";
+              ? ui("Tema conquistado")
+              : ui("Preparar a provinha");
 
   return (
     <div
@@ -381,7 +382,7 @@ export function ClassOneLesson({
     >
       <div className="mb-3 flex items-center justify-between gap-2">
         <span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-extrabold text-primary">
-          {language === "b2" ? ENGLISH_PHASE_LABELS[phaseLabel] ?? phaseLabel : phaseLabel}
+          {ui(phaseLabel)}
         </span>
       </div>
 
@@ -410,15 +411,15 @@ export function ClassOneLesson({
             className="mx-auto mt-4 h-auto w-full max-w-sm rounded-2xl py-4 font-display text-lg font-bold"
           >
             <Volume2 className="h-6 w-6" />
-            {language === "b2" ? "Start the lesson with voice" : "Começar aula com voz"}
+            {ui("Começar aula com voz")}
           </Button>
         </div>
       ) : phase === "break" ? (
         <section className="flex flex-1 flex-col items-center justify-center gap-4 text-center">
           <Mentor crop="avatar" emotion="support" />
-          <h2 className="font-display text-2xl font-bold">Um pequeno bloco de cada vez</h2>
-          <p className="max-w-sm">Já aprendeste mais três itens. Respira um pouco e continua quando estiveres pronto. Nenhuma palavra do tema fica para trás.</p>
-          <Button size="lg" onClick={() => setPhase("teach")}>Continuar o próximo bloco</Button>
+          <h2 className="font-display text-2xl font-bold">{ui("Um pequeno bloco de cada vez")}</h2>
+          <p className="max-w-sm">{ui("Já aprendeste mais três itens. Respira um pouco e continua quando estiveres pronto. Nenhuma palavra do tema fica para trás.")}</p>
+          <Button size="lg" onClick={() => setPhase("teach")}>{ui("Continuar o próximo bloco")}</Button>
         </section>
       ) : phase === "opening" ? (
         <div className="flex min-h-0 flex-1 flex-col overflow-y-auto pb-3">
@@ -462,7 +463,7 @@ export function ClassOneLesson({
             <div className="studio-reference">
               <strong>{visibleReference.en}</strong>
               <p>{visibleReference.pt}</p>
-              <small aria-label="Como se lê">🗣️ {block.repeat?.reading ?? pronunciationGuide(visibleReference.en)}</small>
+              <small aria-label={ui("Como se lê")}>🗣️ {block.repeat?.reading ?? pronunciationGuide(visibleReference.en)}</small>
             </div>
           )}
           <PassageWords
@@ -472,7 +473,7 @@ export function ClassOneLesson({
             onInspect={() => { passageInterrupted.current = true; cancelSpeech(); setPaused(true); }}
           />
           <details className="studio-transcript">
-            <summary>Ler a explicação completa</summary>
+            <summary>{ui("Ler a explicação completa")}</summary>
             <div>
               {block.parts.map((part, index) => (
                 <p key={`${part.text}-${index}`}>{part.text}</p>
@@ -481,7 +482,7 @@ export function ClassOneLesson({
           </details>
           <div className="mt-2 flex items-center justify-center gap-2 text-xs font-semibold text-muted-foreground">
             <BookOpen className="h-4 w-4" />
-            {phase === "repeat" ? "Sem microfone e sem avaliação." : "Ouve a explicação. Quando aparecer o relógio, repete sozinho."}
+            {phase === "repeat" ? ui("Sem microfone e sem avaliação.") : ui("Ouve a explicação. Quando aparecer o relógio, repete sozinho.")}
           </div>
           <AudioProblem visible={audioProblem} onRetry={() => setReplay((value) => value + 1)} />
         </div>
@@ -497,14 +498,14 @@ export function ClassOneLesson({
             />
           </div>
           <p className="text-center text-xs font-bold text-muted-foreground">
-            Expressão {practiceIndex + 1} de {practiceWords.length}
+            {ui(`Expressão ${practiceIndex + 1} de ${practiceWords.length}`)}
           </p>
           <div className={`rounded-3xl border-2 border-primary/30 bg-card p-5 text-center shadow-[var(--shadow-pop)] ${enhanced ? "greetings-practice-card" : ""}`}>
-            <p className="text-xs font-extrabold uppercase tracking-wide text-primary">Inglês</p>
+            <p className="text-xs font-extrabold uppercase tracking-wide text-primary">{ui("Inglês")}</p>
             <h2 className="mt-1 break-words font-display text-4xl font-extrabold text-primary">
               {word.en}
             </h2>
-            <p className="mt-2 text-base font-bold text-primary" aria-label="Como se lê">
+            <p className="mt-2 text-base font-bold text-primary" aria-label={ui("Como se lê")}>
               🗣️ {pronunciationGuide(word.en)}
             </p>
             <Button
@@ -514,12 +515,12 @@ export function ClassOneLesson({
               onClick={() => setReplay((value) => value + 1)}
             >
               <Volume2 className="h-5 w-5" />
-              Ouvir
+              {ui("Ouvir")}
             </Button>
           </div>
           <div className={`rounded-2xl bg-secondary p-4 text-center ${enhanced ? "greetings-practice-translation" : ""}`}>
             <p className="text-xs font-extrabold uppercase tracking-wide text-secondary-foreground/70">
-              Português
+              {ui("Português")}
             </p>
             <p className="mt-1 font-display text-2xl font-bold text-secondary-foreground">
               {ptOf(word, locale)}
@@ -531,10 +532,10 @@ export function ClassOneLesson({
               className={`rounded-2xl px-4 py-3 text-center font-bold ${practiceFeedback ? "bg-success/10 text-success" : "bg-accent/15 text-accent-foreground"}`}
             >
               {practiceFeedback ? <Check className="mr-2 inline h-5 w-5" /> : null}
-              {practiceFeedback ? "Muito bem!" : "Vamos ouvir e tentar outra vez."}
+              {practiceFeedback ? ui("Muito bem!") : ui("Vamos ouvir e tentar outra vez.")}
             </div>
           )}
-          {heard && <p className="text-center text-xs text-muted-foreground">Ouvi: “{heard}”</p>}
+          {heard && <p className="text-center text-xs text-muted-foreground">{ui("Ouvi:")} “{heard}”</p>}
           <div className={`mt-auto flex flex-col items-center gap-2 ${enhanced ? "greetings-practice-mic-zone" : ""}`}>
             <Button
               type="button"
@@ -547,7 +548,7 @@ export function ClassOneLesson({
               }}
             >
               <Mic className="h-4 w-4" />
-              {automatic ? "Microfone automático ligado" : "Ativar microfone automático"}
+              {automatic ? ui("Microfone automático ligado") : ui("Ativar microfone automático")}
             </Button>
             {practiceFeedback === null && (
               <MicButton
@@ -566,7 +567,7 @@ export function ClassOneLesson({
                 onClick={skipPractice}
                 className="text-xs text-muted-foreground underline-offset-2 hover:underline"
               >
-                Agora não posso falar · continuar
+                {ui("Agora não posso falar · continuar")}
               </button>
             )}
           </div>
@@ -588,25 +589,25 @@ export function ClassOneLesson({
       ) : phase === "complete" ? (
         <div className="flex flex-1 flex-col items-center justify-center gap-4 text-center">
           <Mentor crop="full" celebrating />
-          <h2 className="font-display text-3xl font-extrabold">Passaste!</h2>
-          <p>O próximo tema está aberto. A revisão rápida aparece noutro dia.</p>
+          <h2 className="font-display text-3xl font-extrabold">{ui("Passaste!")}</h2>
+          <p>{ui("O próximo tema está aberto. A revisão rápida aparece noutro dia.")}</p>
         </div>
       ) : (
         <div className="flex flex-1 flex-col items-center justify-center gap-4 text-center">
           <Mentor crop="full" emotion={phase === "recoveryIntro" ? "support" : "ready"} />
           <h2 className="font-display text-3xl font-extrabold">
             {phase === "recoveryIntro"
-              ? "Vamos aprender o que faltou"
+              ? ui("Vamos aprender o que faltou")
               : phase === "conversationIntro"
-                ? "Passaste! Agora vamos usar tudo numa conversa"
-                : "Estás pronto para a provinha?"}
+                ? ui("Passaste! Agora vamos usar tudo numa conversa")
+                : ui("Estás pronto para a provinha?")}
           </h2>
           <p className="max-w-md text-muted-foreground">
             {phase === "recoveryIntro"
-              ? "Só vamos rever as expressões que erraste. Depois praticas e tentas outra vez."
+              ? ui("Só vamos rever as expressões que erraste. Depois praticas e tentas outra vez.")
               : phase === "conversationIntro"
-                ? "Ouve, compreende, forma a tua resposta e fala. Também vamos recordar um tema anterior."
-                : `${fresh.length} perguntas novas: precisas de ${classOneQuizRequired(fresh.length)} certas (85%). Erros de temas anteriores aparecem com destaque e têm de ficar todos certos.`}
+                ? ui("Ouve, compreende, forma a tua resposta e fala. Também vamos recordar um tema anterior.")
+                : ui(`${fresh.length} perguntas novas: precisas de ${classOneQuizRequired(fresh.length)} certas (85%). Erros de temas anteriores aparecem com destaque e têm de ficar todos certos.`)}
           </p>
           <AudioProblem visible={audioProblem} onRetry={() => setReplay((value) => value + 1)} />
         </div>
@@ -614,19 +615,6 @@ export function ClassOneLesson({
     </div>
   );
 }
-
-/** B2 classrooms show the stage of the lesson in English. */
-const ENGLISH_PHASE_LABELS: Record<string, string> = {
-  "Apresentação": "Introduction",
-  "Explicação da professora": "Teacher's explanation",
-  "Prática guiada": "Guided practice",
-  "Exercício de tradução": "Translation exercise",
-  "Completar e formar frases": "Complete and build sentences",
-  "Conversa simulada": "Simulated conversation",
-  "Provinha": "Quiz",
-  "Tema conquistado": "Theme completed",
-  "Preparar a provinha": "Getting ready for the quiz",
-};
 
 /** Theme written like a classroom board: one flowing line, commas between expressions, a full stop at the end. */
 function ThemeLine({ topic }: { topic: Topic }) {
@@ -643,7 +631,7 @@ export function ExpressionOverview({ topic, locale }: { topic: Topic; locale: Lo
       {topic.words.map((word) => (
         <div key={word.id} className="class-one-overview rounded-2xl border px-4 py-3">
           <p className="font-display text-lg font-extrabold text-primary">{word.en}</p>
-          <small aria-label="Como se lê">🗣️ {pronunciationGuide(word.en)}</small>
+          <small aria-label={ui("Como se lê")}>🗣️ {pronunciationGuide(word.en)}</small>
           <p className="mt-1 text-sm font-semibold">{ptOf(word, locale)}</p>
         </div>
       ))}
@@ -656,7 +644,7 @@ function AudioProblem({ visible, onRetry }: { visible: boolean; onRetry: () => v
   return (
     <Button type="button" variant="secondary" size="sm" onClick={onRetry}>
       <Volume2 className="h-4 w-4" />
-      Ativar áudio e continuar
+      {ui("Ativar áudio e continuar")}
     </Button>
   );
 }

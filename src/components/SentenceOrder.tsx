@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { ui } from "@/lib/classroom-ui";
 import { Check, RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FOUNDATION_SENTENCE_RETRY } from "@/lib/foundation-lessons";
@@ -52,9 +53,9 @@ export function SentenceOrder({
   return (
     <div className="flex flex-col gap-3" data-sentence-order={sentence}>
       <div className="min-h-16 rounded-2xl border-2 border-dashed border-primary/35 bg-card px-3 py-3 text-center font-display text-lg font-bold" aria-live="polite">
-        {built.length ? built.map((index) => bank[index]).join(" ") : "Toca nas palavras para formar a frase"}
+        {built.length ? built.map((index) => bank[index]).join(" ") : ui("Toca nas palavras para formar a frase")}
       </div>
-      <div className="flex flex-wrap justify-center gap-2" aria-label="Palavras para ordenar">
+      <div className="flex flex-wrap justify-center gap-2" aria-label={ui("Palavras para ordenar")}>
         {available.map((index) => (
           <Button
             key={`${bank[index]}-${index}`}
@@ -71,13 +72,13 @@ export function SentenceOrder({
           </Button>
         ))}
       </div>
-      {wrong && <p role="alert" className="text-center text-sm font-semibold text-accent-foreground">{FOUNDATION_SENTENCE_RETRY}</p>}
+      {wrong && <p role="alert" className="text-center text-sm font-semibold text-accent-foreground">{ui(FOUNDATION_SENTENCE_RETRY)}</p>}
       <div className="grid grid-cols-2 gap-2">
         <Button type="button" variant="outline" onClick={clear} disabled={!built.length}>
-          <RotateCcw /> Limpar
+          <RotateCcw /> {ui("Limpar")}
         </Button>
         <Button type="button" onClick={verify} disabled={available.length > 0}>
-          <Check /> Verificar frase
+          <Check /> {ui("Verificar frase")}
         </Button>
       </div>
     </div>

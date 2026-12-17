@@ -1,4 +1,5 @@
 import { voiceScope } from "@/lib/voice-audio";
+import { ui } from "@/lib/classroom-ui";
 import { guide } from "@/lib/english-classroom";
 import { useGreetingsAutoMic } from "@/lib/greetings-auto-mic";
 import { useEffect, useRef, useState } from "react";
@@ -205,25 +206,25 @@ export function ClassOneQuiz({
           />
         </div>
         <span className="text-xs font-bold text-muted-foreground">
-          {index + 1} de {queue.length}
+          {ui(`${index + 1} de ${queue.length}`)}
         </span>
       </div>
       <div className="text-center">
         {question.carry ? (
           <p className="mx-auto inline-flex rounded-full bg-accent px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-accent-foreground shadow-[var(--shadow-pop)]" data-testid="carry-badge">
-            ⭐ Erro de um tema anterior · tem de ficar certo
+            {ui("⭐ Erro de um tema anterior · tem de ficar certo")}
           </p>
         ) : (
           <p className="text-xs font-extrabold uppercase tracking-wide text-primary">
-            Provinha sem ajuda
+            {ui("Provinha sem ajuda")}
           </p>
         )}
         <h2 className="mt-1 font-display text-xl font-bold">
           {question.kind === "scene"
-            ? "O que dirias nesta cena?"
+            ? ui("O que dirias nesta cena?")
             : question.kind === "translate"
-              ? wantsPortuguese ? "Como se diz em português?" : "Como se diz em inglês?"
-              : "Ouve e diz o significado"}
+              ? wantsPortuguese ? ui("Como se diz em português?") : ui("Como se diz em inglês?")
+              : ui("Ouve e diz o significado")}
         </h2>
       </div>
 
@@ -234,20 +235,20 @@ export function ClassOneQuiz({
           <button
             type="button"
             className="class-one-audio-prompt"
-            aria-label={question.promptLang === "en" ? "Ouvir outra vez em inglês" : "Ouvir outra vez em português"}
+            aria-label={question.promptLang === "en" ? ui("Ouvir outra vez em inglês") : ui("Ouvir outra vez em português")}
             onClick={() => setReplayPrompt(value => value + 1)}
           >
             <span aria-hidden="true">{question.promptLang === "en" ? "🇺🇸" : p.locale === "br" ? "🇧🇷" : "🇲🇿"}</span>
             <Volume2 aria-hidden="true" />
           </button>
-          <small>{question.promptLang === "en" ? "Ouve em inglês" : "Ouve em português"} · toca para repetir</small>
+          <small>{question.promptLang === "en" ? ui("Ouve em inglês") : ui("Ouve em português")} · {ui("toca para repetir")}</small>
         </div>
       ) : (
         <button
           type="button"
           onClick={() => speakSequence([{ text: question.english ?? "", lang: "en-US" }])}
           className="mx-auto grid h-28 w-28 place-items-center rounded-3xl border-2 border-primary/30 bg-card shadow-[var(--shadow-pop)]"
-          aria-label="Ouvir expressão em inglês"
+          aria-label={ui("Ouvir expressão em inglês")}
         >
           <Volume2 className="h-12 w-12 text-primary" />
         </button>
@@ -255,10 +256,10 @@ export function ClassOneQuiz({
 
       <div className="rounded-2xl bg-muted px-4 py-3 text-center text-sm text-muted-foreground">
         {question.kind === "scene"
-          ? "Sem áudio da resposta, sem opções e sem tradução."
+          ? ui("Sem áudio da resposta, sem opções e sem tradução.")
           : question.kind === "translate"
-            ? "Só áudio: sem texto, sem tradução e sem opções."
-            : "Responde em português com o significado que aprendeste."}
+            ? ui("Só áudio: sem texto, sem tradução e sem opções.")
+            : ui("Responde em português com o significado que aprendeste.")}
       </div>
 
       {wasCorrect !== null && (
@@ -267,13 +268,13 @@ export function ClassOneQuiz({
           className={`flex items-center justify-center gap-2 rounded-2xl border px-4 py-3 font-bold ${wasCorrect ? "border-success/40 bg-success/10 text-success" : "border-accent/40 bg-accent/10 text-accent-foreground"}`}
         >
           {wasCorrect ? <Check className="h-5 w-5" /> : <X className="h-5 w-5" />}
-          {wasCorrect ? "Muito bem!" : question.carry ? "Esta volta daqui a pouco." : "Vamos rever isto no fim."}
+          {wasCorrect ? ui("Muito bem!") : question.carry ? ui("Esta volta daqui a pouco.") : ui("Vamos rever isto no fim.")}
         </div>
       )}
-      {heard && <p className="text-center text-xs text-muted-foreground">Ouvi: “{heard}”</p>}
+      {heard && <p className="text-center text-xs text-muted-foreground">{ui("Ouvi:")} “{heard}”</p>}
       {audioProblem && (
         <p role="alert" className="text-center text-xs text-muted-foreground">
-          O áudio não arrancou. Tenta ouvir de novo antes de responder.
+          {ui("O áudio não arrancou. Tenta ouvir de novo antes de responder.")}
         </p>
       )}
 
@@ -290,7 +291,7 @@ export function ClassOneQuiz({
           }}
         >
           <Mic className="h-4 w-4" />
-          {automatic ? "Microfone automático ligado" : "Ativar microfone automático"}
+          {automatic ? ui("Microfone automático ligado") : ui("Ativar microfone automático")}
         </Button>
         {wasCorrect === null && (
           <MicButton
@@ -330,12 +331,12 @@ function ClassOneRefresher({ wordId, locale, onDone }: { wordId: string; locale:
   return (
     <section className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto" data-class-one-refresher={wordId}>
       <p className="text-center text-xs font-extrabold uppercase tracking-wide text-primary">
-        Vamos ouvir de novo este pedacinho
+        {ui("Vamos ouvir de novo este pedacinho")}
       </p>
       <ClassOneStudio
         topicId={owner.id}
         title={block.title}
-        eyebrow="PEDACINHO DA EXPLICAÇÃO"
+        eyebrow={ui("PEDACINHO DA EXPLICAÇÃO")}
         scene={block.scene}
         parts={block.parts}
         elapsed={narration.elapsed}
@@ -348,8 +349,8 @@ function ClassOneRefresher({ wordId, locale, onDone }: { wordId: string; locale:
         onToggleSubtitles={() => setSubtitles((v) => !v)}
         onToggleProgress={() => setShowProgress((v) => !v)}
       />
-      {audioProblem && <Button variant="secondary" onClick={() => setReplay(v => v + 1)}><Volume2 />Tentar ouvir de novo</Button>}
-      <Button type="button" variant="ghost" size="sm" onClick={onDone}>Voltar aos exercícios</Button>
+      {audioProblem && <Button variant="secondary" onClick={() => setReplay(v => v + 1)}><Volume2 />{ui("Tentar ouvir de novo")}</Button>}
+      <Button type="button" variant="ghost" size="sm" onClick={onDone}>{ui("Voltar aos exercícios")}</Button>
     </section>
   );
 }

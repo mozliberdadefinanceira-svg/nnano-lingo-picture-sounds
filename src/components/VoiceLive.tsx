@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { ui } from "@/lib/classroom-ui";
 import { Keyboard, Stethoscope, Volume2 } from "lucide-react";
 import { speak, type ListenError } from "@/lib/speech";
 import { type PracticeTarget } from "@/components/OfflinePractice";
@@ -14,29 +15,29 @@ export function VoiceLive({ on, ready = true, speaking, interim, message, error,
     <div className={compact ? "flex w-full max-w-sm flex-col items-center gap-1" : "flex w-full max-w-sm flex-col items-center gap-2"} aria-live="polite">
       {on && <>
         {ready
-          ? <p className="text-xs font-bold uppercase tracking-wider text-success">🟢 Pode falar agora!</p>
-          : <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">⏳ A ligar microfone…</p>}
+          ? <p className="text-xs font-bold uppercase tracking-wider text-success">{ui("🟢 Pode falar agora!")}</p>
+          : <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{ui("⏳ A ligar microfone…")}</p>}
         <div className={compact ? "flex h-5 items-center gap-1" : "flex h-10 items-center gap-1"} aria-hidden="true">
           {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
             <span key={i} className={`h-full w-1.5 origin-center rounded-full bg-accent ${speaking ? "voice-bar" : "scale-y-[0.25] opacity-60"}`} style={{ animationDelay: `${(i % 5) * 0.11}s` }} />
           ))}
         </div>
-        <p className={compact ? "min-h-4 text-center font-display text-sm font-bold" : "min-h-6 text-center font-display text-lg font-bold"}>{interim || <span className={compact ? "text-[11px] font-semibold text-muted-foreground" : "text-sm font-semibold text-muted-foreground"}>{!ready ? "Espera o sinal verde…" : speaking ? "A ouvir a tua voz…" : "Fala agora — tens uns segundos para começar."}</span>}</p>
+        <p className={compact ? "min-h-4 text-center font-display text-sm font-bold" : "min-h-6 text-center font-display text-lg font-bold"}>{interim || <span className={compact ? "text-[11px] font-semibold text-muted-foreground" : "text-sm font-semibold text-muted-foreground"}>{!ready ? ui("Espera o sinal verde…") : speaking ? ui("A ouvir a tua voz…") : ui("Fala agora — tens uns segundos para começar.")}</span>}</p>
       </>}
       {!on && message && (
         <div role="alert" className="w-full rounded-2xl bg-secondary px-4 py-3 text-center text-sm font-semibold text-secondary-foreground">
-          <p>{error === "offline" ? "📴" : "🎙️"} {message}</p>
+          <p>{error === "offline" ? "📴" : "🎙️"} {ui(message)}</p>
           {error === "not-allowed" && (
             <ol className="mt-2 list-decimal space-y-0.5 pl-5 text-left text-xs font-normal">
-              <li>Toca no cadeado 🔒 (ou ⓘ) à esquerda do endereço.</li>
-              <li>Abre “Permissões” e muda Microfone para <b>Permitir</b>.</li>
-              <li>Volta aqui e toca de novo no microfone.</li>
+              <li>{ui("Toca no cadeado 🔒 (ou ⓘ) à esquerda do endereço.")}</li>
+              <li>{ui("Abre “Permissões” e muda Microfone para Permitir.")}</li>
+              <li>{ui("Volta aqui e toca de novo no microfone.")}</li>
             </ol>
           )}
           <div className="mt-3 flex flex-wrap justify-center gap-2">
-            {onKeyboard && <Button onClick={onKeyboard}><Keyboard className="h-4 w-4" />Escrever no teclado</Button>}
-            {answer && <Button variant="outline" onClick={() => speak(answer)}><Volume2 className="h-4 w-4" />Ouvir a pronúncia</Button>}
-            <Link to="/definicoes" hash="microfone" className="flex items-center gap-1 rounded-xl px-3 py-2 underline"><Stethoscope className="h-4 w-4" />Testar microfone</Link>
+            {onKeyboard && <Button onClick={onKeyboard}><Keyboard className="h-4 w-4" />{ui("Escrever no teclado")}</Button>}
+            {answer && <Button variant="outline" onClick={() => speak(answer)}><Volume2 className="h-4 w-4" />{ui("Ouvir a pronúncia")}</Button>}
+            <Link to="/definicoes" hash="microfone" className="flex items-center gap-1 rounded-xl px-3 py-2 underline"><Stethoscope className="h-4 w-4" />{ui("Testar microfone")}</Link>
           </div>
         </div>
       )}
