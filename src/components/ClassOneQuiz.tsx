@@ -1,4 +1,5 @@
 import { voiceScope } from "@/lib/voice-audio";
+import { guide } from "@/lib/english-classroom";
 import { useGreetingsAutoMic } from "@/lib/greetings-auto-mic";
 import { useEffect, useRef, useState } from "react";
 import { Check, Mic, Volume2, X } from "lucide-react";
@@ -166,7 +167,7 @@ export function ClassOneQuiz({
     // Let the previous prompt's cleanup finish before starting feedback on the shared speech channel.
     feedbackTimer.current = setTimeout(() => {
       const stop = speakSequence(
-        [{ text: ok ? CLASS_ONE_GENERIC.correct : CLASS_ONE_GENERIC.wrongQuiz, lang }],
+        [guide(ok ? CLASS_ONE_GENERIC.correct : CLASS_ONE_GENERIC.wrongQuiz, lang)],
         {
           onEnd: () => advance(nextCorrect, nextWrong, nextQueue, nextResolved, refresh),
           onError: () => advance(nextCorrect, nextWrong, nextQueue, nextResolved, refresh),

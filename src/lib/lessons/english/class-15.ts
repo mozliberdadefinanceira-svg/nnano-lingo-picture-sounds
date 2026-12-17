@@ -1,0 +1,76 @@
+import type { EnglishLesson } from "./types";
+
+/** 15ª classe (B2): the explanations of class-15.ts in everyday English. */
+export const ENGLISH_15: Record<string, EnglishLesson> = {
+  "15.1": ["The third conditional", "The third conditional imagines a different past, one you can't change anymore: if plus had plus the participle, and then would have plus the participle. When people talk, would have gets shortened to would've.", [
+    "I didn't know, so I didn't call. I'm imagining the opposite.",
+    "If plus had plus the participle, and would have plus the participle.",
+    "Would've is would have, said fast.",
+    "Could've is could have: it was possible, but it didn't happen.",
+    "Might've is might have: maybe it would have happened.",
+  ]],
+  "15.2": ["Modals in the past", "A modal plus have plus the participle talks about the past: what should have happened, what was possible, or what you figure happened.", [
+    "Should have: regret. I didn't call, and that was a mistake.",
+    "Could have: it was possible, but you didn't do it.",
+    "Must have: I'm almost sure it happened.",
+    "Might have: maybe it happened.",
+    "Can't have: I'm almost sure it didn't.",
+    "Needn't have: you did it, but there was no need. It's formal. In everyday American English you'll hear you didn't have to come.",
+  ]],
+  "15.3": ["Advanced connectors: contrast", "You already know although, from Class 6. These six connectors show contrast too, in more careful sentences.", [
+    "Stronger than although. It needs a full sentence.",
+    "It starts a new sentence, with a comma after it.",
+    "It takes a noun or a verb with ing, never a full sentence.",
+    "The same as despite, in three words.",
+    "It compares two different things.",
+    "Formal: in spite of what was just said.",
+  ]],
+  "15.4": ["Advanced connectors: cause and effect", "These connectors explain the reason and the result. Watch out for since: in Class 11 it marked a starting point, like since 2020. Here it gives a reason, like since it is late.", [
+    "It takes a noun.",
+    "It shows the consequence.",
+    "Formal: the logical conclusion.",
+    "Here it gives the reason. With time it still marks the starting point: since Monday.",
+    "It shows the purpose, with a full sentence.",
+    "It shows the purpose, with a verb.",
+  ]],
+  "15.5": ["Organizing an opinion", "A well organized opinion has a beginning, a middle and an end. These expressions tell your listener which part you're in.", [
+    "It opens the first argument.",
+    "It adds one more argument.",
+    "The same as for example.",
+    "It brings in the other side of the question.",
+    "It opens the final part.",
+    "It sums everything up in a few words.",
+  ]],
+  "15.6": ["Debating and disagreeing politely", "In a debate, you disagree with the idea, not with the person. These sentences show respect and keep the conversation open.", [
+    "First you recognize the other person's idea. After but, you give yours.",
+    "You agree with one part, and add the contrast with however.",
+    "A polite way to say you don't agree.",
+    "You accept the other person's argument.",
+    "Use it to explain again, in other words.",
+    "It asks for the reason without attacking.",
+  ]],
+  "15.7": ["Negotiating", "Words for discussing prices and conditions until you reach an agreement. Watch out for compromise: it isn't a commitment.", [
+    "You say how much you're willing to pay.",
+    "A false friend: each side gives up a little. For a promise or an obligation, say commitment. For a scheduled time, say appointment.",
+    "The final agreement. It's a deal means we agree.",
+    "Each side gives up half.",
+    "The rules of an agreement.",
+    "The last price: you won't go any lower.",
+  ]],
+  "15.8": ["Fixed combinations", "In English, certain words always go together, and the verb isn't always the one Portuguese uses. Learn each combination as one block.", [
+    "It's make, and never take, in American English.",
+    "It's do, not make.",
+    "It's take, not run.",
+    "You look quickly. You'll also hear take a look.",
+    "It's pay, as if attention were money.",
+    "Keep: you do what you said you would do.",
+  ]],
+  "15.9": ["Final conversation: a debate with NanoLingo", "You're going to debate with NanoLingo: is it better to live in the city or in the country? Organize your opinion, disagree politely, and close with an agreement.", [
+    "It opens the first argument.",
+    "It shows the other side.",
+    "Contrast with even though.",
+    "Disagreeing politely.",
+    "Should have: looking back at the past.",
+    "Closing with a summary and an agreement.",
+  ]],
+};

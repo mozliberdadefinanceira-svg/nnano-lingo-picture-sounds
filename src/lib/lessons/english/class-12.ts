@@ -1,0 +1,103 @@
+import type { EnglishLesson } from "./types";
+
+/** 12ª classe (B1): the Portuguese explanations of class-12.ts, told again in very simple English. */
+export const ENGLISH_12: Record<string, EnglishLesson> = {
+  "12.1": ["Indirect questions", "An indirect question is more polite. Be careful: after the opening, the order is the order of a normal sentence. Where is the bank changes to do you know where the bank is.", [
+    "Is goes to the end: where the bank is.",
+    "We say what time it is, not what time is it.",
+    "I wonder if is for yes or no questions.",
+    "If replaces the yes or no question.",
+  ]],
+  "12.2": ["Question tags", "A question tag is a short question at the end of the sentence. A positive sentence takes a negative tag. If your voice goes up, it is a real question. If it goes down, you only confirm.", [
+    "Is takes isn't.",
+    "A verb in the present takes don't.",
+    "A verb in the past takes didn't.",
+    "Can takes can't.",
+    "A negative sentence takes a positive tag.",
+  ]],
+  "12.3": ["Verbs followed by ing", "After some verbs, the next verb takes ing, and never to.", [
+    "Enjoy plus ing. Never say enjoy to cook.",
+    "Finish plus ing.",
+    "Avoid plus ing.",
+    "Mind plus ing: it is a polite request.",
+    "Suggest plus ing.",
+    "Keep plus ing: it means to continue.",
+  ]],
+  "12.4": ["Verbs followed by to", "After other verbs, the next verb takes to.", [
+    "Decide plus to.",
+    "Hope plus to.",
+    "Plan plus to.",
+    "Promise plus to.",
+    "Refuse plus to.",
+    "Afford means to have enough money. We almost always use it with can or can't.",
+  ]],
+  "12.5": ["Preposition plus ing", "After a preposition, like in, at or after, the verb always takes ing.", [
+    "Interested in, plus ing.",
+    "Good at, plus ing.",
+    "After, plus ing.",
+    "Before, plus ing.",
+    "For, plus ing.",
+  ]],
+  "12.6": ["Bored or boring? Adverbs", "Adjectives with ed say how you feel. With ing, they say how the thing is. Adverbs get ly, but hard, fast and well are special.", [
+    "Bored: it is how you feel.",
+    "Boring: it is how the movie is. I am boring means that you are a boring person.",
+    "Slow plus ly: it is how she speaks.",
+    "Hard does not get ly. Hardly means almost not.",
+    "Fast does not change.",
+    "Well is the adverb of good. Never say speak good.",
+  ]],
+  "12.7": ["Too, enough, so and such", "Too means more than is good. Enough means the right amount, and it comes after the adjective. So and such make it stronger: so with an adjective, such with a noun.", [
+    "Too comes before the adjective and shows a problem.",
+    "Enough comes after the adjective.",
+    "With a noun, enough comes before.",
+    "So, plus an adjective.",
+    "Such, plus a, plus an adjective, plus a noun.",
+  ]],
+  "12.8": ["Passive voice in the present and the past", "We use the passive when the person who does the action is not important, or we do not know who it is. We make it with to be, plus the participle. By says who did it.", [
+    "Is, plus made.",
+    "Are, plus sold, the participle of sell.",
+    "Was, plus built, the participle of build.",
+    "Were, plus found.",
+    "By says who did it.",
+  ]],
+  "12.9": ["Relative clauses", "These words connect a piece of information to the person or thing you talk about. When that is the object, you can remove it: the book I read.", [
+    "Who is for people.",
+    "Which is for things.",
+    "That works for people and things. Here you can remove it: the book I read.",
+    "Where is for places.",
+    "Whose shows who it belongs to.",
+  ]],
+  "12.10": ["More conditions", "For facts that are always true, use if plus the present in the two parts. Unless means if not. As long as means only with this condition. In case means to be ready if it happens.", [
+    "It is a fact that is always true: the present in the two parts.",
+    "Unless means if not.",
+    "As long as: only with this condition.",
+    "In case: to be ready if it happens.",
+  ]],
+  "12.11": ["Agreeing: so do I, neither do I", "To say that the same is true for you, use so do I, or me too. For a negative sentence, use neither do I, or me neither.", [
+    "It answers a positive sentence in the present: I like tea. So do I.",
+    "It answers a negative sentence: I don't like fish. Neither do I.",
+    "This is a short and informal form.",
+    "This is a short and informal form for negative sentences.",
+  ]],
+  "12.12": ["Choosing: both and, either or", "Both and puts two things together. Either or gives a choice of one of the two.", [
+    "Both and: the two things.",
+    "Either or: one of the two.",
+    "Both of, plus a pronoun.",
+    "Use it when you have no preference.",
+  ]],
+  "12.13": ["Real life: complaining and returning", "Words to return something you bought, and to complain in a polite way.", [
+    "This is the paper that proves you bought it. We do not hear the p.",
+    "It means to get your money back.",
+    "It means to change it for another product.",
+    "This is the time when the store repairs or changes the product.",
+    "This is what you make when something is wrong.",
+    "This is the person in charge of the store.",
+  ]],
+  "12.14": ["Final conversation: solving a complaint", "You are going to solve a complaint in a store, with polite questions and exact descriptions.", [
+    "Start by saying what you bought and when.",
+    "This is the passive: was sold.",
+    "This is an indirect question with if.",
+    "This is a polite request.",
+    "For, plus ing, to say thank you.",
+  ]],
+};

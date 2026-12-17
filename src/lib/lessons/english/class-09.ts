@@ -1,0 +1,106 @@
+import type { EnglishLesson } from "./types";
+
+/** 9ª classe (B1): the Portuguese explanations of class-09.ts, told again in very simple English. */
+export const ENGLISH_9: Record<string, EnglishLesson> = {
+  "9.1": ["Going to: plans", "To talk about a plan you already made, use am, is or are, then going to, then the verb.", [
+    "The plan is already decided. In fast speech you hear gonna, but we write going to.",
+    "With he, she and it, we use is.",
+    "For the negative, put not after am, is or are.",
+    "In a question, are comes before the person.",
+    "This question asks about a person's plans.",
+  ]],
+  "9.2": ["Will: decisions and promises", "You saw will in Class 6. We use it for a decision you make now, for a promise, or for a prediction. For plans you already made, use going to.", [
+    "You decide now, when you hear that a person needs help.",
+    "I'll is the short form of I will.",
+    "Won't is will not. This is a promise.",
+    "In a question, will comes before the person.",
+    "This is a prediction about the future.",
+  ]],
+  "9.3": ["Present continuous for arrangements", "When you already arranged something with a person, with a day and a time, you can use the present continuous to talk about the future.", [
+    "It is already arranged with Ana.",
+    "The time is already fixed.",
+    "People often ask this before an invitation.",
+    "This is the negative. It is already decided: you do not work.",
+  ]],
+  "9.4": ["Comparing: er than and more than", "To compare, short adjectives get er. Long adjectives take more before them. In both cases, than comes next.", [
+    "Big doubles the g and gets er.",
+    "Small plus er.",
+    "Cheap plus er.",
+    "Beautiful is a long word. We use more, without er.",
+    "Expensive is a long word. We say more expensive.",
+  ]],
+  "9.5": ["Better, worse and as... as", "Good and bad have their own forms to compare. To say that two things are equal, use as, the adjective, and as again.", [
+    "This is the comparative of good. Never say more good.",
+    "This is the comparative of bad.",
+    "The two are equal: as, plus the adjective, plus as.",
+    "With not, you say that one thing is less than the other.",
+  ]],
+  "9.6": ["The biggest, the best: superlatives", "To say that one thing is above all the others, short adjectives get est and long adjectives take most. The always comes before.", [
+    "Big doubles the g and gets est.",
+    "This is a long adjective. We use the most.",
+    "This is the superlative of good.",
+    "This is the superlative of bad.",
+    "Cheap plus est.",
+  ]],
+  "9.7": ["Much, many, a lot of and a little", "Things you can count one by one use many. Things you cannot count, like water and money, use much. A lot of works for both.", [
+    "You can count books, so we use many.",
+    "You cannot count water, so we use much. We use it mostly in questions and negatives.",
+    "A lot of works with things you can count and things you cannot count, in positive sentences.",
+    "We use a little with things you cannot count.",
+    "You cannot count time, so we use much.",
+  ]],
+  "9.8": ["Every, each, all and none", "Four words to talk about the whole group, or about nobody in the group.", [
+    "Every looks at the whole group and takes a singular word: every day, every student.",
+    "Each looks at one at a time.",
+    "We use all with a plural word.",
+    "None means zero in the group.",
+  ]],
+  "9.9": ["Mine, yours, his, hers, ours, theirs", "These words replace the possessive and the thing. You do not say my book. You say mine.", [
+    "Mine replaces my and the thing.",
+    "Yours replaces your and the thing. There is no apostrophe.",
+    "His is the same word you already know.",
+    "Hers replaces her and the thing.",
+    "Ours replaces our and the thing.",
+    "Theirs replaces their and the thing.",
+  ]],
+  "9.10": ["Myself, yourself and the others", "We use them when the action comes back to the same person, or to say that a person did something alone.", [
+    "We use it for I.",
+    "We use it for you, one person.",
+    "We use it for he. Never say hisself.",
+    "We use it for she.",
+    "We use it for things and animals.",
+  ]],
+  "9.11": ["Ourselves, yourselves, themselves", "In the plural, self changes to selves.", [
+    "We use it for we.",
+    "We use it for you, many people.",
+    "We use it for they. Never say theirselves.",
+  ]],
+  "9.12": ["Would like and would you like", "You already use I'd like as a ready sentence. I'd is I would. Would like is a polite way to say want.", [
+    "This is a polite way to ask for something.",
+    "Before a verb, use to: I'd like to go.",
+    "This is a polite way to offer something.",
+    "Say this to accept.",
+    "Say this to refuse in a polite way.",
+  ]],
+  "9.13": ["Real life: invitations and the phone", "You are going to invite a person, accept, refuse in a kind way, and ask a person to call you back.", [
+    "This is a polite invitation.",
+    "Say this to accept and show you are happy.",
+    "Say this to refuse, but leave the door open.",
+    "Here back means return, like in Class 6.",
+    "This is a simple and polite way to refuse.",
+  ]],
+  "9.14": ["Giving opinions", "You are going to say what you think, and agree or disagree with respect.", [
+    "I think opens an opinion.",
+    "This is a more careful way to start an opinion.",
+    "Be careful: we do not say I am agree.",
+    "You can also say I disagree.",
+    "Use it to ask for the other person's opinion.",
+  ]],
+  "9.15": ["Final conversation: arranging to meet", "You are going to put plans, invitations and comparisons together to arrange a meeting.", [
+    "This opens the conversation before the invitation.",
+    "Have lunch means to eat lunch.",
+    "We use going to for the plan.",
+    "This is a comparison to choose the place.",
+    "We use will for the final promise.",
+  ]],
+};

@@ -7,6 +7,7 @@ import { isNewCurriculumTopic, newLesson } from "./lessons";
 import type { GreetingCombo } from "./greetings-lesson";
 import { CLASS_ONE_COMBOS, CLASS_ONE_HARD_WORDS, CLASS_ONE_OPENING_BACK, CLASS_ONE_OPENING_FIRST, hasCompleteClassOneSulafat } from "./class-one-experience";
 import { isFoundationTopic } from "./foundation-lessons";
+import { classroomLanguage, englishLesson, guide } from "./english-classroom";
 import { pronunciationGuide } from "./pronunciation";
 
 export type Scene = { icons: string[]; near?: boolean };
@@ -827,6 +828,15 @@ export function classOneOpeningParts(
   const definition = definitionOf(topicId);
   if (!current || !definition) return [];
   const lang = speechLang("pt", locale);
+  const language = classroomLanguage(topicId);
+  const english = englishLesson(topicId);
+  const number = current.id.split(".")[1];
+  // B1 hears the theme in simple English and then the Portuguese explanation as support; B2 hears English only.
+  if (language !== "pt" && english) return [
+    guide(returning ? CLASS_ONE_OPENING_BACK : CLASS_ONE_OPENING_FIRST, lang, language),
+    { text: `Theme ${number}. ${english[0]}. ${english[1]}`, lang: "en-US" },
+    ...(language === "b1" ? [{ text: `Tema ${number}. ${current.title}. ${definition.intro}`, lang }] : []),
+  ];
   return [
     { text: !usesApprovedFlow(topicId)
       ? returning ? CLASS_ONE_GENERIC.openingBack : CLASS_ONE_GENERIC.openingFirst
@@ -870,15 +880,17 @@ export function classOneTeacherBlock(
     pt: "Vamos ouvir a próxima expressão...",
     after: `${word.en} significa ${pt}. ${definition.usage}`,
   };
+  const language = classroomLanguage(topicId);
+  const note = englishLesson(topicId)?.[2][topic(topicId)?.words.findIndex((item) => item.id === word.id) ?? -1];
   // Classes 2–12 also hear the lesson example, so each structure is seen inside a real sentence.
   const example: SpokenPart[] = isNewCurriculumTopic(topicId) && definition.exampleEn !== word.en
-    ? [{ text: "Por exemplo...", lang }, { text: definition.exampleEn, lang: "en-US", translation: definition.examplePt }, { text: definition.examplePt, lang }]
+    ? [guide("Por exemplo...", lang, language), { text: definition.exampleEn, lang: "en-US", translation: definition.examplePt }, { text: definition.examplePt, lang }]
     : [];
   const extraCombo = isFoundationTopic(topicId)
     ? guidedCombos(topicId).find((combo) => combo.sourceId === word.id && combo.en !== definition.exampleEn)
     : undefined;
   const secondExample: SpokenPart[] = extraCombo
-    ? [{ text: "Por exemplo...", lang }, { text: extraCombo.en, lang: "en-US", translation: extraCombo.pt }, { text: extraCombo.pt, lang }]
+    ? [guide("Por exemplo...", lang, language), { text: extraCombo.en, lang: "en-US", translation: extraCombo.pt }, { text: extraCombo.pt, lang }]
     : [];
   return {
     id: `${recovery ? "recovery" : "teach"}-${word.id}`,
@@ -887,9 +899,11 @@ export function classOneTeacherBlock(
     scene: definition.scene,
     example: { en: definition.exampleEn, pt: definition.examplePt },
     parts: [
-      ...(short.pt ? [{ text: short.pt, lang }] : []),
+      ...(short.pt ? [guide(short.pt, lang, language)] : []),
       { text: word.en, lang: "en-US", translation: pt },
-      ...(short.after ? [{ text: short.after, lang }] : []),
+      // English note first; B1 keeps the recorded Portuguese explanation, B2 only the meaning.
+      ...(language !== "pt" && note ? [{ text: note, lang: "en-US" }, { text: language === "b1" ? short.after ?? pt : pt, lang }]
+        : short.after ? [{ text: short.after, lang }] : []),
       ...example,
       ...secondExample,
     ],
@@ -932,8 +946,7 @@ export function classOneConversationBlock(topicId: string, locale: Locale): Teac
   const lang = speechLang("pt", locale);
   const sulafat = usesApprovedFlow(topicId);
   const parts: SpokenPart[] = [{
-    text: sulafat ? GREETINGS_CONVERSATION_START : "Agora vamos ver tudo numa pequena conversa. Ouve cada fala e entende por que foi usada.",
-    lang,
+    ...(sulafat ? guide(GREETINGS_CONVERSATION_START, lang, classroomLanguage(topicId)) : { text: "Agora vamos ver tudo numa pequena conversa. Ouve cada fala e entende por que foi usada.", lang }),
   }];
   for (const [index, item] of (definition?.conversation ?? []).entries()) {
     parts.push(
@@ -948,7 +961,7 @@ export function classOneConversationBlock(topicId: string, locale: Locale): Teac
   return {
     id: `conversation-${topicId}`,
     sourceId: current?.words.at(-1)?.id ?? topicId,
-    title: "Conversa da aula",
+    title: classroomLanguage(topicId) === "pt" ? "Conversa da aula" : "Class conversation",
     scene: scene("🧑", "💬", "🧑"),
     parts,
   };
@@ -1001,7 +1014,7 @@ function guidedPronunciation(topicId: string, word: Word, locale: Locale): Teach
   return [{
     id: `pronounce-${word.id}`, sourceId: word.id, title: word.en,
     scene: scene(...item.icons), example: { en: word.en, pt: translation },
-    parts: [...(note ? [{ text: note, lang }] : []), { text: word.en, lang: "en-US", translation }, { text: GREETINGS_REPEAT, lang }],
+    parts: [...(note ? [{ text: note, lang }] : []), { text: word.en, lang: "en-US", translation }, guide(GREETINGS_REPEAT, lang, classroomLanguage(topicId))],
     repeat: { expression: word.en, translation, reading, seconds: classOneRepeatSeconds(word.en) },
   }];
 }

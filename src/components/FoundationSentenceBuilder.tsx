@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { guide } from "@/lib/english-classroom";
 import { ArrowRight, Check, Mic, Volume2 } from "lucide-react";
 import { MicButton } from "@/components/Session";
 import { SentenceOrder } from "@/components/SentenceOrder";
@@ -48,13 +49,13 @@ export function FoundationSentenceBuilder({
     let parts: SpokenPart[] = [];
     let next = () => {};
     if (stage === "intro") {
-      parts = [{ text: FOUNDATION_SENTENCE_INTRO, lang }];
+      parts = [guide(FOUNDATION_SENTENCE_INTRO, lang)];
       next = () => setStage("build");
     } else if (stage === "listen") {
-      parts = [{ text: FOUNDATION_SENTENCE_SPEAK, lang }, { text: combo.en, lang: "en-US", natural: true }];
+      parts = [guide(FOUNDATION_SENTENCE_SPEAK, lang), { text: combo.en, lang: "en-US", natural: true }];
       next = () => setStage("speak");
     } else if (stage === "feedback") {
-      parts = [{ text: feedback ? CLASS_ONE_GENERIC.correct : CLASS_ONE_GENERIC.wrongPractice, lang }];
+      parts = [guide(feedback ? CLASS_ONE_GENERIC.correct : CLASS_ONE_GENERIC.wrongPractice, lang)];
       next = () => {
         setHeard(null);
         setFeedback(null);

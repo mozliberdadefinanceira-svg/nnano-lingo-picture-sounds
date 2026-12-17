@@ -12,6 +12,7 @@ import { setVoiceScope, loadCurriculumVoices } from "../src/lib/voice-audio";
 await loadCurriculumVoices();
 import { lessonAudioUrls, recordedSequence } from "../src/lib/audio-catalog";
 import { speechLang } from "../src/lib/speech";
+import { classroomGuidanceLines } from "../src/lib/english-classroom";
 import { bandOf, comingSoon } from "../src/lib/level-bands";
 
 const levels = new Map<string, Set<string>>();
@@ -29,6 +30,7 @@ for (const level of LEVELS.filter((item) => !comingSoon(item.n))) {
       const lang = speechLang("pt", locale);
       for (const returning of [false, true]) for (const part of classOneOpeningParts(topic.id, locale, returning)) add(part.text, part.lang, band);
       for (const block of classOneBlocks(topic.id, locale)) for (const part of block.parts) add(part.text, part.lang, band);
+      for (const part of classroomGuidanceLines(topic.id)) add(part.text, part.lang, band);
       for (const word of topic.words) {
         add(word.en, "en-US", band); add(ptOf(word, locale), lang, band);
         const review = classOneShortTeaching(topic.id, word.id, locale);

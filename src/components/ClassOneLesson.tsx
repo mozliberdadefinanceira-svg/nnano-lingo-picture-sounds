@@ -42,6 +42,7 @@ import { enAnswers } from "@/lib/content";
 import { cancelSpeech, pauseSpeech, resumeSpeech, speak, speakSequence, speechLang, type SpokenPart } from "@/lib/speech";
 import { unlockHandsFree } from "@/lib/handsfree";
 import { FOUNDATION_CONVERSATION_INTRO, isFoundationTopic } from "@/lib/foundation-lessons";
+import { classroomLanguage, englishLesson, guide, setClassroomLanguage } from "@/lib/english-classroom";
 
 export type ClassOneLessonResult = {
   correct: number;
@@ -67,7 +68,10 @@ export function ClassOneLesson({
   const foundation = isFoundationTopic(topic.id);
   const sulafat = (isClassOneTopic(topic.id) && hasCompleteClassOneSulafat(topic.id)) || foundation;
   setVoiceScope(foundation ? "foundation" : sulafat ? "greetings" : null);
-  useEffect(() => () => setVoiceScope(null), []);
+  // B1 and B2 classrooms speak English guidance; shared exercise screens read the same setting.
+  const language = classroomLanguage(topic.id);
+  setClassroomLanguage(language);
+  useEffect(() => () => { setVoiceScope(null); setClassroomLanguage("pt"); }, []);
   const [started, setStarted] = useState(false);
   const [phase, setPhase] = useState<Phase>("opening");
   const [blockIndex, setBlockIndex] = useState(0);
@@ -117,7 +121,7 @@ export function ClassOneLesson({
   );
   const teachingParts = useMemo(
     () => !block ? [] : blockIndex === 0 && !recoverySources
-      ? [{ text: CLASS_ONE_GENERIC.teachingStart, lang }, ...block.parts]
+      ? [guide(CLASS_ONE_GENERIC.teachingStart, lang), ...block.parts]
       : block.parts,
     [block, blockIndex, recoverySources, lang],
   );
@@ -159,7 +163,7 @@ export function ClassOneLesson({
       setAutoRequest(0);
       parts = [
         ...(!enhanced && practiceIndex === 0 ? [{ text: CLASS_ONE_GENERIC.practiceStart, lang }] : []),
-        { text: enhanced ? CLASS_ONE_AUTO_PRACTICE_PROMPT : CLASS_ONE_GENERIC.practicePrompt, lang },
+        guide(enhanced ? CLASS_ONE_AUTO_PRACTICE_PROMPT : CLASS_ONE_GENERIC.practicePrompt, lang),
         { text: word.en, lang: "en-US", natural: enhanced, brisk: enhanced },
       ];
       next = () => {
@@ -167,13 +171,13 @@ export function ClassOneLesson({
         if (automaticRef.current) setAutoRequest((value) => value + 1);
       };
     } else if (phase === "quizIntro") {
-      parts = [{ text: enhanced ? CLASS_ONE_AUDIO_QUIZ_START : CLASS_ONE_GENERIC.quizStart, lang }];
+      parts = [guide(enhanced ? CLASS_ONE_AUDIO_QUIZ_START : CLASS_ONE_GENERIC.quizStart, lang)];
       next = () => setPhase("quiz");
     } else if (phase === "conversationIntro") {
-      parts = [{ text: FOUNDATION_CONVERSATION_INTRO, lang }];
+      parts = [guide(FOUNDATION_CONVERSATION_INTRO, lang)];
       next = () => setPhase("conversation");
     } else if (phase === "recoveryIntro") {
-      parts = [{ text: CLASS_ONE_GENERIC.failed, lang }];
+      parts = [guide(CLASS_ONE_GENERIC.failed, lang)];
       next = () => setPhase("teach");
     }
     setNarration({ elapsed: 0, duration: estimateStudioDuration(parts) });
@@ -199,7 +203,7 @@ export function ClassOneLesson({
   useEffect(() => {
     if (phase !== "complete" || completed.current) return;
     completed.current = true;
-    const stop = speakSequence([{ text: CLASS_ONE_GENERIC.passed, lang }], {
+    const stop = speakSequence([guide(CLASS_ONE_GENERIC.passed, lang)], {
       onEnd: () =>
         onFinish({
           correct: passedScore.current,
@@ -276,9 +280,9 @@ export function ClassOneLesson({
     recordAnswer(word.id, ok, true);
     const shortReview = enhanced ? classOneShortTeaching(topic.id, word.id, locale) : undefined;
     const parts: SpokenPart[] = ok
-      ? [{ text: CLASS_ONE_GENERIC.correct, lang }]
+      ? [guide(CLASS_ONE_GENERIC.correct, lang)]
       : [
-          { text: CLASS_ONE_GENERIC.wrongPractice, lang },
+          guide(CLASS_ONE_GENERIC.wrongPractice, lang),
           { text: shortReview ?? word.note ?? `Repara: ${word.en} significa ${ptOf(word, locale)}.`, lang },
           { text: word.en, lang: "en-US", natural: enhanced, brisk: enhanced },
         ];
@@ -377,7 +381,7 @@ export function ClassOneLesson({
     >
       <div className="mb-3 flex items-center justify-between gap-2">
         <span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-extrabold text-primary">
-          {phaseLabel}
+          {language === "b2" ? ENGLISH_PHASE_LABELS[phaseLabel] ?? phaseLabel : phaseLabel}
         </span>
       </div>
 
@@ -386,14 +390,17 @@ export function ClassOneLesson({
           <Mentor crop="avatar" emotion="ready" />
           <div className="text-center">
             <h2 className="font-display text-2xl font-extrabold">
-              {returning ? "Bem-vindo de volta" : "Bem-vindo"}
+              {language !== "pt" ? (returning ? "Welcome back" : "Welcome") : returning ? "Bem-vindo de volta" : "Bem-vindo"}
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              Tema {topic.id.split(".")[1]} · {topic.title}
+              {language !== "pt"
+                ? `Theme ${topic.id.split(".")[1]} · ${englishLesson(topic.id)?.[0] ?? topic.title}`
+                : `Tema ${topic.id.split(".")[1]} · ${topic.title}`}
             </p>
             <p className="mx-auto mt-3 max-w-md text-sm">
-              Primeiro ouves a explicação completa. Depois praticas comigo e fazes uma provinha para
-              abrir o próximo tema.
+              {language !== "pt"
+                ? "First you listen to the full explanation. Then you practice with me and take a short quiz to open the next theme."
+                : "Primeiro ouves a explicação completa. Depois praticas comigo e fazes uma provinha para abrir o próximo tema."}
             </p>
           </div>
           <ThemeLine topic={topic} />
@@ -403,7 +410,7 @@ export function ClassOneLesson({
             className="mx-auto mt-4 h-auto w-full max-w-sm rounded-2xl py-4 font-display text-lg font-bold"
           >
             <Volume2 className="h-6 w-6" />
-            Começar aula com voz
+            {language === "b2" ? "Start the lesson with voice" : "Começar aula com voz"}
           </Button>
         </div>
       ) : phase === "break" ? (
@@ -417,8 +424,10 @@ export function ClassOneLesson({
         <div className="flex min-h-0 flex-1 flex-col overflow-y-auto pb-3">
           <ClassOneStudio
             topicId={topic.id}
-            title={topic.title}
-            eyebrow={`${guidedClassNumber(topic.id)}ª CLASSE / TEMA ${topic.id.split(".")[1]} · APRESENTAÇÃO`}
+            title={language === "pt" ? topic.title : englishLesson(topic.id)?.[0] ?? topic.title}
+            eyebrow={language === "pt"
+              ? `${guidedClassNumber(topic.id)}ª CLASSE / TEMA ${topic.id.split(".")[1]} · APRESENTAÇÃO`
+              : `CLASS ${guidedClassNumber(topic.id)} / THEME ${topic.id.split(".")[1]} · INTRODUCTION`}
             scene={blocks[0]?.scene ?? { icons: [topic.emoji] }}
             parts={openingParts}
             elapsed={narration.elapsed}
@@ -435,7 +444,9 @@ export function ClassOneLesson({
           <ClassOneStudio
             topicId={topic.id}
             title={block.title}
-            eyebrow={recoverySources
+            eyebrow={language !== "pt"
+              ? recoverySources ? "RECOVERY EXPLANATION" : `EXPLANATION ${Math.min(blockIndex + 1, blocks.length)} OF ${blocks.length}`
+              : recoverySources
               ? "EXPLICAÇÃO DE RECUPERAÇÃO"
               : `EXPLICAÇÃO ${Math.min(blockIndex + 1, blocks.length)} DE ${blocks.length}`}
             scene={block.scene}
@@ -603,6 +614,19 @@ export function ClassOneLesson({
     </div>
   );
 }
+
+/** B2 classrooms show the stage of the lesson in English. */
+const ENGLISH_PHASE_LABELS: Record<string, string> = {
+  "Apresentação": "Introduction",
+  "Explicação da professora": "Teacher's explanation",
+  "Prática guiada": "Guided practice",
+  "Exercício de tradução": "Translation exercise",
+  "Completar e formar frases": "Complete and build sentences",
+  "Conversa simulada": "Simulated conversation",
+  "Provinha": "Quiz",
+  "Tema conquistado": "Theme completed",
+  "Preparar a provinha": "Getting ready for the quiz",
+};
 
 /** Theme written like a classroom board: one flowing line, commas between expressions, a full stop at the end. */
 function ThemeLine({ topic }: { topic: Topic }) {

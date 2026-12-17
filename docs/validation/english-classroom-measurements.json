@@ -1,0 +1,5066 @@
+[
+  {
+    "id": "foundation-05314",
+    "batch": "b1-01",
+    "text": "Welcome to a new lesson. I am your teacher, and I will explain everything slowly. First you listen and pay attention. Then you practice with me. At the end, you take a short quiz with no help.",
+    "heard": "Welcome to a new lesson. I am your teacher and I will explain everything slowly. First you listen and pay attention. Then you practice with me. At the end, you take a short quiz with no help.",
+    "start": 0.0,
+    "end": 15.858
+  },
+  {
+    "id": "foundation-05315",
+    "batch": "b1-01",
+    "text": "Theme 1. Going to: plans. To talk about a plan you already made, use am, is or are, then going to, then the verb.",
+    "heard": "Theme 1 Going to Plans To talk about a plan you already made, use am, is, or are, then going to. Then the verb.",
+    "start": 15.858,
+    "end": 29.747
+  },
+  {
+    "id": "foundation-05317",
+    "batch": "b1-01",
+    "text": "Welcome back. I am your teacher in this lesson. First you listen to the full explanation. Then you practice each expression with me. At the end, you take a short quiz with no help.",
+    "heard": "Welcome back. I am your teacher in this lesson. First, you listen to the full explanation. Then you practice each expression with me. At the end, you take a short quiz with no help.",
+    "start": 29.747,
+    "end": 43.16
+  },
+  {
+    "id": "foundation-05318",
+    "batch": "b1-01",
+    "text": "Let's listen to the next expression...",
+    "heard": "Let's listen to the next expression.",
+    "start": 43.16,
+    "end": 45.861
+  },
+  {
+    "id": "foundation-05320",
+    "batch": "b1-01",
+    "text": "The plan is already decided. In fast speech you hear gonna, but we write going to.",
+    "heard": "The plan is already decided. In fast speech, you hear gonna, but we write going to.",
+    "start": 45.861,
+    "end": 53.796
+  },
+  {
+    "id": "foundation-05322",
+    "batch": "b1-01",
+    "text": "For example...",
+    "heard": "For example...",
+    "start": 53.796,
+    "end": 55.204
+  },
+  {
+    "id": "foundation-05325",
+    "batch": "b1-01",
+    "text": "Now repeat... take your time.",
+    "heard": "Now repeat. Take your time.",
+    "start": 55.204,
+    "end": 58.158
+  },
+  {
+    "id": "foundation-05327",
+    "batch": "b1-01",
+    "text": "With he, she and it, we use is.",
+    "heard": "With he, she and it, we use is.",
+    "start": 58.158,
+    "end": 63.035
+  },
+  {
+    "id": "foundation-05332",
+    "batch": "b1-01",
+    "text": "For the negative, put not after am, is or are.",
+    "heard": "For the negative, put NOT after am, is, or are.",
+    "start": 63.035,
+    "end": 68.447
+  },
+  {
+    "id": "foundation-05335",
+    "batch": "b1-01",
+    "text": "In a question, are comes before the person.",
+    "heard": "In a question, R comes before the person.",
+    "start": 68.447,
+    "end": 72.275
+  },
+  {
+    "id": "foundation-05338",
+    "batch": "b1-01",
+    "text": "This question asks about a person's plans.",
+    "heard": "This question asks about a person's plans.",
+    "start": 72.275,
+    "end": 75.564
+  },
+  {
+    "id": "foundation-05341",
+    "batch": "b1-01",
+    "text": "Now... a short conversation.",
+    "heard": "Now, a short conversation.",
+    "start": 75.564,
+    "end": 77.971
+  },
+  {
+    "id": "foundation-05342",
+    "batch": "b1-01",
+    "text": "Now just pay attention. You do not need to speak yet. I will explain each expression, show when to use it, compare, and give examples.",
+    "heard": "Now just pay attention. You do not need to speak yet. I will explain each expression, show when to use it, compare, and give examples.",
+    "start": 77.971,
+    "end": 87.983
+  },
+  {
+    "id": "foundation-05348",
+    "batch": "b1-01",
+    "text": "Theme 2. Will: decisions and promises. You saw will in Class 6. We use it for a decision you make now, for a promise, or for a prediction. For plans you already made, use going to.",
+    "heard": "Theme two, will, decisions and promises. You saw will in Class 6. We use it for a decision you make now, for a promise or for a prediction. For plans you already made, use going to.",
+    "start": 87.983,
+    "end": 103.94
+  },
+  {
+    "id": "foundation-05351",
+    "batch": "b1-01",
+    "text": "You decide now, when you hear that a person needs help.",
+    "heard": "You decide now, when you hear that a person needs help.",
+    "start": 103.94,
+    "end": 108.008
+  },
+  {
+    "id": "foundation-05354",
+    "batch": "b1-01",
+    "text": "I'll is the short form of I will.",
+    "heard": "Isle is the short form of I will.",
+    "start": 108.008,
+    "end": 111.38
+  },
+  {
+    "id": "foundation-05359",
+    "batch": "b1-01",
+    "text": "Won't is will not. This is a promise.",
+    "heard": "Won't is will not. This is a promise.",
+    "start": 111.38,
+    "end": 115.751
+  },
+  {
+    "id": "foundation-05364",
+    "batch": "b1-01",
+    "text": "In a question, will comes before the person.",
+    "heard": "In a question, Will comes before the person.",
+    "start": 115.751,
+    "end": 119.434
+  },
+  {
+    "id": "foundation-05367",
+    "batch": "b1-01",
+    "text": "This is a prediction about the future.",
+    "heard": "This is a prediction about the future.",
+    "start": 119.434,
+    "end": 122.157
+  },
+  {
+    "id": "foundation-05374",
+    "batch": "b1-01",
+    "text": "Theme 3. Present continuous for arrangements. When you already arranged something with a person, with a day and a time, you can use the present continuous to talk about the future.",
+    "heard": "Theme 3. Present Continuous for Arrangements When you already arranged something with a person, with a day and a time, you can use the present continuous to talk about the future.",
+    "start": 122.157,
+    "end": 134.605
+  },
+  {
+    "id": "foundation-05377",
+    "batch": "b1-01",
+    "text": "It is already arranged with Ana.",
+    "heard": "It is already arranged with Ana.",
+    "start": 134.605,
+    "end": 137.113
+  },
+  {
+    "id": "foundation-05382",
+    "batch": "b1-01",
+    "text": "The time is already fixed.",
+    "heard": "The time is already fixed.",
+    "start": 137.113,
+    "end": 139.385
+  },
+  {
+    "id": "foundation-05385",
+    "batch": "b1-01",
+    "text": "People often ask this before an invitation.",
+    "heard": "People often ask this before an invitation.",
+    "start": 139.385,
+    "end": 142.703
+  },
+  {
+    "id": "foundation-05388",
+    "batch": "b1-01",
+    "text": "This is the negative. It is already decided: you do not work.",
+    "heard": "This is the negative. It is already decided. You do not work.",
+    "start": 142.703,
+    "end": 147.57
+  },
+  {
+    "id": "foundation-05394",
+    "batch": "b1-01",
+    "text": "Theme 4. Comparing: er than and more than. To compare, short adjectives get er. Long adjectives take more before them. In both cases, than comes next.",
+    "heard": "Theme 4. Comparing. Er than and more than. To compare, short adjectives get er. Long adjectives take more before them. In both cases, than comes next.",
+    "start": 147.57,
+    "end": 162.956
+  },
+  {
+    "id": "foundation-05397",
+    "batch": "b1-01",
+    "text": "Big doubles the g and gets er.",
+    "heard": "Big doubles the G and gets er.",
+    "start": 162.956,
+    "end": 166.098
+  },
+  {
+    "id": "foundation-05404",
+    "batch": "b1-01",
+    "text": "Small plus er.",
+    "heard": "small plus r.",
+    "start": 166.098,
+    "end": 168.209
+  },
+  {
+    "id": "foundation-05409",
+    "batch": "b1-01",
+    "text": "Cheap plus er.",
+    "heard": "Cheap plus er.",
+    "start": 168.209,
+    "end": 170.293
+  },
+  {
+    "id": "foundation-05414",
+    "batch": "b1-01",
+    "text": "Beautiful is a long word. We use more, without er.",
+    "heard": "Beautiful is a long word. We use more without ER.",
+    "start": 170.293,
+    "end": 176.348
+  },
+  {
+    "id": "foundation-05419",
+    "batch": "b1-01",
+    "text": "Expensive is a long word. We say more expensive.",
+    "heard": "Expensive is a long word. We say more expensive.",
+    "start": 176.348,
+    "end": 181.858
+  },
+  {
+    "id": "foundation-05432",
+    "batch": "b1-01",
+    "text": "Theme 5. Better, worse and as... as. Good and bad have their own forms to compare. To say that two things are equal, use as, the adjective, and as again.",
+    "heard": "Theme 5 – Better, worse, and as -as Good and bad have their own forms to compare. To say that two things are equal, use as, the adjective, and as again.",
+    "start": 181.858,
+    "end": 199.319
+  },
+  {
+    "id": "foundation-05435",
+    "batch": "b1-01",
+    "text": "This is the comparative of good. Never say more good.",
+    "heard": "This is the comparative of good. Never say more good.",
+    "start": 199.319,
+    "end": 205.013
+  },
+  {
+    "id": "foundation-05442",
+    "batch": "b1-01",
+    "text": "This is the comparative of bad.",
+    "heard": "This is the comparative of bad.",
+    "start": 205.013,
+    "end": 208.389
+  },
+  {
+    "id": "foundation-05447",
+    "batch": "b1-01",
+    "text": "The two are equal: as, plus the adjective, plus as.",
+    "heard": "The two are equal, as plus the adjective plus as.",
+    "start": 208.389,
+    "end": 214.55
+  },
+  {
+    "id": "foundation-05452",
+    "batch": "b1-01",
+    "text": "With not, you say that one thing is less than the other.",
+    "heard": "With not, you say that one thing is less than the other.",
+    "start": 214.55,
+    "end": 220.103
+  },
+  {
+    "id": "foundation-05462",
+    "batch": "b1-01",
+    "text": "Theme 6. The biggest, the best: superlatives. To say that one thing is above all the others, short adjectives get est and long adjectives take most. The always comes before.",
+    "heard": "Theme 6. The biggest, the best, superlatives. To say that one thing is above all the others, short adjectives get est, and long adjectives take most. The always comes before.",
+    "start": 220.103,
+    "end": 237.697
+  },
+  {
+    "id": "foundation-05465",
+    "batch": "b1-01",
+    "text": "Big doubles the g and gets est.",
+    "heard": "Big doubles the G and gets S'd.",
+    "start": 237.697,
+    "end": 241.507
+  },
+  {
+    "id": "foundation-05470",
+    "batch": "b1-01",
+    "text": "This is a long adjective. We use the most.",
+    "heard": "This is a long adjective. We use the most.",
+    "start": 241.507,
+    "end": 246.04
+  },
+  {
+    "id": "foundation-05477",
+    "batch": "b1-02",
+    "text": "This is the superlative of good.",
+    "heard": "This is the superlative of good.",
+    "start": 0.0,
+    "end": 3.255
+  },
+  {
+    "id": "foundation-05484",
+    "batch": "b1-02",
+    "text": "This is the superlative of bad.",
+    "heard": "This is the superlative of bad.",
+    "start": 3.255,
+    "end": 6.49
+  },
+  {
+    "id": "foundation-05489",
+    "batch": "b1-02",
+    "text": "Cheap plus est.",
+    "heard": "Cheap plus Est.",
+    "start": 6.49,
+    "end": 9.626
+  },
+  {
+    "id": "foundation-05499",
+    "batch": "b1-02",
+    "text": "Theme 7. Much, many, a lot of and a little. Things you can count one by one use many. Things you cannot count, like water and money, use much. A lot of works for both.",
+    "heard": "Theme 7. Much, many, a lot of, and a little. Things you can count one by one use many. Things you cannot count, like water and money, use much. A lot of works for both.",
+    "start": 9.626,
+    "end": 28.15
+  },
+  {
+    "id": "foundation-05502",
+    "batch": "b1-02",
+    "text": "You can count books, so we use many.",
+    "heard": "You can count books, so we use many.",
+    "start": 28.15,
+    "end": 32.484
+  },
+  {
+    "id": "foundation-05507",
+    "batch": "b1-02",
+    "text": "You cannot count water, so we use much. We use it mostly in questions and negatives.",
+    "heard": "You cannot count water, so we use much. We use it mostly in questions and negatives.",
+    "start": 32.484,
+    "end": 39.068
+  },
+  {
+    "id": "foundation-05512",
+    "batch": "b1-02",
+    "text": "A lot of works with things you can count and things you cannot count, in positive sentences.",
+    "heard": "A lot of works with things you can count and things you cannot count in positive sentences.",
+    "start": 39.068,
+    "end": 46.305
+  },
+  {
+    "id": "foundation-05515",
+    "batch": "b1-02",
+    "text": "We use a little with things you cannot count.",
+    "heard": "We use a little with things you cannot count.",
+    "start": 46.305,
+    "end": 50.154
+  },
+  {
+    "id": "foundation-05518",
+    "batch": "b1-02",
+    "text": "You cannot count time, so we use much.",
+    "heard": "You cannot count time, so we use much.",
+    "start": 50.154,
+    "end": 54.158
+  },
+  {
+    "id": "foundation-05527",
+    "batch": "b1-02",
+    "text": "Theme 8. Every, each, all and none. Four words to talk about the whole group, or about nobody in the group.",
+    "heard": "Theme 8, Every, Each, All, and None. Four words to talk about the whole group, or about nobody in the group.",
+    "start": 54.158,
+    "end": 67.1
+  },
+  {
+    "id": "foundation-05529",
+    "batch": "b1-02",
+    "text": "Every looks at the whole group and takes a singular word: every day, every student.",
+    "heard": "Every looks at the whole group and takes a singular word. Every day. Every student.",
+    "start": 67.1,
+    "end": 74.211
+  },
+  {
+    "id": "foundation-05532",
+    "batch": "b1-02",
+    "text": "Each looks at one at a time.",
+    "heard": "Each looks at one at a time.",
+    "start": 74.211,
+    "end": 77.842
+  },
+  {
+    "id": "foundation-05535",
+    "batch": "b1-02",
+    "text": "We use all with a plural word.",
+    "heard": "We use ALL with a plural word.",
+    "start": 77.842,
+    "end": 81.205
+  },
+  {
+    "id": "foundation-05540",
+    "batch": "b1-02",
+    "text": "None means zero in the group.",
+    "heard": "None means zero in the group.",
+    "start": 81.205,
+    "end": 84.365
+  },
+  {
+    "id": "foundation-05547",
+    "batch": "b1-02",
+    "text": "Theme 9. Mine, yours, his, hers, ours, theirs. These words replace the possessive and the thing. You do not say my book. You say mine.",
+    "heard": "Theme 9. Mine, yours, his, hers, ours, theirs. These words replace the possessive and the thing. You do not say my book. You say mine.",
+    "start": 84.365,
+    "end": 100.86
+  },
+  {
+    "id": "foundation-05550",
+    "batch": "b1-02",
+    "text": "Mine replaces my and the thing.",
+    "heard": "Mine replaces my and the thing.",
+    "start": 100.86,
+    "end": 104.346
+  },
+  {
+    "id": "foundation-05555",
+    "batch": "b1-02",
+    "text": "Yours replaces your and the thing. There is no apostrophe.",
+    "heard": "Yours replaces your and the thing. There is no apostrophe.",
+    "start": 104.346,
+    "end": 109.445
+  },
+  {
+    "id": "foundation-05560",
+    "batch": "b1-02",
+    "text": "His is the same word you already know.",
+    "heard": "His is the same word you already know.",
+    "start": 109.445,
+    "end": 112.813
+  },
+  {
+    "id": "foundation-05563",
+    "batch": "b1-02",
+    "text": "Hers replaces her and the thing.",
+    "heard": "Hers replaces her and the thing.",
+    "start": 112.813,
+    "end": 116.44
+  },
+  {
+    "id": "foundation-05566",
+    "batch": "b1-02",
+    "text": "Ours replaces our and the thing.",
+    "heard": "Ours replaces our and the thing.",
+    "start": 116.44,
+    "end": 119.847
+  },
+  {
+    "id": "foundation-05569",
+    "batch": "b1-02",
+    "text": "Theirs replaces their and the thing.",
+    "heard": "There's replaces there and the thing.",
+    "start": 119.847,
+    "end": 123.06
+  },
+  {
+    "id": "foundation-05577",
+    "batch": "b1-02",
+    "text": "Theme 10. Myself, yourself and the others. We use them when the action comes back to the same person, or to say that a person did something alone.",
+    "heard": "Theme 10, myself, yourself, and the others. We use them when the action comes back to the same person, or to say that a person did something alone.",
+    "start": 123.06,
+    "end": 135.066
+  },
+  {
+    "id": "foundation-05580",
+    "batch": "b1-02",
+    "text": "We use it for I.",
+    "heard": "We use it for I.",
+    "start": 135.066,
+    "end": 137.16
+  },
+  {
+    "id": "foundation-05587",
+    "batch": "b1-02",
+    "text": "We use it for you, one person.",
+    "heard": "We use it for you, one person.",
+    "start": 137.16,
+    "end": 139.932
+  },
+  {
+    "id": "foundation-05592",
+    "batch": "b1-02",
+    "text": "We use it for he. Never say hisself.",
+    "heard": "We use it for he, never say himself.",
+    "start": 139.932,
+    "end": 144.05
+  },
+  {
+    "id": "foundation-05597",
+    "batch": "b1-02",
+    "text": "We use it for she.",
+    "heard": "We use it for she.",
+    "start": 144.05,
+    "end": 145.952
+  },
+  {
+    "id": "foundation-05604",
+    "batch": "b1-02",
+    "text": "We use it for things and animals.",
+    "heard": "We use it for things and animals.",
+    "start": 145.952,
+    "end": 148.798
+  },
+  {
+    "id": "foundation-05613",
+    "batch": "b1-02",
+    "text": "Theme 11. Ourselves, yourselves, themselves. In the plural, self changes to selves.",
+    "heard": "Theme 11, ourselves, yourselves, themselves. In the plural, self changes to selves.",
+    "start": 148.798,
+    "end": 158.025
+  },
+  {
+    "id": "foundation-05616",
+    "batch": "b1-02",
+    "text": "We use it for we.",
+    "heard": "We use it for we.",
+    "start": 158.025,
+    "end": 159.938
+  },
+  {
+    "id": "foundation-05623",
+    "batch": "b1-02",
+    "text": "We use it for you, many people.",
+    "heard": "We use it for you, many people.",
+    "start": 159.938,
+    "end": 162.875
+  },
+  {
+    "id": "foundation-05628",
+    "batch": "b1-02",
+    "text": "We use it for they. Never say theirselves.",
+    "heard": "We use it for they, never say their selves.",
+    "start": 162.875,
+    "end": 166.911
+  },
+  {
+    "id": "foundation-05637",
+    "batch": "b1-02",
+    "text": "Theme 12. Would like and would you like. You already use I'd like as a ready sentence. I'd is I would. Would like is a polite way to say want.",
+    "heard": "Theme 12. Would like and would you like? You already use I'd like as a ready sentence. I'd is I would. Would like is a polite way to say want.",
+    "start": 166.911,
+    "end": 180.275
+  },
+  {
+    "id": "foundation-05640",
+    "batch": "b1-02",
+    "text": "This is a polite way to ask for something.",
+    "heard": "This is a polite way to ask for something.",
+    "start": 180.275,
+    "end": 183.31
+  },
+  {
+    "id": "foundation-05643",
+    "batch": "b1-02",
+    "text": "Before a verb, use to: I'd like to go.",
+    "heard": "Before a verb, use TO. I'd like to go.",
+    "start": 183.31,
+    "end": 187.447
+  },
+  {
+    "id": "foundation-05648",
+    "batch": "b1-02",
+    "text": "This is a polite way to offer something.",
+    "heard": "This is a polite way to offer something.",
+    "start": 187.447,
+    "end": 190.28
+  },
+  {
+    "id": "foundation-05651",
+    "batch": "b1-02",
+    "text": "Say this to accept.",
+    "heard": "Say this to accept.",
+    "start": 190.28,
+    "end": 192.161
+  },
+  {
+    "id": "foundation-05656",
+    "batch": "b1-02",
+    "text": "Say this to refuse in a polite way.",
+    "heard": "Say this to refuse in a polite way.",
+    "start": 192.161,
+    "end": 196.511
+  },
+  {
+    "id": "foundation-05663",
+    "batch": "b1-02",
+    "text": "Theme 13. Real life: invitations and the phone. You are going to invite a person, accept, refuse in a kind way, and ask a person to call you back.",
+    "heard": "Theme 13, real life, invitations and the phone. You are going to invite a person, accept, refuse in a kind way, and ask a person to call you back.",
+    "start": 196.511,
+    "end": 212.954
+  },
+  {
+    "id": "foundation-05666",
+    "batch": "b1-02",
+    "text": "This is a polite invitation.",
+    "heard": "This is a polite invitation.",
+    "start": 212.954,
+    "end": 215.904
+  },
+  {
+    "id": "foundation-05671",
+    "batch": "b1-02",
+    "text": "Say this to accept and show you are happy.",
+    "heard": "Say this to accept and show you are happy.",
+    "start": 215.904,
+    "end": 220.181
+  },
+  {
+    "id": "foundation-05674",
+    "batch": "b1-02",
+    "text": "Say this to refuse, but leave the door open.",
+    "heard": "Say this to refuse, but leave the door open.",
+    "start": 220.181,
+    "end": 224.765
+  },
+  {
+    "id": "foundation-05679",
+    "batch": "b1-02",
+    "text": "Here back means return, like in Class 6.",
+    "heard": "Here, back means return, like in class 6.",
+    "start": 224.765,
+    "end": 229.563
+  },
+  {
+    "id": "foundation-05682",
+    "batch": "b1-02",
+    "text": "This is a simple and polite way to refuse.",
+    "heard": "This is a simple and polite way to refuse.",
+    "start": 229.563,
+    "end": 234.301
+  },
+  {
+    "id": "foundation-05689",
+    "batch": "b1-02",
+    "text": "Theme 14. Giving opinions. You are going to say what you think, and agree or disagree with respect.",
+    "heard": "Theme 14 – Giving Opinions You are going to say what you think and agree or disagree with respect.",
+    "start": 234.301,
+    "end": 244.007
+  },
+  {
+    "id": "foundation-05692",
+    "batch": "b1-02",
+    "text": "I think opens an opinion.",
+    "heard": "I think opens an opinion.",
+    "start": 244.007,
+    "end": 247.911
+  },
+  {
+    "id": "foundation-05695",
+    "batch": "b1-02",
+    "text": "This is a more careful way to start an opinion.",
+    "heard": "This is a more careful way to start an opinion.",
+    "start": 247.911,
+    "end": 251.297
+  },
+  {
+    "id": "foundation-05700",
+    "batch": "b1-02",
+    "text": "Be careful: we do not say I am agree.",
+    "heard": "Be careful. We do not say, I am agree.",
+    "start": 251.297,
+    "end": 255.596
+  },
+  {
+    "id": "foundation-05705",
+    "batch": "b1-02",
+    "text": "You can also say I disagree.",
+    "heard": "You can also say, I disagree.",
+    "start": 255.596,
+    "end": 259.116
+  },
+  {
+    "id": "foundation-05708",
+    "batch": "b1-02",
+    "text": "Use it to ask for the other person's opinion.",
+    "heard": "Use it to ask for the other person's opinion.",
+    "start": 259.116,
+    "end": 262.8
+  },
+  {
+    "id": "foundation-05715",
+    "batch": "b1-03",
+    "text": "Theme 15. Final conversation: arranging to meet. You are going to put plans, invitations and comparisons together to arrange a meeting.",
+    "heard": "Theme 15, Final Conversation, Arranging to Meet. You are going to put plans, invitations, and comparisons together to arrange a meeting.",
+    "start": 0.0,
+    "end": 13.411
+  },
+  {
+    "id": "foundation-05718",
+    "batch": "b1-03",
+    "text": "This opens the conversation before the invitation.",
+    "heard": "This opens the conversation before the invitation.",
+    "start": 13.411,
+    "end": 18.271
+  },
+  {
+    "id": "foundation-05723",
+    "batch": "b1-03",
+    "text": "Have lunch means to eat lunch.",
+    "heard": "Have lunch means to eat lunch.",
+    "start": 18.271,
+    "end": 22.591
+  },
+  {
+    "id": "foundation-05726",
+    "batch": "b1-03",
+    "text": "We use going to for the plan.",
+    "heard": "We use going to for the plan.",
+    "start": 22.591,
+    "end": 26.588
+  },
+  {
+    "id": "foundation-05729",
+    "batch": "b1-03",
+    "text": "This is a comparison to choose the place.",
+    "heard": "This is a comparison to choose the place.",
+    "start": 26.588,
+    "end": 30.729
+  },
+  {
+    "id": "foundation-05732",
+    "batch": "b1-03",
+    "text": "We use will for the final promise.",
+    "heard": "We use will for the final promise.",
+    "start": 30.729,
+    "end": 34.818
+  },
+  {
+    "id": "foundation-05739",
+    "batch": "b1-03",
+    "text": "Theme 1. Advice. To give advice, use should. Had better is stronger advice. People use it a lot in the United States.",
+    "heard": "Theme 1. Advice. To give advice, use SHOULD. Had better is stronger advice. People use it a lot in the United States.",
+    "start": 34.818,
+    "end": 46.486
+  },
+  {
+    "id": "foundation-05742",
+    "batch": "b1-03",
+    "text": "Should, plus the verb in its normal form, without to.",
+    "heard": "Should plus the verb in its normal form without to.",
+    "start": 46.486,
+    "end": 51.783
+  },
+  {
+    "id": "foundation-05747",
+    "batch": "b1-03",
+    "text": "Shouldn't is should not.",
+    "heard": "Shouldn't is should not.",
+    "start": 51.783,
+    "end": 55.036
+  },
+  {
+    "id": "foundation-05752",
+    "batch": "b1-03",
+    "text": "You'd better is you had better. It is strong advice, almost a warning.",
+    "heard": "You'd better is you had better. It is strong advice, almost a warning.",
+    "start": 55.036,
+    "end": 61.529
+  },
+  {
+    "id": "foundation-05755",
+    "batch": "b1-03",
+    "text": "This is a ready sentence for personal advice. We say were, even with I.",
+    "heard": "This is a ready sentence for personal advice. We said were even with I.",
+    "start": 61.529,
+    "end": 68.481
+  },
+  {
+    "id": "foundation-05758",
+    "batch": "b1-03",
+    "text": "Use it to ask for advice.",
+    "heard": "Use it to ask for advice.",
+    "start": 68.481,
+    "end": 71.36
+  },
+  {
+    "id": "foundation-05765",
+    "batch": "b1-03",
+    "text": "Theme 2. Obligation. Must and have to say that something is necessary. Be careful with the negative: mustn't means it is forbidden, and don't have to means it is not necessary.",
+    "heard": "Theme 2. Obligation. Must and have to say that something is necessary. Be careful with the negative. Mustn't means it is forbidden, and don't have to means it is not necessary.",
+    "start": 71.36,
+    "end": 86.61
+  },
+  {
+    "id": "foundation-05768",
+    "batch": "b1-03",
+    "text": "Must, plus the verb in its normal form. It is a strong obligation.",
+    "heard": "Must plus the verb in its normal form. It is a strong obligation.",
+    "start": 86.61,
+    "end": 92.288
+  },
+  {
+    "id": "foundation-05773",
+    "batch": "b1-03",
+    "text": "Have to is the most common form in everyday American English.",
+    "heard": "Half -to is the most common form in everyday American English.",
+    "start": 92.288,
+    "end": 97.152
+  },
+  {
+    "id": "foundation-05778",
+    "batch": "b1-03",
+    "text": "It is not necessary. You can, if you want.",
+    "heard": "It is not necessary. You can if you want.",
+    "start": 97.152,
+    "end": 100.75
+  },
+  {
+    "id": "foundation-05781",
+    "batch": "b1-03",
+    "text": "Mustn't means it is forbidden. Do not confuse it with don't have to.",
+    "heard": "Mustn't means it is forbidden. Do not confuse it with don't have to.",
+    "start": 100.75,
+    "end": 106.174
+  },
+  {
+    "id": "foundation-05784",
+    "batch": "b1-03",
+    "text": "We make the question with do.",
+    "heard": "We make the question with do.",
+    "start": 106.174,
+    "end": 108.921
+  },
+  {
+    "id": "foundation-05791",
+    "batch": "b1-03",
+    "text": "Theme 3. Polite requests. Three polite ways to ask. Could you and would you ask a person to do something. May I asks for permission.",
+    "heard": "Theme 3 – Polite Requests 3 polite ways to ask Could you and would you ask a person to do something? May I ask for permission?",
+    "start": 108.921,
+    "end": 121.331
+  },
+  {
+    "id": "foundation-05794",
+    "batch": "b1-03",
+    "text": "It is more polite than can you.",
+    "heard": "It is more polite than can you.",
+    "start": 121.331,
+    "end": 124.329
+  },
+  {
+    "id": "foundation-05799",
+    "batch": "b1-03",
+    "text": "This is a polite request with would.",
+    "heard": "This is a polite request with wood.",
+    "start": 124.329,
+    "end": 127.471
+  },
+  {
+    "id": "foundation-05804",
+    "batch": "b1-03",
+    "text": "May I asks for permission, in a formal way.",
+    "heard": "May I ask for permission in a formal way?",
+    "start": 127.471,
+    "end": 131.357
+  },
+  {
+    "id": "foundation-05806",
+    "batch": "b1-03",
+    "text": "Of course",
+    "heard": "Of course.",
+    "start": 131.357,
+    "end": 132.681
+  },
+  {
+    "id": "foundation-05807",
+    "batch": "b1-03",
+    "text": "This is a friendly answer to a request.",
+    "heard": "This is a friendly answer to a request.",
+    "start": 132.681,
+    "end": 135.655
+  },
+  {
+    "id": "foundation-05810",
+    "batch": "b1-03",
+    "text": "This is a polite way to say no.",
+    "heard": "This is a polite way to say no.",
+    "start": 135.655,
+    "end": 138.483
+  },
+  {
+    "id": "foundation-05817",
+    "batch": "b1-03",
+    "text": "Theme 4. Irregular participles, part 1. To say what you have done in your life, use have or has, plus the participle of the verb. Today you learn the participle of five irregular verbs from Class 8.",
+    "heard": "Theme 4 Irregular Participals, Part 1 To say what you have done in your life, use HAVE or HAS plus the participle of the verb. Today, you learn the participle of 5 irregular verbs from Class 8.",
+    "start": 138.483,
+    "end": 154.322
+  },
+  {
+    "id": "foundation-05820",
+    "batch": "b1-03",
+    "text": "Gone is the participle of go.",
+    "heard": "Gone is the participle of Go.",
+    "start": 154.322,
+    "end": 157.095
+  },
+  {
+    "id": "foundation-05825",
+    "batch": "b1-03",
+    "text": "Had is the participle of have.",
+    "heard": "Had is the participle of half.",
+    "start": 157.095,
+    "end": 159.939
+  },
+  {
+    "id": "foundation-05832",
+    "batch": "b1-03",
+    "text": "Done is the participle of do.",
+    "heard": "Done is the participle of do.",
+    "start": 159.939,
+    "end": 162.879
+  },
+  {
+    "id": "foundation-05839",
+    "batch": "b1-03",
+    "text": "Eaten is the participle of eat.",
+    "heard": "Eaton is the participle of Eat.",
+    "start": 162.879,
+    "end": 165.731
+  },
+  {
+    "id": "foundation-05844",
+    "batch": "b1-03",
+    "text": "Drunk is the participle of drink.",
+    "heard": "Drunk is the participle of Drink.",
+    "start": 165.731,
+    "end": 168.515
+  },
+  {
+    "id": "foundation-05848",
+    "batch": "b1-03",
+    "text": "Theme 5. Irregular participles, part 2. To say what you have done in your life, use have or has, plus the participle of the verb. Today you learn the participle of five irregular verbs from Class 8.",
+    "heard": "Theme 5. Irregular Participals, Part 2 To say what you have done in your life, use HAVE or HAS plus the participle of the verb. Today, you learn the participle of 5 irregular verbs from Class 8.",
+    "start": 168.515,
+    "end": 185.421
+  },
+  {
+    "id": "foundation-05851",
+    "batch": "b1-03",
+    "text": "Seen is the participle of see.",
+    "heard": "Scene is the participle of C.",
+    "start": 185.421,
+    "end": 189.532
+  },
+  {
+    "id": "foundation-05858",
+    "batch": "b1-03",
+    "text": "Come is the same as the normal form.",
+    "heard": "Come is the same as the normal form.",
+    "start": 189.532,
+    "end": 193.418
+  },
+  {
+    "id": "foundation-05865",
+    "batch": "b1-03",
+    "text": "In American English, the participle of get is gotten.",
+    "heard": "In American English, the participle of get is gotten.",
+    "start": 193.418,
+    "end": 198.698
+  },
+  {
+    "id": "foundation-05870",
+    "batch": "b1-03",
+    "text": "Made is the same as the past.",
+    "heard": "Made is the same as the past.",
+    "start": 198.698,
+    "end": 202.119
+  },
+  {
+    "id": "foundation-05875",
+    "batch": "b1-03",
+    "text": "Taken is the participle of take.",
+    "heard": "Taken is the participle of take.",
+    "start": 202.119,
+    "end": 205.654
+  },
+  {
+    "id": "foundation-05881",
+    "batch": "b1-03",
+    "text": "Theme 6. Irregular participles, part 3. To say what you have done in your life, use have or has, plus the participle of the verb. Today you learn the participle of five irregular verbs from Class 8.",
+    "heard": "Theme 6, Irregular Participals Part 3 To say what you have done in your life, use HAVE or HAS plus the participle of the verb. Today, you learn the participle of five irregular verbs from Class 8.",
+    "start": 205.654,
+    "end": 223.958
+  },
+  {
+    "id": "foundation-05884",
+    "batch": "b1-03",
+    "text": "Bought is the same as the past.",
+    "heard": "But is the same as the past.",
+    "start": 223.958,
+    "end": 227.49
+  },
+  {
+    "id": "foundation-05888",
+    "batch": "b1-03",
+    "text": "Said is the same as the past.",
+    "heard": "Said is the same as the past.",
+    "start": 227.49,
+    "end": 230.473
+  },
+  {
+    "id": "foundation-05895",
+    "batch": "b1-03",
+    "text": "Given is the participle of give.",
+    "heard": "Given is the participle of give.",
+    "start": 230.473,
+    "end": 234.07
+  },
+  {
+    "id": "foundation-05900",
+    "batch": "b1-03",
+    "text": "Written is the participle of write. It has two t's.",
+    "heard": "Written is the participle of right. It has two T's.",
+    "start": 234.07,
+    "end": 238.979
+  },
+  {
+    "id": "foundation-05906",
+    "batch": "b1-03",
+    "text": "Read has the same spelling, and it sounds like red, like in the past.",
+    "heard": "Red has the same spelling, and it sounds like red, like in the past.",
+    "start": 238.979,
+    "end": 244.96
+  },
+  {
+    "id": "foundation-05910",
+    "batch": "b1-04",
+    "text": "Theme 7. Irregular participles, part 4. To say what you have done in your life, use have or has, plus the participle of the verb. Today you learn the participle of five irregular verbs from Class 8.",
+    "heard": "Theme 7. Irregular Participals, Part 4 To say what you have done in your life, use HAVE or HAS plus the participle of the verb. Today, you will learn the participle of five irregular verbs from Class 8.",
+    "start": 0.0,
+    "end": 18.256
+  },
+  {
+    "id": "foundation-05913",
+    "batch": "b1-04",
+    "text": "Slept is the same as the past.",
+    "heard": "Slept is the same as the past.",
+    "start": 18.256,
+    "end": 21.836
+  },
+  {
+    "id": "foundation-05917",
+    "batch": "b1-04",
+    "text": "Spoken is the participle of speak.",
+    "heard": "Spoken is the participle of speak.",
+    "start": 21.836,
+    "end": 25.591
+  },
+  {
+    "id": "foundation-05924",
+    "batch": "b1-04",
+    "text": "Left is the same as the past.",
+    "heard": "Left is the same as the past.",
+    "start": 25.591,
+    "end": 29.082
+  },
+  {
+    "id": "foundation-05929",
+    "batch": "b1-04",
+    "text": "Found is the same as the past.",
+    "heard": "Found is the same as the past.",
+    "start": 29.082,
+    "end": 32.059
+  },
+  {
+    "id": "foundation-05936",
+    "batch": "b1-04",
+    "text": "Known is the participle of know. We use it for something that started before and continues now.",
+    "heard": "Known is the participle of no. We use it for something that started before and continues now.",
+    "start": 32.059,
+    "end": 41.32
+  },
+  {
+    "id": "foundation-05942",
+    "batch": "b1-04",
+    "text": "Theme 8. Irregular participles, part 5. To say what you have done in your life, use have or has, plus the participle of the verb. Today you learn the participle of five irregular verbs from Class 8.",
+    "heard": "Theme 8. Irregular Participals Part 5. To say what you have done in your life, use HAVE or HAS plus the participle of the verb. Today, you learn the participle of 5 Irregular Verbs from Class 8.",
+    "start": 41.32,
+    "end": 58.445
+  },
+  {
+    "id": "foundation-05945",
+    "batch": "b1-04",
+    "text": "Thought is the same as the past.",
+    "heard": "Thought is the same as the past.",
+    "start": 58.445,
+    "end": 61.138
+  },
+  {
+    "id": "foundation-05950",
+    "batch": "b1-04",
+    "text": "Told is the same as the past.",
+    "heard": "Told is the same as the past.",
+    "start": 61.138,
+    "end": 64.481
+  },
+  {
+    "id": "foundation-05957",
+    "batch": "b1-04",
+    "text": "Met is the same as the past.",
+    "heard": "Met is the same as the past.",
+    "start": 64.481,
+    "end": 68.27
+  },
+  {
+    "id": "foundation-05964",
+    "batch": "b1-04",
+    "text": "Paid is the same as the past.",
+    "heard": "Paid is the same as the past.",
+    "start": 68.27,
+    "end": 71.612
+  },
+  {
+    "id": "foundation-05969",
+    "batch": "b1-04",
+    "text": "Begun is the participle of begin.",
+    "heard": "BEGUN is the participle of BEGIN.",
+    "start": 71.612,
+    "end": 75.617
+  },
+  {
+    "id": "foundation-05973",
+    "batch": "b1-04",
+    "text": "Theme 9. Have you ever? Never, yet and already. With the present perfect you talk about life experiences, and you do not say when. Ever asks about any time in your life. Never means not one time. Yet comes at the end of the sentence. You already know already from Class 6.",
+    "heard": "Theme 9. Have you ever, never, yet, and already? With the present perfect, you talk about life experiences, and you do not say when. Ever asks about any time in your life. Never means not one time. Yet comes at the end of the sentence. You already know already from Class 6.",
+    "start": 75.617,
+    "end": 101.407
+  },
+  {
+    "id": "foundation-05976",
+    "batch": "b1-04",
+    "text": "Ever asks about any moment in your life. Been to means you went and came back.",
+    "heard": "Ever asks about any moment in your life. Then to means you went and came back.",
+    "start": 101.407,
+    "end": 108.857
+  },
+  {
+    "id": "foundation-05979",
+    "batch": "b1-04",
+    "text": "Never comes between have and the participle.",
+    "heard": "Never comes between have and the participle.",
+    "start": 108.857,
+    "end": 113.478
+  },
+  {
+    "id": "foundation-05984",
+    "batch": "b1-04",
+    "text": "Yet comes at the end, in negatives and questions.",
+    "heard": "yet comes at the end in negatives and questions.",
+    "start": 113.478,
+    "end": 117.548
+  },
+  {
+    "id": "foundation-05987",
+    "batch": "b1-04",
+    "text": "Already comes between have and the participle.",
+    "heard": "Already comes between have and the participle.",
+    "start": 117.548,
+    "end": 121.761
+  },
+  {
+    "id": "foundation-05990",
+    "batch": "b1-04",
+    "text": "This is a short answer. We repeat have.",
+    "heard": "This is a short answer. We repeat, have.",
+    "start": 121.761,
+    "end": 126.021
+  },
+  {
+    "id": "foundation-05999",
+    "batch": "b1-04",
+    "text": "Theme 10. Real conditions. To talk about something that can really happen, use if plus the present, and will in the other part. We do not use will after if.",
+    "heard": "Theme 10, real conditions. To talk about something that can really happen, use IF plus the present, and WILL in the other part. We do not use WILL after IF.",
+    "start": 126.021,
+    "end": 140.837
+  },
+  {
+    "id": "foundation-06002",
+    "batch": "b1-04",
+    "text": "If plus the present, and then will.",
+    "heard": "if, plus the present, and then will.",
+    "start": 140.837,
+    "end": 143.952
+  },
+  {
+    "id": "foundation-06007",
+    "batch": "b1-04",
+    "text": "The condition is in the present: if you study.",
+    "heard": "The condition is in the present, if you study.",
+    "start": 143.952,
+    "end": 148.09
+  },
+  {
+    "id": "foundation-06012",
+    "batch": "b1-04",
+    "text": "The order can change. There is no comma when if is in the middle.",
+    "heard": "The order can change. There is no comma when IF is in the middle.",
+    "start": 148.09,
+    "end": 153.198
+  },
+  {
+    "id": "foundation-06015",
+    "batch": "b1-04",
+    "text": "The two parts can be negative.",
+    "heard": "The two parts can be negative.",
+    "start": 153.198,
+    "end": 156.455
+  },
+  {
+    "id": "foundation-06021",
+    "batch": "b1-04",
+    "text": "Theme 11. Keeping the conversation going and asking for help to understand. Short sentences to show interest, and to ask a person to repeat or explain.",
+    "heard": "Theme 11. Keeping the conversation going and asking for help to understand. Short sentences to show interest and to ask a person to repeat or explain.",
+    "start": 156.455,
+    "end": 168.09
+  },
+  {
+    "id": "foundation-06024",
+    "batch": "b1-04",
+    "text": "It shows interest or surprise.",
+    "heard": "It shows interest or surprise.",
+    "start": 168.09,
+    "end": 171.095
+  },
+  {
+    "id": "foundation-06029",
+    "batch": "b1-04",
+    "text": "It invites the other person to continue.",
+    "heard": "It invites the other person to continue.",
+    "start": 171.095,
+    "end": 174.323
+  },
+  {
+    "id": "foundation-06032",
+    "batch": "b1-04",
+    "text": "Use it when you did not hear well.",
+    "heard": "Use it when you did not hear well.",
+    "start": 174.323,
+    "end": 177.131
+  },
+  {
+    "id": "foundation-06035",
+    "batch": "b1-04",
+    "text": "Use it when you heard the words, but you did not understand the idea.",
+    "heard": "Use it when you heard the words, but you did not understand the idea.",
+    "start": 177.131,
+    "end": 182.995
+  },
+  {
+    "id": "foundation-06040",
+    "batch": "b1-04",
+    "text": "It shows that you understood.",
+    "heard": "It shows that you understood.",
+    "start": 182.995,
+    "end": 185.871
+  },
+  {
+    "id": "foundation-06047",
+    "batch": "b1-04",
+    "text": "Theme 12. Solving problems. You are going to explain that something does not work, and ask for help.",
+    "heard": "Theme 12, Solving Problems You are going to explain that something does not work and ask for help.",
+    "start": 185.871,
+    "end": 195.197
+  },
+  {
+    "id": "foundation-06050",
+    "batch": "b1-04",
+    "text": "Work also means to function.",
+    "heard": "Work also means to function.",
+    "start": 195.197,
+    "end": 198.305
+  },
+  {
+    "id": "foundation-06053",
+    "batch": "b1-04",
+    "text": "Use it when you do not know exactly what the problem is.",
+    "heard": "Use it when you do not know exactly what the problem is.",
+    "start": 198.305,
+    "end": 203.118
+  },
+  {
+    "id": "foundation-06057",
+    "batch": "b1-04",
+    "text": "This is a direct way to ask for help.",
+    "heard": "This is a direct way to ask for help.",
+    "start": 203.118,
+    "end": 206.483
+  },
+  {
+    "id": "foundation-06062",
+    "batch": "b1-04",
+    "text": "Broken means it is in pieces, or it does not work.",
+    "heard": "Broken means it is in pieces or it does not work.",
+    "start": 206.483,
+    "end": 211.305
+  },
+  {
+    "id": "foundation-06065",
+    "batch": "b1-04",
+    "text": "Fix means to repair.",
+    "heard": "Fix means to repair.",
+    "start": 211.305,
+    "end": 214.798
+  },
+  {
+    "id": "foundation-06072",
+    "batch": "b1-04",
+    "text": "Theme 13. Real life: travel and the airport. Sentences for the airport, from the desk to the gate.",
+    "heard": "Theme 13, real life, travel, and the airport. Sentences for the airport, from the desk to the gate.",
+    "start": 214.798,
+    "end": 223.124
+  },
+  {
+    "id": "foundation-06075",
+    "batch": "b1-04",
+    "text": "This is the document you need to travel to another country.",
+    "heard": "This is the document you need to travel to another country.",
+    "start": 223.124,
+    "end": 227.745
+  },
+  {
+    "id": "foundation-06080",
+    "batch": "b1-04",
+    "text": "This is the trip by plane.",
+    "heard": "This is the trip by plane.",
+    "start": 227.745,
+    "end": 231.279
+  },
+  {
+    "id": "foundation-06087",
+    "batch": "b1-04",
+    "text": "This is the place where you get on the plane.",
+    "heard": "This is the place where you get on the plane.",
+    "start": 231.279,
+    "end": 234.253
+  },
+  {
+    "id": "foundation-06092",
+    "batch": "b1-04",
+    "text": "These are your bags. It has no plural: my luggage.",
+    "heard": "These are your bags. It has no plural. My luggage.",
+    "start": 234.253,
+    "end": 239.16
+  },
+  {
+    "id": "foundation-06097",
+    "batch": "b1-05",
+    "text": "This is the paper, or the screen, that lets you get on the plane.",
+    "heard": "This is the paper or the screen that lets you get on the plane.",
+    "start": 0.0,
+    "end": 4.981
+  },
+  {
+    "id": "foundation-06102",
+    "batch": "b1-05",
+    "text": "Use it when the flight leaves later.",
+    "heard": "Use it when the flight leaves later.",
+    "start": 4.981,
+    "end": 8.347
+  },
+  {
+    "id": "foundation-06114",
+    "batch": "b1-05",
+    "text": "Theme 14. Real life: the bank and services. Words and requests to take care of money at the bank.",
+    "heard": "Theme 14. Real life. The bank and services. Words and requests to take care of money at the bank.",
+    "start": 8.347,
+    "end": 17.475
+  },
+  {
+    "id": "foundation-06117",
+    "batch": "b1-05",
+    "text": "This is your account at the bank.",
+    "heard": "This is your account at the bank.",
+    "start": 17.475,
+    "end": 20.227
+  },
+  {
+    "id": "foundation-06124",
+    "batch": "b1-05",
+    "text": "These are bills and coins.",
+    "heard": "These are bills and coins.",
+    "start": 20.227,
+    "end": 23.19
+  },
+  {
+    "id": "foundation-06129",
+    "batch": "b1-05",
+    "text": "This is the machine where you take out money. We say the letters: A, T, M.",
+    "heard": "This is the machine where you take out money. We say the letters A -T -M.",
+    "start": 23.19,
+    "end": 29.823
+  },
+  {
+    "id": "foundation-06134",
+    "batch": "b1-05",
+    "text": "It means to take money out of your account.",
+    "heard": "It means to take money out of your account.",
+    "start": 29.823,
+    "end": 33.478
+  },
+  {
+    "id": "foundation-06139",
+    "batch": "b1-05",
+    "text": "It means to put money in your account.",
+    "heard": "It means to put money in your account.",
+    "start": 33.478,
+    "end": 36.867
+  },
+  {
+    "id": "foundation-06144",
+    "batch": "b1-05",
+    "text": "This is the money the bank charges for a service.",
+    "heard": "This is the money the bank charges for a service.",
+    "start": 36.867,
+    "end": 40.761
+  },
+  {
+    "id": "foundation-06156",
+    "batch": "b1-05",
+    "text": "Theme 15. Real life: the job interview. You are going to introduce yourself and talk about your experience in an interview.",
+    "heard": "Theme 15, real life, the job interview. You are going to introduce yourself and talk about your experience in an interview.",
+    "start": 40.761,
+    "end": 50.385
+  },
+  {
+    "id": "foundation-06159",
+    "batch": "b1-05",
+    "text": "This is the conversation to get a job.",
+    "heard": "This is the conversation to get a job.",
+    "start": 50.385,
+    "end": 53.723
+  },
+  {
+    "id": "foundation-06166",
+    "batch": "b1-05",
+    "text": "This is what you have already done at work.",
+    "heard": "This is what you have already done at work.",
+    "start": 53.723,
+    "end": 57.063
+  },
+  {
+    "id": "foundation-06171",
+    "batch": "b1-05",
+    "text": "These are the things you can do well.",
+    "heard": "These are the things you can do well.",
+    "start": 57.063,
+    "end": 59.733
+  },
+  {
+    "id": "foundation-06176",
+    "batch": "b1-05",
+    "text": "This is the money you get for your work.",
+    "heard": "This is the money you get for your work.",
+    "start": 59.733,
+    "end": 62.724
+  },
+  {
+    "id": "foundation-06181",
+    "batch": "b1-05",
+    "text": "This is the document with your studies and your jobs. It is the American word.",
+    "heard": "This is the document with your studies and your jobs. It is the American word.",
+    "start": 62.724,
+    "end": 68.184
+  },
+  {
+    "id": "foundation-06186",
+    "batch": "b1-05",
+    "text": "We use the present perfect to talk about experience. As a, plus the job.",
+    "heard": "We use the present perfect to talk about experience as a plus the job",
+    "start": 68.184,
+    "end": 74.726
+  },
+  {
+    "id": "foundation-06196",
+    "batch": "b1-05",
+    "text": "Theme 16. Everyday phrasal verbs, part 1. A phrasal verb is a verb plus a small word that changes its meaning. Learn the idea of the small word: on means start or put on your body, and off means stop or remove.",
+    "heard": "Theme 16, Everyday Phrasal Verbs Part 1 A phrasal verb is a verb plus a small word that changes its meaning. Learn the idea of the small word. On means start or put on your body, and off means stop or remove.",
+    "start": 74.726,
+    "end": 94.057
+  },
+  {
+    "id": "foundation-06199",
+    "batch": "b1-05",
+    "text": "On gives the idea of making it start.",
+    "heard": "On gives the idea of making it start.",
+    "start": 94.057,
+    "end": 97.357
+  },
+  {
+    "id": "foundation-06204",
+    "batch": "b1-05",
+    "text": "Off gives the idea of making it stop.",
+    "heard": "Off gives the idea of making it stop.",
+    "start": 97.357,
+    "end": 100.41
+  },
+  {
+    "id": "foundation-06211",
+    "batch": "b1-05",
+    "text": "On: you put it on your body.",
+    "heard": "On, you put it on your body.",
+    "start": 100.41,
+    "end": 103.013
+  },
+  {
+    "id": "foundation-06216",
+    "batch": "b1-05",
+    "text": "Off: you remove it from your body. For a plane, it also means to leave the ground.",
+    "heard": "Off, you remove it from your body. For a plane, it also means to leave the ground.",
+    "start": 103.013,
+    "end": 109.161
+  },
+  {
+    "id": "foundation-06221",
+    "batch": "b1-05",
+    "text": "You lift something from the floor, or you go and get a person.",
+    "heard": "You lift something from the floor or you go and get a person.",
+    "start": 109.161,
+    "end": 113.744
+  },
+  {
+    "id": "foundation-06226",
+    "batch": "b1-05",
+    "text": "For: you are trying to find something.",
+    "heard": "Or, you are trying to find something.",
+    "start": 113.744,
+    "end": 116.98
+  },
+  {
+    "id": "foundation-06238",
+    "batch": "b1-05",
+    "text": "Theme 17. Everyday phrasal verbs, part 2. Six more phrasal verbs. The small word out gives the idea of leaving. Back gives the idea of returning.",
+    "heard": "Theme 17, Everyday Phrasal Verbs Part 2 6 more phrasal verbs The small word out gives the idea of leaving. Back gives the idea of returning.",
+    "start": 116.98,
+    "end": 129.538
+  },
+  {
+    "id": "foundation-06241",
+    "batch": "b1-05",
+    "text": "It means to learn a piece of information.",
+    "heard": "It means to learn a piece of information.",
+    "start": 129.538,
+    "end": 132.959
+  },
+  {
+    "id": "foundation-06246",
+    "batch": "b1-05",
+    "text": "It means to stop trying.",
+    "heard": "it means to stop trying.",
+    "start": 132.959,
+    "end": 135.285
+  },
+  {
+    "id": "foundation-06253",
+    "batch": "b1-05",
+    "text": "Back: you return.",
+    "heard": "Back, you return.",
+    "start": 135.285,
+    "end": 137.198
+  },
+  {
+    "id": "foundation-06258",
+    "batch": "b1-05",
+    "text": "Out: you leave. It also means to leave home to have fun.",
+    "heard": "Out, you leave. It also means to leave home to have fun.",
+    "start": 137.198,
+    "end": 142.082
+  },
+  {
+    "id": "foundation-06263",
+    "batch": "b1-05",
+    "text": "You enter a car or a taxi.",
+    "heard": "You enter a car or a taxi.",
+    "start": 142.082,
+    "end": 144.704
+  },
+  {
+    "id": "foundation-06268",
+    "batch": "b1-05",
+    "text": "You leave a car or a place.",
+    "heard": "you leave a car or a place.",
+    "start": 144.704,
+    "end": 147.248
+  },
+  {
+    "id": "foundation-06279",
+    "batch": "b1-05",
+    "text": "Theme 18. Final conversation: free conversation. You are going to put advice, experiences and requests together, and talk with your own words.",
+    "heard": "Beam 18, Final Conversation, Free Conversation. You are going to put advice, experiences, and requests together and talk with your own words.",
+    "start": 147.248,
+    "end": 158.716
+  },
+  {
+    "id": "foundation-06282",
+    "batch": "b1-05",
+    "text": "This is a life experience, with ever.",
+    "heard": "This is a life experience with ever.",
+    "start": 158.716,
+    "end": 162.096
+  },
+  {
+    "id": "foundation-06287",
+    "batch": "b1-05",
+    "text": "This is an opinion plus advice.",
+    "heard": "This is an opinion plus advice.",
+    "start": 162.096,
+    "end": 164.977
+  },
+  {
+    "id": "foundation-06290",
+    "batch": "b1-05",
+    "text": "This is an obligation, to end the conversation.",
+    "heard": "This is an obligation to end the conversation.",
+    "start": 164.977,
+    "end": 169.813
+  },
+  {
+    "id": "foundation-06295",
+    "batch": "b1-05",
+    "text": "This is a polite request to keep the conversation going.",
+    "heard": "This is a polite request to keep the conversation going.",
+    "start": 169.813,
+    "end": 175.022
+  },
+  {
+    "id": "foundation-06298",
+    "batch": "b1-05",
+    "text": "This is a real condition.",
+    "heard": "This is a real condition.",
+    "start": 175.022,
+    "end": 178.006
+  },
+  {
+    "id": "foundation-06305",
+    "batch": "b1-05",
+    "text": "Theme 1. For, since, just and recently. The present perfect connects the past with now. For gives the length of time. Since gives the starting point. Just means a moment ago. Recently means a short time ago.",
+    "heard": "Theme 1, for, since, just, and recently. The present perfect connects the past with now. Four gives the length of time. Since gives the starting point. Just means a moment ago. Recently means a short time ago.",
+    "start": 178.006,
+    "end": 201.947
+  },
+  {
+    "id": "foundation-06308",
+    "batch": "b1-05",
+    "text": "For, plus the length of time: for five years. Portuguese uses the present here. English uses have lived.",
+    "heard": "Four plus the length of time. Four five years. Portuguese uses the present here. English uses have lived.",
+    "start": 201.947,
+    "end": 213.547
+  },
+  {
+    "id": "foundation-06313",
+    "batch": "b1-05",
+    "text": "Since, plus the moment when it started.",
+    "heard": "since plus the moment when it started.",
+    "start": 213.547,
+    "end": 217.445
+  },
+  {
+    "id": "foundation-06318",
+    "batch": "b1-05",
+    "text": "Just comes between have and the participle.",
+    "heard": "just comes between have and the participle.",
+    "start": 217.445,
+    "end": 221.547
+  },
+  {
+    "id": "foundation-06321",
+    "batch": "b1-05",
+    "text": "Recently usually comes at the end.",
+    "heard": "Recently, usually comes at the end.",
+    "start": 221.547,
+    "end": 225.336
+  },
+  {
+    "id": "foundation-06324",
+    "batch": "b1-05",
+    "text": "How long asks about the length of time.",
+    "heard": "How long asks about the length of time?",
+    "start": 225.336,
+    "end": 228.88
+  },
+  {
+    "id": "foundation-06331",
+    "batch": "b1-06",
+    "text": "Theme 2. Present perfect or simple past?. If the action is finished and you say when, use the simple past. If it continues until now, or you do not say when, use the present perfect.",
+    "heard": "Theme 2. Present Perfect or Simple Past If the action is finished and you say when, use the simple past. If it continues until now, or you do not say when, use the present perfect.",
+    "start": 0.0,
+    "end": 15.787
+  },
+  {
+    "id": "foundation-06334",
+    "batch": "b1-06",
+    "text": "It is finished and it has a date, so we use the simple past.",
+    "heard": "It is finished and it has a date, so we use the simple past.",
+    "start": 15.787,
+    "end": 21.425
+  },
+  {
+    "id": "foundation-06339",
+    "batch": "b1-06",
+    "text": "It is a life experience and you do not say when, so we use the present perfect.",
+    "heard": "It is a life experience, and you do not say when, so we use the present perfect.",
+    "start": 21.425,
+    "end": 27.33
+  },
+  {
+    "id": "foundation-06344",
+    "batch": "b1-06",
+    "text": "You still live here, so we use the present perfect.",
+    "heard": "You still live here, so we use the present perfect.",
+    "start": 27.33,
+    "end": 32.366
+  },
+  {
+    "id": "foundation-06347",
+    "batch": "b1-06",
+    "text": "With when, we ask with the simple past.",
+    "heard": "with when we ask with the simple past.",
+    "start": 32.366,
+    "end": 36.509
+  },
+  {
+    "id": "foundation-06350",
+    "batch": "b1-06",
+    "text": "With yesterday, we never use have seen.",
+    "heard": "With yesterday, we never use have seen.",
+    "start": 36.509,
+    "end": 40.67
+  },
+  {
+    "id": "foundation-06357",
+    "batch": "b1-06",
+    "text": "Theme 3. Present perfect continuous. Have been, plus the verb with ing, shows an action that started before and is still happening, or that stopped a moment ago.",
+    "heard": "Theme 3. Present perfect continuous. Have been, plus the verb with I -N -G, shows an action that started before and is still happening, or that stopped a moment ago.",
+    "start": 40.67,
+    "end": 55.087
+  },
+  {
+    "id": "foundation-06360",
+    "batch": "b1-06",
+    "text": "Have been plus studying: the action continues.",
+    "heard": "Have been plus studying. The action continues.",
+    "start": 55.087,
+    "end": 59.49
+  },
+  {
+    "id": "foundation-06365",
+    "batch": "b1-06",
+    "text": "With he, she and it, we use has been.",
+    "heard": "With he, she, and it, we use has been.",
+    "start": 59.49,
+    "end": 64.366
+  },
+  {
+    "id": "foundation-06370",
+    "batch": "b1-06",
+    "text": "It asks how long something is still happening.",
+    "heard": "It asks how long something is still happening.",
+    "start": 64.366,
+    "end": 68.715
+  },
+  {
+    "id": "foundation-06373",
+    "batch": "b1-06",
+    "text": "I've read: the book is finished.",
+    "heard": "I've read, the book is finished.",
+    "start": 68.715,
+    "end": 71.515
+  },
+  {
+    "id": "foundation-06376",
+    "batch": "b1-06",
+    "text": "I've been reading: I did not finish yet.",
+    "heard": "I've been reading, I did not finish yet.",
+    "start": 71.515,
+    "end": 75.304
+  },
+  {
+    "id": "foundation-06383",
+    "batch": "b1-06",
+    "text": "Theme 4. Past perfect. Had, plus the participle, shows what happened before another moment in the past. It is the past of the past.",
+    "heard": "Theme 4. Past perfect. HAD, plus the participle, shows what happened before another moment in the past. It is the past of the past.",
+    "start": 75.304,
+    "end": 86.638
+  },
+  {
+    "id": "foundation-06386",
+    "batch": "b1-06",
+    "text": "Had plus the participle. The form is the same for all persons.",
+    "heard": "had, plus the participle. The form is the same for all persons.",
+    "start": 86.638,
+    "end": 92.709
+  },
+  {
+    "id": "foundation-06391",
+    "batch": "b1-06",
+    "text": "It happened before another moment in the past.",
+    "heard": "it happened before another moment in the past.",
+    "start": 92.709,
+    "end": 95.949
+  },
+  {
+    "id": "foundation-06396",
+    "batch": "b1-06",
+    "text": "By the time marks the limit moment.",
+    "heard": "By the time marks the limit moment.",
+    "start": 95.949,
+    "end": 99.722
+  },
+  {
+    "id": "foundation-06399",
+    "batch": "b1-06",
+    "text": "After connects the first action to the next one.",
+    "heard": "AFTER connects the first action to the next one.",
+    "start": 99.722,
+    "end": 103.686
+  },
+  {
+    "id": "foundation-06402",
+    "batch": "b1-06",
+    "text": "Hadn't is had not.",
+    "heard": "Hadn't is had not.",
+    "start": 103.686,
+    "end": 106.3
+  },
+  {
+    "id": "foundation-06409",
+    "batch": "b1-06",
+    "text": "Theme 5. Used to and would: past habits. Used to talks about a habit or a state in the past that is not true now. Would also works for repeated actions in the past.",
+    "heard": "used to, and would, past habits. Used to talks about a habit or a state in the past that is not true now. Wood also works for repeated actions in the past.",
+    "start": 106.3,
+    "end": 120.572
+  },
+  {
+    "id": "foundation-06412",
+    "batch": "b1-06",
+    "text": "Used to, plus the verb in its normal form. Today you do not play.",
+    "heard": "Used to plus the verb in its normal form. Today you do not play.",
+    "start": 120.572,
+    "end": 126.436
+  },
+  {
+    "id": "foundation-06417",
+    "batch": "b1-06",
+    "text": "In the negative, with didn't, we write use to, without d.",
+    "heard": "In the negative with didn't, we write used to without d.",
+    "start": 126.436,
+    "end": 132.325
+  },
+  {
+    "id": "foundation-06422",
+    "batch": "b1-06",
+    "text": "In the question, with did, it is also use to.",
+    "heard": "In the question with did, it is also used to.",
+    "start": 132.325,
+    "end": 137.2
+  },
+  {
+    "id": "foundation-06425",
+    "batch": "b1-06",
+    "text": "Would is for an action that happened again and again. We do not use it for states.",
+    "heard": "Wood is for an action that happened again and again. We do not use it for states.",
+    "start": 137.2,
+    "end": 143.251
+  },
+  {
+    "id": "foundation-06431",
+    "batch": "b1-06",
+    "text": "Theme 6. Be used to and get used to. Be careful: do not confuse this with the last lesson. Be used to means it is normal for you. Get used to means it becomes normal for you. A noun, or a verb with ing, comes next.",
+    "heard": "Theme 6. Be used to and get used to Be careful. Do not confuse this with the last lesson. Be used to means it is normal for you. Get used to means it becomes normal for you. A noun or a verb with I -N -G comes next.",
+    "start": 143.251,
+    "end": 162.358
+  },
+  {
+    "id": "foundation-06434",
+    "batch": "b1-06",
+    "text": "Am used to, plus a noun: it is not hard for you now.",
+    "heard": "Am used to plus a noun. It is not hard for you now.",
+    "start": 162.358,
+    "end": 167.544
+  },
+  {
+    "id": "foundation-06439",
+    "batch": "b1-06",
+    "text": "Here, after used to, the verb takes ing.",
+    "heard": "Here, after used to, the verb takes ing.",
+    "start": 167.544,
+    "end": 171.71
+  },
+  {
+    "id": "foundation-06444",
+    "batch": "b1-06",
+    "text": "Get used to shows the process.",
+    "heard": "Get used to shows the process.",
+    "start": 171.71,
+    "end": 174.439
+  },
+  {
+    "id": "foundation-06447",
+    "batch": "b1-06",
+    "text": "This is a very common sentence to encourage a person.",
+    "heard": "This is a very common sentence to encourage a person.",
+    "start": 174.439,
+    "end": 179.739
+  },
+  {
+    "id": "foundation-06453",
+    "batch": "b1-06",
+    "text": "Theme 7. Telling stories with different tenses. Five words to connect the moments of a story. Be careful: eventually means in the end. It does not mean maybe.",
+    "heard": "Theme 7 – Telling Stories with Different Tenses Five words to connect the moments of a story. Be careful – eventually means in the end. It does not mean maybe.",
+    "start": 179.739,
+    "end": 196.848
+  },
+  {
+    "id": "foundation-06456",
+    "batch": "b1-06",
+    "text": "Two actions at the same time.",
+    "heard": "Two actions at the same time.",
+    "start": 196.848,
+    "end": 200.464
+  },
+  {
+    "id": "foundation-06460",
+    "batch": "b1-06",
+    "text": "An action that happens at one moment.",
+    "heard": "An action that happens at one moment.",
+    "start": 200.464,
+    "end": 204.582
+  },
+  {
+    "id": "foundation-06465",
+    "batch": "b1-06",
+    "text": "Right after, with no delay.",
+    "heard": "Right after, with no delay.",
+    "start": 204.582,
+    "end": 208.217
+  },
+  {
+    "id": "foundation-06472",
+    "batch": "b1-06",
+    "text": "In another place, at the same time.",
+    "heard": "in another place at the same time.",
+    "start": 208.217,
+    "end": 212.003
+  },
+  {
+    "id": "foundation-06477",
+    "batch": "b1-06",
+    "text": "After a long time or a lot of effort. It does not mean maybe.",
+    "heard": "after a long time or a lot of effort. It does not mean maybe.",
+    "start": 212.003,
+    "end": 219.344
+  },
+  {
+    "id": "foundation-06488",
+    "batch": "b1-06",
+    "text": "Theme 8. Real life: home and neighborhood. Words to rent a house, and to talk to the owner and the neighbors.",
+    "heard": "Theme 8 – Real life, home and neighborhood, words to rent a house and to talk to the owner and the neighbors.",
+    "start": 219.344,
+    "end": 230.348
+  },
+  {
+    "id": "foundation-06491",
+    "batch": "b1-06",
+    "text": "This is the money you pay every month for the house.",
+    "heard": "This is the money you pay every month for the house.",
+    "start": 230.348,
+    "end": 234.52
+  },
+  {
+    "id": "foundation-06498",
+    "batch": "b1-06",
+    "text": "This is the owner of the house you rent.",
+    "heard": "This is the owner of the house you rent.",
+    "start": 234.52,
+    "end": 238.021
+  },
+  {
+    "id": "foundation-06505",
+    "batch": "b1-06",
+    "text": "This is the person who lives next to you. It is the American spelling, without u.",
+    "heard": "This is the person who lives next to you. It is the American spelling, without you.",
+    "start": 238.021,
+    "end": 244.48
+  },
+  {
+    "id": "foundation-06510",
+    "batch": "b1-07",
+    "text": "It means to repair something that does not work.",
+    "heard": "It means to repair something that does not work.",
+    "start": 0.0,
+    "end": 3.695
+  },
+  {
+    "id": "foundation-06515",
+    "batch": "b1-07",
+    "text": "This is the contract you sign to rent a house.",
+    "heard": "This is the contract you sign to rent a house.",
+    "start": 3.695,
+    "end": 7.678
+  },
+  {
+    "id": "foundation-06520",
+    "batch": "b1-07",
+    "text": "These are the bills of the house: water, electricity and gas.",
+    "heard": "These are the bills of the house. Water, electricity, and gas.",
+    "start": 7.678,
+    "end": 13.313
+  },
+  {
+    "id": "foundation-06530",
+    "batch": "b1-07",
+    "text": "Theme 9. When not to use the: talking in general. When you talk about something in general, English uses no article. We never say the life is beautiful.",
+    "heard": "Theme 9. When not to use the talking in general. When you talk about something in general, English uses no article. We never say the life is beautiful.",
+    "start": 13.313,
+    "end": 27.316
+  },
+  {
+    "id": "foundation-06533",
+    "batch": "b1-07",
+    "text": "Life in general: no the.",
+    "heard": "Life in general, know the.",
+    "start": 27.316,
+    "end": 29.811
+  },
+  {
+    "id": "foundation-06538",
+    "batch": "b1-07",
+    "text": "People in general: no the.",
+    "heard": "People, in general, know the.",
+    "start": 29.811,
+    "end": 32.821
+  },
+  {
+    "id": "foundation-06541",
+    "batch": "b1-07",
+    "text": "Music in general: no the.",
+    "heard": "Music in general, know -the.",
+    "start": 32.821,
+    "end": 35.416
+  },
+  {
+    "id": "foundation-06544",
+    "batch": "b1-07",
+    "text": "Water in general: no the.",
+    "heard": "Water, in general, know the.",
+    "start": 35.416,
+    "end": 38.457
+  },
+  {
+    "id": "foundation-06547",
+    "batch": "b1-07",
+    "text": "Here you talk about one specific music, the one that is playing, so we use the.",
+    "heard": "Here, you talk about one specific music, the one that is playing, so we use the.",
+    "start": 38.457,
+    "end": 45.417
+  },
+  {
+    "id": "foundation-06554",
+    "batch": "b1-07",
+    "text": "Theme 10. When not to use the: fixed expressions. Some everyday expressions never take the.",
+    "heard": "Theme 10. When not to use the Fixed Expressions Some everyday expressions never take the",
+    "start": 45.417,
+    "end": 53.716
+  },
+  {
+    "id": "foundation-06557",
+    "batch": "b1-07",
+    "text": "To study: no the.",
+    "heard": "To study, know the.",
+    "start": 53.716,
+    "end": 55.989
+  },
+  {
+    "id": "foundation-06562",
+    "batch": "b1-07",
+    "text": "No the.",
+    "heard": "No, that",
+    "start": 55.989,
+    "end": 57.219
+  },
+  {
+    "id": "foundation-06568",
+    "batch": "b1-07",
+    "text": "To go to sleep: no the.",
+    "heard": "to go to sleep, Notha.",
+    "start": 57.219,
+    "end": 59.752
+  },
+  {
+    "id": "foundation-06579",
+    "batch": "b1-07",
+    "text": "For transport we use by, with no article.",
+    "heard": "For transport, we use buy with no article.",
+    "start": 59.752,
+    "end": 63.636
+  },
+  {
+    "id": "foundation-06588",
+    "batch": "b1-07",
+    "text": "Theme 11. Extra: life changes. Four expressions to talk about the big changes in life.",
+    "heard": "Theme 11. Extra. Life Changes. Four expressions to talk about the big changes in life.",
+    "start": 63.636,
+    "end": 71.908
+  },
+  {
+    "id": "foundation-06591",
+    "batch": "b1-07",
+    "text": "It means to leave the house where you lived.",
+    "heard": "It means to leave the house where you lived.",
+    "start": 71.908,
+    "end": 74.98
+  },
+  {
+    "id": "foundation-06598",
+    "batch": "b1-07",
+    "text": "It means to finish school or university.",
+    "heard": "It means to finish school or university.",
+    "start": 74.98,
+    "end": 78.103
+  },
+  {
+    "id": "foundation-06603",
+    "batch": "b1-07",
+    "text": "Get plus married.",
+    "heard": "Get Plus Married",
+    "start": 78.103,
+    "end": 80.359
+  },
+  {
+    "id": "foundation-06608",
+    "batch": "b1-07",
+    "text": "It means to stop working because of your age.",
+    "heard": "It means to stop working because of your age.",
+    "start": 80.359,
+    "end": 83.499
+  },
+  {
+    "id": "foundation-06619",
+    "batch": "b1-07",
+    "text": "Theme 12. Final conversation: how your life changed. You are going to tell how your life changed in the last years, with the past tenses of this class.",
+    "heard": "Theme 12 – Final Conversation – How Your Life Changed You are going to tell how your life changed in the last years, with the past tenses of this class.",
+    "start": 83.499,
+    "end": 95.276
+  },
+  {
+    "id": "foundation-06622",
+    "batch": "b1-07",
+    "text": "Present perfect: the change comes until today.",
+    "heard": "present perfect. The change comes until today.",
+    "start": 95.276,
+    "end": 98.858
+  },
+  {
+    "id": "foundation-06625",
+    "batch": "b1-07",
+    "text": "It is a past habit that is not true now.",
+    "heard": "It is a past habit that is not true now.",
+    "start": 98.858,
+    "end": 101.928
+  },
+  {
+    "id": "foundation-06630",
+    "batch": "b1-07",
+    "text": "It started before and it continues.",
+    "heard": "It started before and it continues.",
+    "start": 101.928,
+    "end": 105.219
+  },
+  {
+    "id": "foundation-06633",
+    "batch": "b1-07",
+    "text": "Past perfect: before that change.",
+    "heard": "past perfect, before that change.",
+    "start": 105.219,
+    "end": 108.318
+  },
+  {
+    "id": "foundation-06636",
+    "batch": "b1-07",
+    "text": "This is be used to.",
+    "heard": "This is be used too.",
+    "start": 108.318,
+    "end": 110.624
+  },
+  {
+    "id": "foundation-06645",
+    "batch": "b1-07",
+    "text": "Theme 1. Indirect questions. An indirect question is more polite. Be careful: after the opening, the order is the order of a normal sentence. Where is the bank changes to do you know where the bank is.",
+    "heard": "Theme 1 – Indirect Questions An indirect question is more polite. Be careful. After the opening, the order is the order of a normal sentence. Where is the bank? Changes to, do you know where the bank is?",
+    "start": 110.624,
+    "end": 126.781
+  },
+  {
+    "id": "foundation-06648",
+    "batch": "b1-07",
+    "text": "Is goes to the end: where the bank is.",
+    "heard": "Is goes to the end. Where the bank is.",
+    "start": 126.781,
+    "end": 130.58
+  },
+  {
+    "id": "foundation-06653",
+    "batch": "b1-07",
+    "text": "We say what time it is, not what time is it.",
+    "heard": "We say what time it is, not what time is it.",
+    "start": 130.58,
+    "end": 134.902
+  },
+  {
+    "id": "foundation-06658",
+    "batch": "b1-07",
+    "text": "I wonder if is for yes or no questions.",
+    "heard": "I wonder if is for yes or no questions.",
+    "start": 134.902,
+    "end": 138.821
+  },
+  {
+    "id": "foundation-06661",
+    "batch": "b1-07",
+    "text": "If replaces the yes or no question.",
+    "heard": "if replaces the yes or no question.",
+    "start": 138.821,
+    "end": 142.268
+  },
+  {
+    "id": "foundation-06668",
+    "batch": "b1-07",
+    "text": "Theme 2. Question tags. A question tag is a short question at the end of the sentence. A positive sentence takes a negative tag. If your voice goes up, it is a real question. If it goes down, you only confirm.",
+    "heard": "Theme 2 – Question Tags A question tag is a short question at the end of the sentence. A positive sentence takes a negative tag. If your voice goes up, it is a real question. If it goes down, you only confirm.",
+    "start": 142.268,
+    "end": 158.13
+  },
+  {
+    "id": "foundation-06671",
+    "batch": "b1-07",
+    "text": "Is takes isn't.",
+    "heard": "It is, takes isn't.",
+    "start": 158.13,
+    "end": 160.519
+  },
+  {
+    "id": "foundation-06676",
+    "batch": "b1-07",
+    "text": "A verb in the present takes don't.",
+    "heard": "A verb in the present takes don't.",
+    "start": 160.519,
+    "end": 163.584
+  },
+  {
+    "id": "foundation-06681",
+    "batch": "b1-07",
+    "text": "A verb in the past takes didn't.",
+    "heard": "A verb in the past takes didn't.",
+    "start": 163.584,
+    "end": 166.59
+  },
+  {
+    "id": "foundation-06684",
+    "batch": "b1-07",
+    "text": "Can takes can't.",
+    "heard": "Can takes can't.",
+    "start": 166.59,
+    "end": 168.992
+  },
+  {
+    "id": "foundation-06687",
+    "batch": "b1-07",
+    "text": "A negative sentence takes a positive tag.",
+    "heard": "A negative sentence takes a positive tag.",
+    "start": 168.992,
+    "end": 171.998
+  },
+  {
+    "id": "foundation-06694",
+    "batch": "b1-07",
+    "text": "Theme 3. Verbs followed by ing. After some verbs, the next verb takes ing, and never to.",
+    "heard": "Theme 3 – Verbs Followed by ING After some verbs, the next verb takes ING and never 2.",
+    "start": 171.998,
+    "end": 182.919
+  },
+  {
+    "id": "foundation-06697",
+    "batch": "b1-07",
+    "text": "Enjoy plus ing. Never say enjoy to cook.",
+    "heard": "Enjoy plus I -N -G. Never say enjoy to cook.",
+    "start": 182.919,
+    "end": 188.112
+  },
+  {
+    "id": "foundation-06702",
+    "batch": "b1-07",
+    "text": "Finish plus ing.",
+    "heard": "Finish plus ING.",
+    "start": 188.112,
+    "end": 191.017
+  },
+  {
+    "id": "foundation-06707",
+    "batch": "b1-07",
+    "text": "Avoid plus ing.",
+    "heard": "Avoid plus ING.",
+    "start": 191.017,
+    "end": 193.937
+  },
+  {
+    "id": "foundation-06710",
+    "batch": "b1-07",
+    "text": "Mind plus ing: it is a polite request.",
+    "heard": "Mind plus ING. It is a polite request.",
+    "start": 193.937,
+    "end": 198.798
+  },
+  {
+    "id": "foundation-06713",
+    "batch": "b1-07",
+    "text": "Suggest plus ing.",
+    "heard": "Suggest plus ING.",
+    "start": 198.798,
+    "end": 201.785
+  },
+  {
+    "id": "foundation-06716",
+    "batch": "b1-07",
+    "text": "Keep plus ing: it means to continue.",
+    "heard": "Keep plus ING. It means to continue.",
+    "start": 201.785,
+    "end": 206.768
+  },
+  {
+    "id": "foundation-06724",
+    "batch": "b1-07",
+    "text": "Theme 4. Verbs followed by to. After other verbs, the next verb takes to.",
+    "heard": "Theme 4. Verbs followed by 2. After other verbs, the next verb takes 2.",
+    "start": 206.768,
+    "end": 214.744
+  },
+  {
+    "id": "foundation-06727",
+    "batch": "b1-07",
+    "text": "Decide plus to.",
+    "heard": "Decide plus two.",
+    "start": 214.744,
+    "end": 217.142
+  },
+  {
+    "id": "foundation-06732",
+    "batch": "b1-07",
+    "text": "Hope plus to.",
+    "heard": "Hope plus 2.",
+    "start": 217.142,
+    "end": 219.348
+  },
+  {
+    "id": "foundation-06737",
+    "batch": "b1-07",
+    "text": "Plan plus to.",
+    "heard": "Plan plus two.",
+    "start": 219.348,
+    "end": 221.679
+  },
+  {
+    "id": "foundation-06740",
+    "batch": "b1-07",
+    "text": "Promise plus to.",
+    "heard": "Promise Plus 2",
+    "start": 221.679,
+    "end": 223.933
+  },
+  {
+    "id": "foundation-06743",
+    "batch": "b1-07",
+    "text": "Refuse plus to.",
+    "heard": "Refuse plus two.",
+    "start": 223.933,
+    "end": 226.476
+  },
+  {
+    "id": "foundation-06746",
+    "batch": "b1-07",
+    "text": "Afford means to have enough money. We almost always use it with can or can't.",
+    "heard": "A ford means to have enough money. We almost always use it with can or can't.",
+    "start": 226.476,
+    "end": 233.75
+  },
+  {
+    "id": "foundation-06754",
+    "batch": "b1-07",
+    "text": "Theme 5. Preposition plus ing. After a preposition, like in, at or after, the verb always takes ing.",
+    "heard": "Theme 5. Preposition plus ING. After a preposition, like in, at, or after, the verb always takes ING.",
+    "start": 233.75,
+    "end": 245.538
+  },
+  {
+    "id": "foundation-06757",
+    "batch": "b1-07",
+    "text": "Interested in, plus ing.",
+    "heard": "Interested in plus ING.",
+    "start": 245.538,
+    "end": 248.599
+  },
+  {
+    "id": "foundation-06762",
+    "batch": "b1-07",
+    "text": "Good at, plus ing.",
+    "heard": "Good at plus ING.",
+    "start": 248.599,
+    "end": 251.365
+  },
+  {
+    "id": "foundation-06767",
+    "batch": "b1-07",
+    "text": "After, plus ing.",
+    "heard": "After plus ING.",
+    "start": 251.365,
+    "end": 254.06
+  },
+  {
+    "id": "foundation-06770",
+    "batch": "b1-07",
+    "text": "Before, plus ing.",
+    "heard": "before plus ING.",
+    "start": 254.06,
+    "end": 256.644
+  },
+  {
+    "id": "foundation-06773",
+    "batch": "b1-07",
+    "text": "For, plus ing.",
+    "heard": "4 plus ING.",
+    "start": 256.644,
+    "end": 259.04
+  },
+  {
+    "id": "foundation-06780",
+    "batch": "b1-08",
+    "text": "Theme 6. Bored or boring? Adverbs. Adjectives with ed say how you feel. With ing, they say how the thing is. Adverbs get ly, but hard, fast and well are special.",
+    "heard": "Theme 6. Bored or Boring? Adverbs Adjectives with E -D say how you feel. With I -N -G, they say how the thing is. Adverbs get L -Y, but hard, fast and well are special.",
+    "start": 0.0,
+    "end": 19.68
+  },
+  {
+    "id": "foundation-06783",
+    "batch": "b1-08",
+    "text": "Bored: it is how you feel.",
+    "heard": "Bored. It is how you feel.",
+    "start": 19.68,
+    "end": 22.562
+  },
+  {
+    "id": "foundation-06788",
+    "batch": "b1-08",
+    "text": "Boring: it is how the movie is. I am boring means that you are a boring person.",
+    "heard": "Boring. It is how the movie is. I am boring means that you are a boring person.",
+    "start": 22.562,
+    "end": 30.279
+  },
+  {
+    "id": "foundation-06791",
+    "batch": "b1-08",
+    "text": "Slow plus ly: it is how she speaks.",
+    "heard": "Slow plus L -Y. It is how she speaks.",
+    "start": 30.279,
+    "end": 34.816
+  },
+  {
+    "id": "foundation-06794",
+    "batch": "b1-08",
+    "text": "Hard does not get ly. Hardly means almost not.",
+    "heard": "Hard does not get L -Y. Hardly means almost not.",
+    "start": 34.816,
+    "end": 40.843
+  },
+  {
+    "id": "foundation-06797",
+    "batch": "b1-08",
+    "text": "Fast does not change.",
+    "heard": "Fast does not change.",
+    "start": 40.843,
+    "end": 43.22
+  },
+  {
+    "id": "foundation-06800",
+    "batch": "b1-08",
+    "text": "Well is the adverb of good. Never say speak good.",
+    "heard": "Well, is the adverb of good. Never say, speak good.",
+    "start": 43.22,
+    "end": 48.927
+  },
+  {
+    "id": "foundation-06808",
+    "batch": "b1-08",
+    "text": "Theme 7. Too, enough, so and such. Too means more than is good. Enough means the right amount, and it comes after the adjective. So and such make it stronger: so with an adjective, such with a noun.",
+    "heard": "Theme 7 Two, enough, so, and such. Two means more than is good. Enough means the right amount, and it comes after the adjective. So and such make it stronger. So with an adjective. Such with a noun.",
+    "start": 48.927,
+    "end": 69.504
+  },
+  {
+    "id": "foundation-06811",
+    "batch": "b1-08",
+    "text": "Too comes before the adjective and shows a problem.",
+    "heard": "Two comes before the adjective and shows a problem.",
+    "start": 69.504,
+    "end": 73.788
+  },
+  {
+    "id": "foundation-06816",
+    "batch": "b1-08",
+    "text": "Enough comes after the adjective.",
+    "heard": "Enough comes after the adjective.",
+    "start": 73.788,
+    "end": 76.585
+  },
+  {
+    "id": "foundation-06821",
+    "batch": "b1-08",
+    "text": "With a noun, enough comes before.",
+    "heard": "With a noun, enough comes before.",
+    "start": 76.585,
+    "end": 80.174
+  },
+  {
+    "id": "foundation-06824",
+    "batch": "b1-08",
+    "text": "So, plus an adjective.",
+    "heard": "So, plus an adjective.",
+    "start": 80.174,
+    "end": 82.776
+  },
+  {
+    "id": "foundation-06827",
+    "batch": "b1-08",
+    "text": "Such, plus a, plus an adjective, plus a noun.",
+    "heard": "such, plus a, plus an adjective, plus a noun.",
+    "start": 82.776,
+    "end": 87.141
+  },
+  {
+    "id": "foundation-06834",
+    "batch": "b1-08",
+    "text": "Theme 8. Passive voice in the present and the past. We use the passive when the person who does the action is not important, or we do not know who it is. We make it with to be, plus the participle. By says who did it.",
+    "heard": "Theme 8 Passive voice in the present and the past We use the passive when the person who does the action is not important, or we do not know who it is. We make it with to be plus the participle. Bye says who did it.",
+    "start": 87.141,
+    "end": 105.806
+  },
+  {
+    "id": "foundation-06837",
+    "batch": "b1-08",
+    "text": "Is, plus made.",
+    "heard": "is plus made.",
+    "start": 105.806,
+    "end": 107.755
+  },
+  {
+    "id": "foundation-06842",
+    "batch": "b1-08",
+    "text": "Are, plus sold, the participle of sell.",
+    "heard": "R plus sold, the participle of cell.",
+    "start": 107.755,
+    "end": 111.373
+  },
+  {
+    "id": "foundation-06847",
+    "batch": "b1-08",
+    "text": "Was, plus built, the participle of build.",
+    "heard": "was plus built, the participle of build.",
+    "start": 111.373,
+    "end": 115.646
+  },
+  {
+    "id": "foundation-06850",
+    "batch": "b1-08",
+    "text": "Were, plus found.",
+    "heard": "were plus found.",
+    "start": 115.646,
+    "end": 117.753
+  },
+  {
+    "id": "foundation-06853",
+    "batch": "b1-08",
+    "text": "By says who did it.",
+    "heard": "Bye, says who did it.",
+    "start": 117.753,
+    "end": 120.173
+  },
+  {
+    "id": "foundation-06860",
+    "batch": "b1-08",
+    "text": "Theme 9. Relative clauses. These words connect a piece of information to the person or thing you talk about. When that is the object, you can remove it: the book I read.",
+    "heard": "Theme 9. Relative Clauses These words connect a piece of information to the person or thing you talk about. When that is the object, you can remove it. The book I read.",
+    "start": 120.173,
+    "end": 134.397
+  },
+  {
+    "id": "foundation-06863",
+    "batch": "b1-08",
+    "text": "Who is for people.",
+    "heard": "Who is for people?",
+    "start": 134.397,
+    "end": 136.172
+  },
+  {
+    "id": "foundation-06868",
+    "batch": "b1-08",
+    "text": "Which is for things.",
+    "heard": "Which is for things?",
+    "start": 136.172,
+    "end": 138.529
+  },
+  {
+    "id": "foundation-06871",
+    "batch": "b1-08",
+    "text": "That works for people and things. Here you can remove it: the book I read.",
+    "heard": "That works for people and things. Here you can remove it. The book I read.",
+    "start": 138.529,
+    "end": 145.182
+  },
+  {
+    "id": "foundation-06874",
+    "batch": "b1-08",
+    "text": "Where is for places.",
+    "heard": "Where is for places?",
+    "start": 145.182,
+    "end": 147.455
+  },
+  {
+    "id": "foundation-06877",
+    "batch": "b1-08",
+    "text": "Whose shows who it belongs to.",
+    "heard": "Who's shows who it belongs to?",
+    "start": 147.455,
+    "end": 150.385
+  },
+  {
+    "id": "foundation-06886",
+    "batch": "b1-08",
+    "text": "Theme 10. More conditions. For facts that are always true, use if plus the present in the two parts. Unless means if not. As long as means only with this condition. In case means to be ready if it happens.",
+    "heard": "Theme 10 – More Conditions For facts that are always true, use IF plus the present in the two parts. UNLESS means if not. As long as means only with this condition. IN CASE means to be ready if it happens.",
+    "start": 150.385,
+    "end": 169.428
+  },
+  {
+    "id": "foundation-06889",
+    "batch": "b1-08",
+    "text": "It is a fact that is always true: the present in the two parts.",
+    "heard": "It is a fact that is always true, the present in the two parts.",
+    "start": 169.428,
+    "end": 174.811
+  },
+  {
+    "id": "foundation-06894",
+    "batch": "b1-08",
+    "text": "Unless means if not.",
+    "heard": "unless means if not.",
+    "start": 174.811,
+    "end": 177.414
+  },
+  {
+    "id": "foundation-06899",
+    "batch": "b1-08",
+    "text": "As long as: only with this condition.",
+    "heard": "as long as only with this condition.",
+    "start": 177.414,
+    "end": 180.636
+  },
+  {
+    "id": "foundation-06902",
+    "batch": "b1-08",
+    "text": "In case: to be ready if it happens.",
+    "heard": "in case to be ready if it happens.",
+    "start": 180.636,
+    "end": 183.972
+  },
+  {
+    "id": "foundation-06908",
+    "batch": "b1-08",
+    "text": "Theme 11. Agreeing: so do I, neither do I. To say that the same is true for you, use so do I, or me too. For a negative sentence, use neither do I, or me neither.",
+    "heard": "Theme 11, agreeing, so do I, neither do I. To say that the same is true for you, use so do I, or me too. For a negative sentence, use neither do I, or me neither.",
+    "start": 183.972,
+    "end": 204.687
+  },
+  {
+    "id": "foundation-06911",
+    "batch": "b1-08",
+    "text": "It answers a positive sentence in the present: I like tea. So do I.",
+    "heard": "It answers a positive sentence in the present. I like T. So do I.",
+    "start": 204.687,
+    "end": 211.746
+  },
+  {
+    "id": "foundation-06916",
+    "batch": "b1-08",
+    "text": "It answers a negative sentence: I don't like fish. Neither do I.",
+    "heard": "It answers a negative sentence, I don't like fish, neither do I.",
+    "start": 211.746,
+    "end": 219.201
+  },
+  {
+    "id": "foundation-06921",
+    "batch": "b1-08",
+    "text": "This is a short and informal form.",
+    "heard": "This is a short and informal form.",
+    "start": 219.201,
+    "end": 222.781
+  },
+  {
+    "id": "foundation-06924",
+    "batch": "b1-08",
+    "text": "This is a short and informal form for negative sentences.",
+    "heard": "This is a short and informal form for negative sentences.",
+    "start": 222.781,
+    "end": 227.8
+  },
+  {
+    "id": "foundation-06928",
+    "batch": "b1-08",
+    "text": "Theme 12. Choosing: both and, either or. Both and puts two things together. Either or gives a choice of one of the two.",
+    "heard": "Theme 12. Choosing. Both and, either or. Both and puts two things together. Either or gives a choice of one of the two.",
+    "start": 227.8,
+    "end": 242.851
+  },
+  {
+    "id": "foundation-06931",
+    "batch": "b1-08",
+    "text": "Both and: the two things.",
+    "heard": "both and the two things.",
+    "start": 242.851,
+    "end": 246.682
+  },
+  {
+    "id": "foundation-06938",
+    "batch": "b1-08",
+    "text": "Either or: one of the two.",
+    "heard": "Either, or, one of the two.",
+    "start": 246.682,
+    "end": 250.226
+  },
+  {
+    "id": "foundation-06945",
+    "batch": "b1-08",
+    "text": "Both of, plus a pronoun.",
+    "heard": "Both of plus a pronoun.",
+    "start": 250.226,
+    "end": 253.97
+  },
+  {
+    "id": "foundation-06950",
+    "batch": "b1-08",
+    "text": "Use it when you have no preference.",
+    "heard": "Use it when you have no preference.",
+    "start": 253.97,
+    "end": 257.07
+  },
+  {
+    "id": "foundation-06958",
+    "batch": "b1-08",
+    "text": "Theme 13. Real life: complaining and returning. Words to return something you bought, and to complain in a polite way.",
+    "heard": "Theme 13 Real life, complaining and returning. Words to return something you bought and to complain in a polite way.",
+    "start": 257.07,
+    "end": 267.68
+  },
+  {
+    "id": "foundation-06961",
+    "batch": "b1-09",
+    "text": "This is the paper that proves you bought it. We do not hear the p.",
+    "heard": "This is the paper that proves you bought it. We do not hear the P",
+    "start": 0.0,
+    "end": 5.841
+  },
+  {
+    "id": "foundation-06968",
+    "batch": "b1-09",
+    "text": "It means to get your money back.",
+    "heard": "It means to get your money back.",
+    "start": 5.841,
+    "end": 8.819
+  },
+  {
+    "id": "foundation-06973",
+    "batch": "b1-09",
+    "text": "It means to change it for another product.",
+    "heard": "It means to change it for another product.",
+    "start": 8.819,
+    "end": 12.628
+  },
+  {
+    "id": "foundation-06978",
+    "batch": "b1-09",
+    "text": "This is the time when the store repairs or changes the product.",
+    "heard": "This is the time when the store repairs or changes the product.",
+    "start": 12.628,
+    "end": 17.872
+  },
+  {
+    "id": "foundation-06983",
+    "batch": "b1-09",
+    "text": "This is what you make when something is wrong.",
+    "heard": "This is what you make when something is wrong.",
+    "start": 17.872,
+    "end": 21.572
+  },
+  {
+    "id": "foundation-06988",
+    "batch": "b1-09",
+    "text": "This is the person in charge of the store.",
+    "heard": "This is the person in charge of the store.",
+    "start": 21.572,
+    "end": 25.039
+  },
+  {
+    "id": "foundation-06998",
+    "batch": "b1-09",
+    "text": "Theme 14. Final conversation: solving a complaint. You are going to solve a complaint in a store, with polite questions and exact descriptions.",
+    "heard": "Theme 14 – Final Conversation Solving a Complaint You are going to solve a complaint in a store with polite questions and exact descriptions.",
+    "start": 25.039,
+    "end": 37.719
+  },
+  {
+    "id": "foundation-07001",
+    "batch": "b1-09",
+    "text": "Start by saying what you bought and when.",
+    "heard": "Start by saying what you bought and when.",
+    "start": 37.719,
+    "end": 41.092
+  },
+  {
+    "id": "foundation-07006",
+    "batch": "b1-09",
+    "text": "This is the passive: was sold.",
+    "heard": "This is the passive, was sold.",
+    "start": 41.092,
+    "end": 44.687
+  },
+  {
+    "id": "foundation-07011",
+    "batch": "b1-09",
+    "text": "This is an indirect question with if.",
+    "heard": "This is an indirect question with IF.",
+    "start": 44.687,
+    "end": 48.256
+  },
+  {
+    "id": "foundation-07014",
+    "batch": "b1-09",
+    "text": "This is a polite request.",
+    "heard": "This is a polite request.",
+    "start": 48.256,
+    "end": 50.9
+  },
+  {
+    "id": "foundation-07017",
+    "batch": "b1-09",
+    "text": "For, plus ing, to say thank you.",
+    "heard": "4 plus ING to say thank you.",
+    "start": 50.9,
+    "end": 54.72
+  },
+  {
+    "id": "foundation-07024",
+    "batch": "b2-01",
+    "text": "Theme 1. The passive in other tenses. In Class 12 you learned the simple passive: is made, was built. Now you'll meet the passive in other tenses. The trick is always the same: a form of be, plus the participle.",
+    "heard": "Theme 1. The passive in other tenses. In class 12, you learned the simple passive. Is made, was built. Now you'll meet the passive in other tenses. The trick is always the same, a form of B plus the participle.",
+    "start": 0.0,
+    "end": 16.582
+  },
+  {
+    "id": "foundation-07026",
+    "batch": "b2-01",
+    "text": "Is being, plus the participle: it's happening right now.",
+    "heard": "is being plus the participle. It's happening right now.",
+    "start": 16.582,
+    "end": 21.063
+  },
+  {
+    "id": "foundation-07031",
+    "batch": "b2-01",
+    "text": "Has been, plus the participle: it already happened, and the result matters now.",
+    "heard": "has been plus the participle. It already happened and the result matters now.",
+    "start": 21.063,
+    "end": 26.715
+  },
+  {
+    "id": "foundation-07036",
+    "batch": "b2-01",
+    "text": "Will be, plus the participle: it's in the future.",
+    "heard": "will be plus the participle. It's in the future.",
+    "start": 26.715,
+    "end": 30.566
+  },
+  {
+    "id": "foundation-07039",
+    "batch": "b2-01",
+    "text": "Can be, plus the participle: it's possible.",
+    "heard": "can be plus the participle. It's possible.",
+    "start": 30.566,
+    "end": 34.093
+  },
+  {
+    "id": "foundation-07042",
+    "batch": "b2-01",
+    "text": "Must be, plus the participle: you have to do it.",
+    "heard": "Must be plus the participle. You have to do it.",
+    "start": 34.093,
+    "end": 37.796
+  },
+  {
+    "id": "foundation-07044",
+    "batch": "b2-01",
+    "text": "Listen and repeat after me. The microphone opens automatically.",
+    "heard": "Listen and repeat after me. The microphone opens automatically.",
+    "start": 37.796,
+    "end": 42.487
+  },
+  {
+    "id": "foundation-07045",
+    "batch": "b2-01",
+    "text": "It's quiz time. You need at least eighty-five percent to open the next theme. If you have mistakes from earlier themes, they show up here too, and you have to get them all right. Now it's audio only: I won't show the expression, the translation or any options. When you hear English, say the meaning in Portuguese. When you hear Portuguese, answer in English.",
+    "heard": "It's quiz time. You need at least 85 % to open the next theme. If you have mistakes from earlier themes, they show up here too and you have to get them all right. Now it's audio only. I won't show the expression, the translation, or any options. When you hear English, say the meaning in Portuguese. When you hear Portuguese, answer in English.",
+    "start": 42.487,
+    "end": 64.239
+  },
+  {
+    "id": "foundation-07046",
+    "batch": "b2-01",
+    "text": "Now let's practice without the translation. Listen to the expression in English and say what it means in Portuguese. The ones you miss come back until you get them right.",
+    "heard": "Now, let's practice without the translation. Listen to the expression in English and say what it means in Portuguese. The ones you miss come back until you get them right.",
+    "start": 64.239,
+    "end": 74.004
+  },
+  {
+    "id": "foundation-07047",
+    "batch": "b2-01",
+    "text": "Now let's do the opposite. Read the expression in Portuguese and say it in English. If you forget, you can see and hear the answer. The ones you miss come back until you get them right.",
+    "heard": "Now, let's do the opposite. Read the expression in Portuguese and say it in English. If you forget, you can see and hear the answer. The ones you miss, come back until you get them right.",
+    "start": 74.004,
+    "end": 85.031
+  },
+  {
+    "id": "foundation-07048",
+    "batch": "b2-01",
+    "text": "Now let's complete and build sentences. I show the meaning and the words out of order. Tap the words in the right order. Then listen to the full sentence and repeat it out loud into the microphone.",
+    "heard": "Now, let's complete and build sentences. I show the meaning and the words out of order, tap the words in the right order, then listen to the full sentence and repeat it out loud into the microphone.",
+    "start": 85.031,
+    "end": 96.767
+  },
+  {
+    "id": "foundation-07049",
+    "batch": "b2-01",
+    "text": "Well done. Now listen and say the full sentence in English.",
+    "heard": "Well done! Now listen and say the full sentence in English.",
+    "start": 96.767,
+    "end": 101.008
+  },
+  {
+    "id": "foundation-07050",
+    "batch": "b2-01",
+    "text": "Now let's have a conversation using what you learned in this theme and in earlier ones. First listen to the other person and say in Portuguese what they said. Then build your answer and say it in English.",
+    "heard": "Now, let's have a conversation using what you learned in this theme and in earlier ones. First, listen to the other person and say in Portuguese what they said. Then build your answer and say it in English.",
+    "start": 101.008,
+    "end": 112.755
+  },
+  {
+    "id": "foundation-07051",
+    "batch": "b2-01",
+    "text": "Now it's your turn. Build your answer and say it in English.",
+    "heard": "Now it's your turn. Build your answer and say it in English.",
+    "start": 112.755,
+    "end": 116.563
+  },
+  {
+    "id": "foundation-07052",
+    "batch": "b2-01",
+    "text": "Well done. That's correct.",
+    "heard": "Well done! That's correct!",
+    "start": 116.563,
+    "end": 118.695
+  },
+  {
+    "id": "foundation-07053",
+    "batch": "b2-01",
+    "text": "Let's try again, nice and slow. Listen to the explanation and repeat just this expression.",
+    "heard": "Let's try again, nice and slow, listen to the explanation and repeat just this expression.",
+    "start": 118.695,
+    "end": 124.883
+  },
+  {
+    "id": "foundation-07054",
+    "batch": "b2-01",
+    "text": "Not yet. I won't show the answer now. At the end, we'll review only what you need.",
+    "heard": "Not yet. I won't show the answer now. At the end, we'll review only what you need.",
+    "start": 124.883,
+    "end": 130.632
+  },
+  {
+    "id": "foundation-07055",
+    "batch": "b2-01",
+    "text": "You haven't opened the next theme yet. Let's go back only to what you missed. I'll explain it another way, you practice, and then you try the quiz again.",
+    "heard": "You haven't opened the next theme yet. Let's go back only to what you missed. I'll explain it another way, you practice, and then you try the quiz again.",
+    "start": 130.632,
+    "end": 140.27
+  },
+  {
+    "id": "foundation-07056",
+    "batch": "b2-01",
+    "text": "You passed the quiz. The next theme is open. On another day, you'll get a quick review to check that you still remember.",
+    "heard": "You passed the quiz. The next theme is open. On another day, you'll get a quick review to check that you still remember.",
+    "start": 140.27,
+    "end": 148.546
+  },
+  {
+    "id": "foundation-07062",
+    "batch": "b2-01",
+    "text": "Theme 2. Have and get something done. When somebody else does the job for you, use have or get, then the thing, then the participle. I cut my hair means I did it myself. I had my hair cut means somebody did it for me.",
+    "heard": "Theme two, have and get something done. When somebody else does the job for you, use have or get, then the thing, then the participle. I cut my hair means I did it myself. I had my hair cut means somebody did it for me.",
+    "start": 148.546,
+    "end": 165.86
+  },
+  {
+    "id": "foundation-07064",
+    "batch": "b2-01",
+    "text": "Had, the thing, and the participle: somebody else did the job.",
+    "heard": "had, the thing, and the participle. Somebody else did the job.",
+    "start": 165.86,
+    "end": 170.386
+  },
+  {
+    "id": "foundation-07069",
+    "batch": "b2-01",
+    "text": "Get is more casual than have. The meaning is the same.",
+    "heard": "Get is more casual than have. The meaning is the same.",
+    "start": 170.386,
+    "end": 174.28
+  },
+  {
+    "id": "foundation-07074",
+    "batch": "b2-02",
+    "text": "The order never changes: had, the thing, the participle.",
+    "heard": "The order never changes. Had. The thing. The participle.",
+    "start": 0.0,
+    "end": 4.564
+  },
+  {
+    "id": "foundation-07077",
+    "batch": "b2-02",
+    "text": "In the present: gets, the thing, and the participle.",
+    "heard": "in the present gets the thing and the participle.",
+    "start": 4.564,
+    "end": 8.857
+  },
+  {
+    "id": "foundation-07083",
+    "batch": "b2-02",
+    "text": "Theme 3. Make, let and help someone do. After make, let and help, you put the person and then the plain verb, with no to. Make means to force or to cause. Let means to allow. Help means to give a hand.",
+    "heard": "3. Make, let, and help someone do. After make, let, and help, you put the person and then the plain verb with no to. Make means to force or to cause. Let means to allow. Help means to give a hand.",
+    "start": 8.857,
+    "end": 25.44
+  },
+  {
+    "id": "foundation-07085",
+    "batch": "b2-02",
+    "text": "Make someone do something: you force them. The verb comes with no to.",
+    "heard": "Make someone do something. You force them. The verb comes with no to.",
+    "start": 25.44,
+    "end": 30.746
+  },
+  {
+    "id": "foundation-07090",
+    "batch": "b2-02",
+    "text": "Let someone do something: you allow it. No to here, either.",
+    "heard": "Let someone do something. You allow it. No to here either.",
+    "start": 30.746,
+    "end": 35.33
+  },
+  {
+    "id": "foundation-07095",
+    "batch": "b2-02",
+    "text": "Help someone do something: you give them a hand.",
+    "heard": "Help someone do something? You give them a hand.",
+    "start": 35.33,
+    "end": 38.514
+  },
+  {
+    "id": "foundation-07098",
+    "batch": "b2-02",
+    "text": "The past of let is the same word: let.",
+    "heard": "The past of let is the same word, let.",
+    "start": 38.514,
+    "end": 41.712
+  },
+  {
+    "id": "foundation-07101",
+    "batch": "b2-02",
+    "text": "Make can also mean to cause a reaction.",
+    "heard": "Make can also mean to cause a reaction.",
+    "start": 41.712,
+    "end": 44.993
+  },
+  {
+    "id": "foundation-07108",
+    "batch": "b2-02",
+    "text": "Theme 4. Relative clauses that add information. In Class 12, who and which helped you say which person or thing you meant. Now they add extra information, between commas. Careful: you can't use that here.",
+    "heard": "Theme 4. Relative Clauses That Add Information In class 12, who and which helped you say which person or thing you meant. Now they add extra information between commas. Careful, you can't use that here.",
+    "start": 44.993,
+    "end": 59.021
+  },
+  {
+    "id": "foundation-07110",
+    "batch": "b2-02",
+    "text": "Between commas, who adds extra information about a person.",
+    "heard": "Between commas, who adds extra information about a person?",
+    "start": 59.021,
+    "end": 63.189
+  },
+  {
+    "id": "foundation-07115",
+    "batch": "b2-02",
+    "text": "Which adds information about a thing. Never use that between commas.",
+    "heard": "which adds information about a thing. Never use that between commas.",
+    "start": 63.189,
+    "end": 67.838
+  },
+  {
+    "id": "foundation-07120",
+    "batch": "b2-02",
+    "text": "Here which points back to the whole sentence.",
+    "heard": "Here, which points back to the whole sentence?",
+    "start": 67.838,
+    "end": 70.808
+  },
+  {
+    "id": "foundation-07123",
+    "batch": "b2-02",
+    "text": "Which comments on everything you said before.",
+    "heard": "Which comments on everything you said before?",
+    "start": 70.808,
+    "end": 73.609
+  },
+  {
+    "id": "foundation-07129",
+    "batch": "b2-02",
+    "text": "Theme 5. Words that go with a preposition, part 1. Some words always take the same preposition, and it isn't always the one you'd expect from Portuguese. Learn the word and its preposition together.",
+    "heard": "Theme 5. Words that go with a preposition. Part 1. Some words always take the same preposition, and it isn't always the one you'd expect from Portuguese. Learn the word and its preposition together.",
+    "start": 73.609,
+    "end": 85.88
+  },
+  {
+    "id": "foundation-07131",
+    "batch": "b2-02",
+    "text": "Good at: you do something well. It's at, not in.",
+    "heard": "Good at. You do something well. It's at, not in.",
+    "start": 85.88,
+    "end": 90.366
+  },
+  {
+    "id": "foundation-07138",
+    "batch": "b2-02",
+    "text": "Afraid of: something scares you.",
+    "heard": "Afraid of, something scares you.",
+    "start": 90.366,
+    "end": 93.067
+  },
+  {
+    "id": "foundation-07145",
+    "batch": "b2-02",
+    "text": "Interested in: you want to know more about it.",
+    "heard": "Interested in. You want to know more about it.",
+    "start": 93.067,
+    "end": 96.272
+  },
+  {
+    "id": "foundation-07150",
+    "batch": "b2-02",
+    "text": "It's on, and never of.",
+    "heard": "It's on and never of.",
+    "start": 96.272,
+    "end": 98.659
+  },
+  {
+    "id": "foundation-07155",
+    "batch": "b2-02",
+    "text": "Wait takes for before the person or the thing.",
+    "heard": "Wait takes four before the person or the thing.",
+    "start": 98.659,
+    "end": 102.091
+  },
+  {
+    "id": "foundation-07160",
+    "batch": "b2-02",
+    "text": "Listen always takes to before what you hear.",
+    "heard": "Listen always takes two before what you hear.",
+    "start": 102.091,
+    "end": 105.346
+  },
+  {
+    "id": "foundation-07169",
+    "batch": "b2-02",
+    "text": "Theme 6. Words that go with a preposition, part 2. More words with a fixed preposition. Pay special attention to married to and different from.",
+    "heard": "Theme 6. Words that go with a preposition, part 2. More words with a fixed preposition. Pay special attention to married to and different from.",
+    "start": 105.346,
+    "end": 116.013
+  },
+  {
+    "id": "foundation-07171",
+    "batch": "b2-02",
+    "text": "Proud of: you feel good about something you or someone else did.",
+    "heard": "Proud of. You feel good about something you or someone else did.",
+    "start": 116.013,
+    "end": 120.025
+  },
+  {
+    "id": "foundation-07178",
+    "batch": "b2-02",
+    "text": "Responsible for: it's your job to take care of it.",
+    "heard": "responsible for. It's your job to take care of it.",
+    "start": 120.025,
+    "end": 123.417
+  },
+  {
+    "id": "foundation-07183",
+    "batch": "b2-02",
+    "text": "It's about, not with.",
+    "heard": "It's about, not with.",
+    "start": 123.417,
+    "end": 125.663
+  },
+  {
+    "id": "foundation-07188",
+    "batch": "b2-02",
+    "text": "It's to, and never with.",
+    "heard": "It's to and never with.",
+    "start": 125.663,
+    "end": 127.934
+  },
+  {
+    "id": "foundation-07195",
+    "batch": "b2-02",
+    "text": "Different from is the safest choice in American English.",
+    "heard": "Different from is the safest choice in American English.",
+    "start": 127.934,
+    "end": 131.24
+  },
+  {
+    "id": "foundation-07200",
+    "batch": "b2-02",
+    "text": "Similar takes to.",
+    "heard": "Similar takes two.",
+    "start": 131.24,
+    "end": 133.038
+  },
+  {
+    "id": "foundation-07210",
+    "batch": "b2-02",
+    "text": "Theme 7. Building words, part 1. A small piece at the end of a word changes its job. With these six endings, one word you know turns into two or three.",
+    "heard": "Theme 7. Building Words Part 1 A small piece at the end of a word changes its job. With these six endings, one word you know turns into two or three.",
+    "start": 133.038,
+    "end": 143.138
+  },
+  {
+    "id": "foundation-07212",
+    "batch": "b2-02",
+    "text": "Inform plus tion gives you a noun: information.",
+    "heard": "Inform plus T -I -O -N gives you a noun, information.",
+    "start": 143.138,
+    "end": 148.101
+  },
+  {
+    "id": "foundation-07219",
+    "batch": "b2-02",
+    "text": "Pay plus ment gives you a noun: payment.",
+    "heard": "Pay plus meant gives you a noun, payment.",
+    "start": 148.101,
+    "end": 152.178
+  },
+  {
+    "id": "foundation-07226",
+    "batch": "b2-02",
+    "text": "Happy plus ness. The y turns into i: happiness.",
+    "heard": "Happy plus Ness. The Y turns into I, happiness.",
+    "start": 152.178,
+    "end": 157.517
+  },
+  {
+    "id": "foundation-07230",
+    "batch": "b2-02",
+    "text": "Teach plus er: the person who does it. It works with or, too: visitor, director.",
+    "heard": "Teach plus E -R. The person who does it. It works with or, too. Visitor. Director.",
+    "start": 157.517,
+    "end": 164.861
+  },
+  {
+    "id": "foundation-07235",
+    "batch": "b2-02",
+    "text": "Care plus ful: with care.",
+    "heard": "Care plus full with care.",
+    "start": 164.861,
+    "end": 168.43
+  },
+  {
+    "id": "foundation-07240",
+    "batch": "b2-02",
+    "text": "Care plus less: without care.",
+    "heard": "Care plus less without care.",
+    "start": 168.43,
+    "end": 171.632
+  },
+  {
+    "id": "foundation-07250",
+    "batch": "b2-02",
+    "text": "Theme 8. The American way: measurements. In the United States, people don't use meters, kilos or Celsius in everyday life. These are the measurements you're going to hear.",
+    "heard": "Theme 8, The American Way, Measurements. In the United States, people don't use meters, kilos, or Celsius in everyday life. These are the measurements you're going to hear.",
+    "start": 171.632,
+    "end": 183.75
+  },
+  {
+    "id": "foundation-07252",
+    "batch": "b2-02",
+    "text": "For distances. One mile is about one point six kilometers.",
+    "heard": "For distances, one mile is about 1 .6 kilometers.",
+    "start": 183.75,
+    "end": 188.795
+  },
+  {
+    "id": "foundation-07258",
+    "batch": "b2-02",
+    "text": "For heights and lengths. One foot is about thirty centimeters. The singular is foot.",
+    "heard": "For heights and lengths, one foot is about 30 centimeters. The singular is foot.",
+    "start": 188.795,
+    "end": 195.16
+  },
+  {
+    "id": "foundation-07264",
+    "batch": "b2-02",
+    "text": "One inch is about two and a half centimeters.",
+    "heard": "One inch is about two and a half centimeters.",
+    "start": 195.16,
+    "end": 198.56
+  },
+  {
+    "id": "foundation-07269",
+    "batch": "b2-03",
+    "text": "For weight. One pound is almost half a kilo.",
+    "heard": "For weight, one pound is almost half a kilo.",
+    "start": 0.0,
+    "end": 4.092
+  },
+  {
+    "id": "foundation-07274",
+    "batch": "b2-03",
+    "text": "For liquids. One gallon is almost four liters.",
+    "heard": "For liquids, one gallon is almost four liters.",
+    "start": 4.092,
+    "end": 8.575
+  },
+  {
+    "id": "foundation-07279",
+    "batch": "b2-03",
+    "text": "For temperature. Seventy degrees Fahrenheit is a nice day, and thirty-two is where water freezes.",
+    "heard": "For temperature 70 degrees Fahrenheit is a nice day and 32 is where water freezes",
+    "start": 8.575,
+    "end": 15.972
+  },
+  {
+    "id": "foundation-07289",
+    "batch": "b2-03",
+    "text": "Theme 9. The American way: dates, coins and phone numbers. In the United States, the month comes first in a date, every coin has its own name, and phone numbers start with an area code.",
+    "heard": "Theme 9, The American Way, Dates, Coins, and Phone Numbers. In the United States, the month comes first in a date. Every coin has its own name, and phone numbers start with an area code.",
+    "start": 15.972,
+    "end": 30.512
+  },
+  {
+    "id": "foundation-07291",
+    "batch": "b2-03",
+    "text": "The American date is month, day, year. Three slash four is March fourth, not April third.",
+    "heard": "The American date is month, day, year. 3 slash 4 is March 4th, not April 3rd.",
+    "start": 30.512,
+    "end": 38.7
+  },
+  {
+    "id": "foundation-07294",
+    "batch": "b2-03",
+    "text": "There are one hundred cents in a dollar.",
+    "heard": "There are 100 cents in a dollar.",
+    "start": 38.7,
+    "end": 41.423
+  },
+  {
+    "id": "foundation-07301",
+    "batch": "b2-03",
+    "text": "That's the five cent coin.",
+    "heard": "That's the 5 cent coin.",
+    "start": 41.423,
+    "end": 43.77
+  },
+  {
+    "id": "foundation-07304",
+    "batch": "b2-03",
+    "text": "That's the ten cent coin. It's the smallest one.",
+    "heard": "That's the 10 cent coin. It's the smallest one.",
+    "start": 43.77,
+    "end": 47.496
+  },
+  {
+    "id": "foundation-07307",
+    "batch": "b2-03",
+    "text": "That's the twenty-five cent coin: a quarter of a dollar.",
+    "heard": "That's the 25 cent coin, a quarter of a dollar.",
+    "start": 47.496,
+    "end": 51.23
+  },
+  {
+    "id": "foundation-07312",
+    "batch": "b2-03",
+    "text": "The first three numbers of an American phone number. They tell you the region.",
+    "heard": "The first three numbers of an American phone number. They tell you the region.",
+    "start": 51.23,
+    "end": 55.991
+  },
+  {
+    "id": "foundation-07322",
+    "batch": "b2-03",
+    "text": "Theme 10. American and British spelling. At NanoLingo you always write the American way. But you'll run into British spelling in books and on websites. This lesson is just so you can recognize it: the word and the meaning are the same.",
+    "heard": "Theme 10. American and British Spelling At NanoLingo, you always write the American way. But you'll run into British spelling in books and on websites. This lesson is just so you can recognize it. The word and the meaning are the same.",
+    "start": 55.991,
+    "end": 72.368
+  },
+  {
+    "id": "foundation-07324",
+    "batch": "b2-03",
+    "text": "Americans write color. The British add a u before the r.",
+    "heard": "Americans write color, the British add a U before the R.",
+    "start": 72.368,
+    "end": 77.001
+  },
+  {
+    "id": "foundation-07331",
+    "batch": "b2-03",
+    "text": "Americans end it in e r. The British switch it to r e.",
+    "heard": "Americans end it in E -R, the British switch it to R -E.",
+    "start": 77.001,
+    "end": 82.034
+  },
+  {
+    "id": "foundation-07338",
+    "batch": "b2-03",
+    "text": "Americans write it with a z. The British often write it with an s.",
+    "heard": "Americans write it with a Z, the British often write it with an S.",
+    "start": 82.034,
+    "end": 86.813
+  },
+  {
+    "id": "foundation-07343",
+    "batch": "b2-03",
+    "text": "Americans write program. The British write a longer form, with m, m, e at the end.",
+    "heard": "Americans write program, the British write a longer form with MME at the end.",
+    "start": 86.813,
+    "end": 93.541
+  },
+  {
+    "id": "foundation-07348",
+    "batch": "b2-03",
+    "text": "Americans write it with one l. The British double the l.",
+    "heard": "Americans write it with 1L. The British double the L.",
+    "start": 93.541,
+    "end": 97.873
+  },
+  {
+    "id": "foundation-07353",
+    "batch": "b2-03",
+    "text": "The paper from the bank. Americans write check, and the British end it in q, u, e. Check also means to make sure.",
+    "heard": "The paper from the bank, Americans write check, and the British end it in QUE. Check also means to make sure.",
+    "start": 97.873,
+    "end": 106.624
+  },
+  {
+    "id": "foundation-07363",
+    "batch": "b2-03",
+    "text": "Theme 11. Real life: online services. Words for creating an account, getting in, and managing a subscription on websites and apps.",
+    "heard": "Theme 11. Real -Life Online Services. Words for creating an account, getting in, and managing a subscription on websites and apps.",
+    "start": 106.624,
+    "end": 116.779
+  },
+  {
+    "id": "foundation-07365",
+    "batch": "b2-03",
+    "text": "You create a new account.",
+    "heard": "You create a new account.",
+    "start": 116.779,
+    "end": 118.862
+  },
+  {
+    "id": "foundation-07370",
+    "batch": "b2-03",
+    "text": "You get into an account you already have.",
+    "heard": "You get into an account you already have.",
+    "start": 118.862,
+    "end": 121.667
+  },
+  {
+    "id": "foundation-07377",
+    "batch": "b2-03",
+    "text": "You create a new password when you forget the old one.",
+    "heard": "You create a new password when you forget the old one.",
+    "start": 121.667,
+    "end": 125.067
+  },
+  {
+    "id": "foundation-07382",
+    "batch": "b2-03",
+    "text": "You install the latest version.",
+    "heard": "You install the latest version.",
+    "start": 125.067,
+    "end": 127.564
+  },
+  {
+    "id": "foundation-07387",
+    "batch": "b2-03",
+    "text": "The payment that repeats every month or every year.",
+    "heard": "The payment that repeats every month or every year.",
+    "start": 127.564,
+    "end": 131.167
+  },
+  {
+    "id": "foundation-07394",
+    "batch": "b2-03",
+    "text": "You end a service or an order.",
+    "heard": "You end a service or an order.",
+    "start": 131.167,
+    "end": 133.758
+  },
+  {
+    "id": "foundation-07404",
+    "batch": "b2-03",
+    "text": "Theme 12. Extra: tech phrasal verbs. This is an extra lesson: you can do it or skip it without losing your place. These are four phrasal verbs you see on phones and computers.",
+    "heard": "Theme 12. Extra. Tech phrasal verbs. This is an extra lesson. You can do it or skip it without losing your place. These are four phrasal verbs you see on phones and computers.",
+    "start": 133.758,
+    "end": 146.034
+  },
+  {
+    "id": "foundation-07406",
+    "batch": "b2-03",
+    "text": "You get a device or an account ready to work.",
+    "heard": "You get a device or an account ready to work.",
+    "start": 146.034,
+    "end": 150.027
+  },
+  {
+    "id": "foundation-07413",
+    "batch": "b2-03",
+    "text": "You save a copy of your files.",
+    "heard": "You save a copy of your files.",
+    "start": 150.027,
+    "end": 153.276
+  },
+  {
+    "id": "foundation-07418",
+    "batch": "b2-03",
+    "text": "The opposite of log in.",
+    "heard": "The opposite of login.",
+    "start": 153.276,
+    "end": 156.069
+  },
+  {
+    "id": "foundation-07425",
+    "batch": "b2-03",
+    "text": "You connect a device to the power.",
+    "heard": "You connect a device to the power.",
+    "start": 156.069,
+    "end": 159.406
+  },
+  {
+    "id": "foundation-07433",
+    "batch": "b2-03",
+    "text": "Theme 13. Final conversation: explaining how something works. You're going to explain to NanoLingo how an online order works, with the passive and the words from this class.",
+    "heard": "Theme 13, final conversation, explaining how something works. You're going to explain to Nanolingo how an online order works, with the passive and the words from this class.",
+    "start": 159.406,
+    "end": 173.026
+  },
+  {
+    "id": "foundation-07435",
+    "batch": "b2-03",
+    "text": "Let me, plus a verb: a good way to start.",
+    "heard": "Let me, plus a verb, a good way to start.",
+    "start": 173.026,
+    "end": 176.88
+  },
+  {
+    "id": "foundation-07440",
+    "batch": "b2-03",
+    "text": "The two verbs for online services.",
+    "heard": "the two verbs for online services.",
+    "start": 176.88,
+    "end": 179.678
+  },
+  {
+    "id": "foundation-07445",
+    "batch": "b2-03",
+    "text": "The simple passive: is sent.",
+    "heard": "The simple passive is sent.",
+    "start": 179.678,
+    "end": 183.161
+  },
+  {
+    "id": "foundation-07448",
+    "batch": "b2-03",
+    "text": "Can be, plus the participle.",
+    "heard": "can be plus the participle.",
+    "start": 183.161,
+    "end": 186.744
+  },
+  {
+    "id": "foundation-07453",
+    "batch": "b2-03",
+    "text": "Depend takes on.",
+    "heard": "Depend takes on.",
+    "start": 186.744,
+    "end": 189.36
+  },
+  {
+    "id": "foundation-07461",
+    "batch": "b2-04",
+    "text": "Theme 1. The second conditional. The second conditional is about imaginary or unlikely situations: if plus the past, and then would plus the verb. With every person we say if I were, if he were. That's the grammar behind if I were you, which you've been using since Class 10.",
+    "heard": "Theme one, the second conditional. The second conditional is about imaginary or unlikely situations. If plus the past, and then would plus the verb. With every person, we say, if I were. If he were. That's the grammar behind if I were you, which you've been using since class 10.",
+    "start": 0.0,
+    "end": 22.053
+  },
+  {
+    "id": "foundation-07463",
+    "batch": "b2-04",
+    "text": "If plus the past, would plus the verb. I don't have money: I'm just imagining.",
+    "heard": "If, plus the past, would plus the verb. I don't have money, I'm just imagining.",
+    "start": 22.053,
+    "end": 28.728
+  },
+  {
+    "id": "foundation-07468",
+    "batch": "b2-04",
+    "text": "It's if I were, not if I was: that's the form we use for imaginary situations.",
+    "heard": "It's if I were, not if I was. That's the form we use for imaginary situations.",
+    "start": 28.728,
+    "end": 35.387
+  },
+  {
+    "id": "foundation-07473",
+    "batch": "b2-04",
+    "text": "Could instead of would: you would be able to.",
+    "heard": "Could, instead of would, you would be able to.",
+    "start": 35.387,
+    "end": 39.856
+  },
+  {
+    "id": "foundation-07476",
+    "batch": "b2-04",
+    "text": "Might instead of would: maybe.",
+    "heard": "Might instead of would, maybe.",
+    "start": 39.856,
+    "end": 43.339
+  },
+  {
+    "id": "foundation-07479",
+    "batch": "b2-04",
+    "text": "The first conditional: it could really happen.",
+    "heard": "The first conditional, it could really happen.",
+    "start": 43.339,
+    "end": 46.597
+  },
+  {
+    "id": "foundation-07482",
+    "batch": "b2-04",
+    "text": "The second conditional: it's unlikely. Compare win with won.",
+    "heard": "The second conditional, it's unlikely. Compare win with one.",
+    "start": 46.597,
+    "end": 52.17
+  },
+  {
+    "id": "foundation-07490",
+    "batch": "b2-04",
+    "text": "Theme 2. Wishes and preferences. To wish the present were different, use the past after I wish and if only. I'd rather says what you prefer. It's time, plus the past, says it should have happened already.",
+    "heard": "Theme 2. Wishes and preferences To wish the present were different, use the past after I wish and if only. I'd rather, says what you prefer. Its time plus the past says it should have happened already.",
+    "start": 52.17,
+    "end": 68.999
+  },
+  {
+    "id": "foundation-07492",
+    "batch": "b2-04",
+    "text": "I wish, plus the past: a wish about the present. I don't have a car.",
+    "heard": "I wish, plus the past, a wish about the present. I don't have a car.",
+    "start": 68.999,
+    "end": 74.26
+  },
+  {
+    "id": "foundation-07497",
+    "batch": "b2-04",
+    "text": "If only is like I wish, but stronger.",
+    "heard": "If only is like, I wish, but stronger.",
+    "start": 74.26,
+    "end": 77.891
+  },
+  {
+    "id": "foundation-07502",
+    "batch": "b2-04",
+    "text": "I'd rather is I would rather. The verb comes with no to.",
+    "heard": "I'd rather is I would rather. The verb comes with no to.",
+    "start": 77.891,
+    "end": 83.113
+  },
+  {
+    "id": "foundation-07505",
+    "batch": "b2-04",
+    "text": "It's time, plus the past: we should have left already.",
+    "heard": "It's time plus the past. We should have left already.",
+    "start": 83.113,
+    "end": 87.16
+  },
+  {
+    "id": "foundation-07511",
+    "batch": "b2-04",
+    "text": "Theme 3. Reported speech: the tense moves back. When you tell someone what another person said, the verb moves one step back: is turns into was, will turns into would, can turns into could. Said stands alone. Told always needs the person: told me.",
+    "heard": "Theme 3. Reported speech. The tense moves back. When you tell someone what another person's said, the verb moves one step back. Is turns into was, will turns into would, can turns into could. Said stands alone. Told always needs the person. Told me.",
+    "start": 87.16,
+    "end": 108.189
+  },
+  {
+    "id": "foundation-07513",
+    "batch": "b2-04",
+    "text": "She said: I am tired. Is turns into was.",
+    "heard": "She said, I am tired, is turns into was.",
+    "start": 108.189,
+    "end": 112.651
+  },
+  {
+    "id": "foundation-07518",
+    "batch": "b2-04",
+    "text": "He said: I will call. Will turns into would.",
+    "heard": "He said, I will call. Will turns into Wood.",
+    "start": 112.651,
+    "end": 116.724
+  },
+  {
+    "id": "foundation-07523",
+    "batch": "b2-04",
+    "text": "She said: I can come. Can turns into could.",
+    "heard": "She said, I can come. Can turns into could.",
+    "start": 116.724,
+    "end": 120.976
+  },
+  {
+    "id": "foundation-07526",
+    "batch": "b2-04",
+    "text": "Told needs the person: told me. Never said me.",
+    "heard": "Told needs the person, told me, never said me.",
+    "start": 120.976,
+    "end": 125.432
+  },
+  {
+    "id": "foundation-07532",
+    "batch": "b2-04",
+    "text": "Theme 4. Reported speech: time and place. When you report later what someone said, the time and place words change too, because you're not on the same day or in the same place anymore.",
+    "heard": "Theme 4. Reported speech, time and place. When you report later what someone said, the time and place words change too, because you're not on the same day or in the same place anymore.",
+    "start": 125.432,
+    "end": 138.155
+  },
+  {
+    "id": "foundation-07534",
+    "batch": "b2-04",
+    "text": "She said: I am here. Here turns into there.",
+    "heard": "She said, I am here. Here turns into there.",
+    "start": 138.155,
+    "end": 142.311
+  },
+  {
+    "id": "foundation-07539",
+    "batch": "b2-04",
+    "text": "He said: I am busy now. Now turns into then.",
+    "heard": "He said, I am busy now. Now turns into then.",
+    "start": 142.311,
+    "end": 146.72
+  },
+  {
+    "id": "foundation-07544",
+    "batch": "b2-04",
+    "text": "She said: I am working today. Today turns into that day.",
+    "heard": "She said, I am working today. Today turns into that day.",
+    "start": 146.72,
+    "end": 151.628
+  },
+  {
+    "id": "foundation-07547",
+    "batch": "b2-04",
+    "text": "He said: I will come tomorrow. Tomorrow turns into the next day.",
+    "heard": "He said, I will come tomorrow. Tomorrow turns into the next day.",
+    "start": 151.628,
+    "end": 156.713
+  },
+  {
+    "id": "foundation-07550",
+    "batch": "b2-04",
+    "text": "She said: I arrived yesterday. Yesterday turns into the day before, and the past moves back to had plus the participle.",
+    "heard": "She said, I arrived yesterday. Yesterday turns into the day before and the past moves back to had plus the participle.",
+    "start": 156.713,
+    "end": 166.489
+  },
+  {
+    "id": "foundation-07557",
+    "batch": "b2-04",
+    "text": "Theme 5. Reported speech: questions and orders. To report a question, use asked plus if or whether, or the question word. The order goes back to a normal sentence, with no do or did. For orders and requests, use to plus the verb.",
+    "heard": "Theme 5. Reported Speech – Questions and Orders To report a question, use ASKED plus IF or whether, or the question word. The order goes back to a normal sentence, with no do or did. For orders and requests, use TO plus the verb.",
+    "start": 166.489,
+    "end": 186.965
+  },
+  {
+    "id": "foundation-07559",
+    "batch": "b2-04",
+    "text": "She asked: are you hungry? A yes or no question takes if.",
+    "heard": "She asked, are you hungry? A yes or no question takes if.",
+    "start": 186.965,
+    "end": 192.055
+  },
+  {
+    "id": "foundation-07564",
+    "batch": "b2-04",
+    "text": "Whether means the same as if. It's a little more formal.",
+    "heard": "Weather means the same as if. It's a little more formal.",
+    "start": 192.055,
+    "end": 196.013
+  },
+  {
+    "id": "foundation-07569",
+    "batch": "b2-04",
+    "text": "She asked: where do you live? The do disappears.",
+    "heard": "She asked, where do you live? The do disappears.",
+    "start": 196.013,
+    "end": 200.276
+  },
+  {
+    "id": "foundation-07572",
+    "batch": "b2-04",
+    "text": "The order is the order of a normal sentence: I was, not was I.",
+    "heard": "The order is the order of a normal sentence. I was, not was I.",
+    "start": 200.276,
+    "end": 205.989
+  },
+  {
+    "id": "foundation-07575",
+    "batch": "b2-04",
+    "text": "An order: told me to, plus the verb.",
+    "heard": "An order told me to plus the verb.",
+    "start": 205.989,
+    "end": 209.506
+  },
+  {
+    "id": "foundation-07578",
+    "batch": "b2-04",
+    "text": "A negative request: not comes before to.",
+    "heard": "A negative request, not comes before two.",
+    "start": 209.506,
+    "end": 213.24
+  },
+  {
+    "id": "foundation-07586",
+    "batch": "b2-05",
+    "text": "Theme 6. Verbs for reporting what someone said. Said and told work for everything, but these six verbs also tell you what the speaker meant to do.",
+    "heard": "Theme 6, Verbs for Reporting What Someone Said Said and told work for everything, but these six verbs also tell you what the speaker meant to do.",
+    "start": 0.0,
+    "end": 9.937
+  },
+  {
+    "id": "foundation-07588",
+    "batch": "b2-05",
+    "text": "You give the reason, or say how it works.",
+    "heard": "You give the reason or say how it works.",
+    "start": 9.937,
+    "end": 13.187
+  },
+  {
+    "id": "foundation-07593",
+    "batch": "b2-05",
+    "text": "You give an idea. It takes ing, like you saw in Class 12.",
+    "heard": "You give an idea, it takes ING, like you saw in class 12.",
+    "start": 13.187,
+    "end": 18.097
+  },
+  {
+    "id": "foundation-07598",
+    "batch": "b2-05",
+    "text": "You accept that it's true.",
+    "heard": "You accept that it's true.",
+    "start": 18.097,
+    "end": 20.344
+  },
+  {
+    "id": "foundation-07605",
+    "batch": "b2-05",
+    "text": "You say it isn't true.",
+    "heard": "You say it isn't true.",
+    "start": 20.344,
+    "end": 22.325
+  },
+  {
+    "id": "foundation-07610",
+    "batch": "b2-05",
+    "text": "You say you'll definitely do it. It takes to.",
+    "heard": "You say you'll definitely do it. It takes two.",
+    "start": 22.325,
+    "end": 26.017
+  },
+  {
+    "id": "foundation-07617",
+    "batch": "b2-05",
+    "text": "You tell someone there's a danger. It needs the person.",
+    "heard": "You tell someone there's a danger. It needs the person.",
+    "start": 26.017,
+    "end": 30.033
+  },
+  {
+    "id": "foundation-07627",
+    "batch": "b2-05",
+    "text": "Theme 7. Making guesses about the present. These verbs show how sure you are about what's going on right now. Must means you're almost sure it's true. Might, may and could mean maybe. Can't means you're almost sure it isn't true.",
+    "heard": "Theme 7. Making guesses about the present These verbs show how sure you are about what's going on right now. Must means you're almost sure it's true. Might, may, and could mean maybe. Can't means you're almost sure it isn't true.",
+    "start": 30.033,
+    "end": 46.504
+  },
+  {
+    "id": "foundation-07629",
+    "batch": "b2-05",
+    "text": "Must: I'm almost sure it's true.",
+    "heard": "Must? I'm almost sure it's true.",
+    "start": 46.504,
+    "end": 49.472
+  },
+  {
+    "id": "foundation-07634",
+    "batch": "b2-05",
+    "text": "Might: it's possible, but I don't know.",
+    "heard": "Might. It's possible, but I don't know.",
+    "start": 49.472,
+    "end": 52.583
+  },
+  {
+    "id": "foundation-07639",
+    "batch": "b2-05",
+    "text": "May: it's possible. A little more formal than might.",
+    "heard": "May, it's possible, a little more formal than might.",
+    "start": 52.583,
+    "end": 56.455
+  },
+  {
+    "id": "foundation-07642",
+    "batch": "b2-05",
+    "text": "Could: it's a possibility.",
+    "heard": "Could it's a possibility?",
+    "start": 56.455,
+    "end": 58.896
+  },
+  {
+    "id": "foundation-07645",
+    "batch": "b2-05",
+    "text": "Can't: I'm almost sure it isn't true. We never use mustn't for this.",
+    "heard": "Can't. I'm almost sure it isn't true. We never use mustn't for this.",
+    "start": 58.896,
+    "end": 64.625
+  },
+  {
+    "id": "foundation-07652",
+    "batch": "b2-05",
+    "text": "Theme 8. Phrasal verbs for people and relationships. Six phrasal verbs for talking about family, friendships, and how people get on with each other.",
+    "heard": "Theme 8 – Phrasal Verbs for People and Relationships Six phrasal verbs for talking about family, friendships, and how people get on with each other.",
+    "start": 64.625,
+    "end": 73.962
+  },
+  {
+    "id": "foundation-07654",
+    "batch": "b2-05",
+    "text": "You have a good relationship with someone.",
+    "heard": "You have a good relationship with someone.",
+    "start": 73.962,
+    "end": 76.313
+  },
+  {
+    "id": "foundation-07661",
+    "batch": "b2-05",
+    "text": "You take care of a person or a thing.",
+    "heard": "You take care of a person or a thing.",
+    "start": 76.313,
+    "end": 78.962
+  },
+  {
+    "id": "foundation-07666",
+    "batch": "b2-05",
+    "text": "You raise a child until they're an adult.",
+    "heard": "You raise a child until they're an adult.",
+    "start": 78.962,
+    "end": 81.815
+  },
+  {
+    "id": "foundation-07671",
+    "batch": "b2-05",
+    "text": "You go from being a child to being an adult.",
+    "heard": "you go from being a child to being an adult.",
+    "start": 81.815,
+    "end": 85.011
+  },
+  {
+    "id": "foundation-07676",
+    "batch": "b2-05",
+    "text": "You stop being friends after an argument.",
+    "heard": "You stop being friends after an argument.",
+    "start": 85.011,
+    "end": 87.727
+  },
+  {
+    "id": "foundation-07681",
+    "batch": "b2-05",
+    "text": "You become friends again after a fight.",
+    "heard": "You become friends again after a fight.",
+    "start": 87.727,
+    "end": 90.14
+  },
+  {
+    "id": "foundation-07693",
+    "batch": "b2-05",
+    "text": "Theme 9. Final conversation: dilemmas. You're going to talk with NanoLingo about a dilemma: what would you do if you found a wallet on the street?",
+    "heard": "Theme 9 – Final Conversation – Dilemmas You're going to talk with Nanolingo about a dilemma. What would you do if you found a wallet on the street?",
+    "start": 90.14,
+    "end": 99.576
+  },
+  {
+    "id": "foundation-07695",
+    "batch": "b2-05",
+    "text": "The dilemma question: what would you do if, plus the past.",
+    "heard": "The dilemma question. What would you do if, plus the past?",
+    "start": 99.576,
+    "end": 103.723
+  },
+  {
+    "id": "foundation-07700",
+    "batch": "b2-05",
+    "text": "The second conditional.",
+    "heard": "the second conditional.",
+    "start": 103.723,
+    "end": 105.334
+  },
+  {
+    "id": "foundation-07705",
+    "batch": "b2-05",
+    "text": "A guess with must.",
+    "heard": "A guess with must.",
+    "start": 105.334,
+    "end": 107.172
+  },
+  {
+    "id": "foundation-07708",
+    "batch": "b2-05",
+    "text": "Reported speech with said that.",
+    "heard": "reported speech with said that.",
+    "start": 107.172,
+    "end": 109.746
+  },
+  {
+    "id": "foundation-07711",
+    "batch": "b2-05",
+    "text": "I'd rather, plus the verb with no to.",
+    "heard": "I'd rather plus the verb with no to.",
+    "start": 109.746,
+    "end": 112.792
+  },
+  {
+    "id": "foundation-07714",
+    "batch": "b2-05",
+    "text": "I wish, plus the past.",
+    "heard": "I wish, plus the past.",
+    "start": 112.792,
+    "end": 114.828
+  },
+  {
+    "id": "foundation-07722",
+    "batch": "b2-05",
+    "text": "Theme 1. The third conditional. The third conditional imagines a different past, one you can't change anymore: if plus had plus the participle, and then would have plus the participle. When people talk, would have gets shortened to would've.",
+    "heard": "Beam 1 the third conditional the third conditional imagines a different past one. You can't change anymore if plus had plus the participle and then would have plus the participle When people talk would have gets shortened to would have",
+    "start": 114.828,
+    "end": 130.986
+  },
+  {
+    "id": "foundation-07724",
+    "batch": "b2-05",
+    "text": "I didn't know, so I didn't call. I'm imagining the opposite.",
+    "heard": "I didn't know, so I didn't call. I'm imagining the opposite.",
+    "start": 130.986,
+    "end": 135.239
+  },
+  {
+    "id": "foundation-07729",
+    "batch": "b2-05",
+    "text": "If plus had plus the participle, and would have plus the participle.",
+    "heard": "if plus had plus the participle and would have plus the participle.",
+    "start": 135.239,
+    "end": 139.734
+  },
+  {
+    "id": "foundation-07734",
+    "batch": "b2-05",
+    "text": "Would've is would have, said fast.",
+    "heard": "Word of is would have said fast",
+    "start": 139.734,
+    "end": 143.301
+  },
+  {
+    "id": "foundation-07737",
+    "batch": "b2-05",
+    "text": "Could've is could have: it was possible, but it didn't happen.",
+    "heard": "Could -of is could -have. It was possible, but it didn't happen.",
+    "start": 143.301,
+    "end": 148.312
+  },
+  {
+    "id": "foundation-07740",
+    "batch": "b2-05",
+    "text": "Might've is might have: maybe it would have happened.",
+    "heard": "Might of is might have maybe it would have happened",
+    "start": 148.312,
+    "end": 152.747
+  },
+  {
+    "id": "foundation-07747",
+    "batch": "b2-05",
+    "text": "Theme 2. Modals in the past. A modal plus have plus the participle talks about the past: what should have happened, what was possible, or what you figure happened.",
+    "heard": "Theme 2. Modals in the past. A modal plus have plus the participle talks about the past. What should have happened but what was possible, or what you figure happened.",
+    "start": 152.747,
+    "end": 164.852
+  },
+  {
+    "id": "foundation-07749",
+    "batch": "b2-05",
+    "text": "Should have: regret. I didn't call, and that was a mistake.",
+    "heard": "Should have. Regret. I didn't call and that was a mistake.",
+    "start": 164.852,
+    "end": 169.492
+  },
+  {
+    "id": "foundation-07754",
+    "batch": "b2-05",
+    "text": "Could have: it was possible, but you didn't do it.",
+    "heard": "Could have. It was possible, but you didn't do it.",
+    "start": 169.492,
+    "end": 172.948
+  },
+  {
+    "id": "foundation-07759",
+    "batch": "b2-05",
+    "text": "Must have: I'm almost sure it happened.",
+    "heard": "Must have. I'm almost sure it happened.",
+    "start": 172.948,
+    "end": 176.419
+  },
+  {
+    "id": "foundation-07762",
+    "batch": "b2-05",
+    "text": "Might have: maybe it happened.",
+    "heard": "Might have. Maybe it happened.",
+    "start": 176.419,
+    "end": 179.37
+  },
+  {
+    "id": "foundation-07765",
+    "batch": "b2-05",
+    "text": "Can't have: I'm almost sure it didn't.",
+    "heard": "Can't have. I'm almost sure it didn't.",
+    "start": 179.37,
+    "end": 182.383
+  },
+  {
+    "id": "foundation-07768",
+    "batch": "b2-05",
+    "text": "Needn't have: you did it, but there was no need. It's formal. In everyday American English you'll hear you didn't have to come.",
+    "heard": "Needn't have. You did it, but there was no need. It's formal. In everyday American English, you'll hear, you didn't have to come.",
+    "start": 182.383,
+    "end": 190.2
+  },
+  {
+    "id": "foundation-07776",
+    "batch": "b2-06",
+    "text": "Theme 3. Advanced connectors: contrast. You already know although, from Class 6. These six connectors show contrast too, in more careful sentences.",
+    "heard": "Theme three, advanced connectors, contrast. You already know although from class six, these six connectors show contrast two in more careful sentences.",
+    "start": 0.0,
+    "end": 12.831
+  },
+  {
+    "id": "foundation-07778",
+    "batch": "b2-06",
+    "text": "Stronger than although. It needs a full sentence.",
+    "heard": "stronger than although. It needs a full sentence.",
+    "start": 12.831,
+    "end": 16.293
+  },
+  {
+    "id": "foundation-07782",
+    "batch": "b2-06",
+    "text": "It starts a new sentence, with a comma after it.",
+    "heard": "It starts a new sentence with a comma after it.",
+    "start": 16.293,
+    "end": 20.075
+  },
+  {
+    "id": "foundation-07789",
+    "batch": "b2-06",
+    "text": "It takes a noun or a verb with ing, never a full sentence.",
+    "heard": "It takes a noun or a verb with I -N -G. Never a full sentence.",
+    "start": 20.075,
+    "end": 25.412
+  },
+  {
+    "id": "foundation-07796",
+    "batch": "b2-06",
+    "text": "The same as despite, in three words.",
+    "heard": "The same as despite in three words.",
+    "start": 25.412,
+    "end": 28.725
+  },
+  {
+    "id": "foundation-07801",
+    "batch": "b2-06",
+    "text": "It compares two different things.",
+    "heard": "It compares two different things.",
+    "start": 28.725,
+    "end": 31.307
+  },
+  {
+    "id": "foundation-07806",
+    "batch": "b2-06",
+    "text": "Formal: in spite of what was just said.",
+    "heard": "Formal, in spite of what was just said.",
+    "start": 31.307,
+    "end": 35.577
+  },
+  {
+    "id": "foundation-07816",
+    "batch": "b2-06",
+    "text": "Theme 4. Advanced connectors: cause and effect. These connectors explain the reason and the result. Watch out for since: in Class 11 it marked a starting point, like since 2020. Here it gives a reason, like since it is late.",
+    "heard": "Theme 4, Advanced Connectors, Cause and Effect. These connectors explain the reason and the result. Watch out for SINCE. In class 11, it marked a starting point, like SINCE 2020. Here, it gives a reason, like since it is late.",
+    "start": 35.577,
+    "end": 53.593
+  },
+  {
+    "id": "foundation-07818",
+    "batch": "b2-06",
+    "text": "It takes a noun.",
+    "heard": "It takes a noun.",
+    "start": 53.593,
+    "end": 55.693
+  },
+  {
+    "id": "foundation-07825",
+    "batch": "b2-06",
+    "text": "It shows the consequence.",
+    "heard": "It shows the consequence.",
+    "start": 55.693,
+    "end": 58.676
+  },
+  {
+    "id": "foundation-07830",
+    "batch": "b2-06",
+    "text": "Formal: the logical conclusion.",
+    "heard": "Formal. The logical conclusion.",
+    "start": 58.676,
+    "end": 61.481
+  },
+  {
+    "id": "foundation-07835",
+    "batch": "b2-06",
+    "text": "Here it gives the reason. With time it still marks the starting point: since Monday.",
+    "heard": "Here it gives the reason, with time it still marks the starting point, since Monday.",
+    "start": 61.481,
+    "end": 67.528
+  },
+  {
+    "id": "foundation-07842",
+    "batch": "b2-06",
+    "text": "It shows the purpose, with a full sentence.",
+    "heard": "It shows the purpose with a full sentence.",
+    "start": 67.528,
+    "end": 70.81
+  },
+  {
+    "id": "foundation-07847",
+    "batch": "b2-06",
+    "text": "It shows the purpose, with a verb.",
+    "heard": "It shows the purpose with a verb.",
+    "start": 70.81,
+    "end": 74.227
+  },
+  {
+    "id": "foundation-07857",
+    "batch": "b2-06",
+    "text": "Theme 5. Organizing an opinion. A well organized opinion has a beginning, a middle and an end. These expressions tell your listener which part you're in.",
+    "heard": "Theme 5. Organizing an Opinion A well -organized opinion has a beginning, a middle, and an end. These expressions tell your listener which part you're in.",
+    "start": 74.227,
+    "end": 85.003
+  },
+  {
+    "id": "foundation-07859",
+    "batch": "b2-06",
+    "text": "It opens the first argument.",
+    "heard": "It opens the first argument.",
+    "start": 85.003,
+    "end": 87.578
+  },
+  {
+    "id": "foundation-07864",
+    "batch": "b2-06",
+    "text": "It adds one more argument.",
+    "heard": "It adds one more argument.",
+    "start": 87.578,
+    "end": 89.954
+  },
+  {
+    "id": "foundation-07869",
+    "batch": "b2-06",
+    "text": "The same as for example.",
+    "heard": "The same as, for example.",
+    "start": 89.954,
+    "end": 92.335
+  },
+  {
+    "id": "foundation-07876",
+    "batch": "b2-06",
+    "text": "It brings in the other side of the question.",
+    "heard": "It brings in the other side of the question.",
+    "start": 92.335,
+    "end": 95.118
+  },
+  {
+    "id": "foundation-07883",
+    "batch": "b2-06",
+    "text": "It opens the final part.",
+    "heard": "it opens the final part.",
+    "start": 95.118,
+    "end": 97.369
+  },
+  {
+    "id": "foundation-07888",
+    "batch": "b2-06",
+    "text": "It sums everything up in a few words.",
+    "heard": "It sums everything up in a few words.",
+    "start": 97.369,
+    "end": 101.063
+  },
+  {
+    "id": "foundation-07898",
+    "batch": "b2-06",
+    "text": "Theme 6. Debating and disagreeing politely. In a debate, you disagree with the idea, not with the person. These sentences show respect and keep the conversation open.",
+    "heard": "Theme 6. Debating and Disagreeing Politely In a debate, you disagree with the idea, not with the person. These sentences show respect and keep the conversation open.",
+    "start": 101.063,
+    "end": 113.158
+  },
+  {
+    "id": "foundation-07900",
+    "batch": "b2-06",
+    "text": "First you recognize the other person's idea. After but, you give yours.",
+    "heard": "First, you recognize the other person's idea. After but, you give yours.",
+    "start": 113.158,
+    "end": 118.207
+  },
+  {
+    "id": "foundation-07903",
+    "batch": "b2-06",
+    "text": "You agree with one part, and add the contrast with however.",
+    "heard": "You agree with one part and add the contrast with however.",
+    "start": 118.207,
+    "end": 122.766
+  },
+  {
+    "id": "foundation-07906",
+    "batch": "b2-06",
+    "text": "A polite way to say you don't agree.",
+    "heard": "A polite way to say you don't agree.",
+    "start": 122.766,
+    "end": 125.546
+  },
+  {
+    "id": "foundation-07911",
+    "batch": "b2-06",
+    "text": "You accept the other person's argument.",
+    "heard": "You accept the other person's argument.",
+    "start": 125.546,
+    "end": 128.182
+  },
+  {
+    "id": "foundation-07914",
+    "batch": "b2-06",
+    "text": "Use it to explain again, in other words.",
+    "heard": "Use it to explain again, in other words.",
+    "start": 128.182,
+    "end": 131.428
+  },
+  {
+    "id": "foundation-07917",
+    "batch": "b2-06",
+    "text": "It asks for the reason without attacking.",
+    "heard": "It asks for the reason without attacking.",
+    "start": 131.428,
+    "end": 134.708
+  },
+  {
+    "id": "foundation-07925",
+    "batch": "b2-06",
+    "text": "Theme 7. Negotiating. Words for discussing prices and conditions until you reach an agreement. Watch out for compromise: it isn't a commitment.",
+    "heard": "Theme 7. Negotiating Words for discussing prices and conditions until you reach an agreement. Watch out for compromise. It isn't a commitment.",
+    "start": 134.708,
+    "end": 145.845
+  },
+  {
+    "id": "foundation-07927",
+    "batch": "b2-06",
+    "text": "You say how much you're willing to pay.",
+    "heard": "you say how much you're willing to pay.",
+    "start": 145.845,
+    "end": 148.033
+  },
+  {
+    "id": "foundation-07932",
+    "batch": "b2-06",
+    "text": "A false friend: each side gives up a little. For a promise or an obligation, say commitment. For a scheduled time, say appointment.",
+    "heard": "A false friend, each side gives up a little. For a promise or an obligation, say commitment. For a scheduled time, say appointment.",
+    "start": 148.033,
+    "end": 158.221
+  },
+  {
+    "id": "foundation-07937",
+    "batch": "b2-06",
+    "text": "The final agreement. It's a deal means we agree.",
+    "heard": "The final agreement. It's a deal. Means we agree.",
+    "start": 158.221,
+    "end": 163.552
+  },
+  {
+    "id": "foundation-07944",
+    "batch": "b2-06",
+    "text": "Each side gives up half.",
+    "heard": "Each side gives up half.",
+    "start": 163.552,
+    "end": 166.66
+  },
+  {
+    "id": "foundation-07949",
+    "batch": "b2-06",
+    "text": "The rules of an agreement.",
+    "heard": "the rules of an agreement.",
+    "start": 166.66,
+    "end": 169.146
+  },
+  {
+    "id": "foundation-07954",
+    "batch": "b2-06",
+    "text": "The last price: you won't go any lower.",
+    "heard": "The last price, you won't go any lower.",
+    "start": 169.146,
+    "end": 172.72
+  },
+  {
+    "id": "foundation-07966",
+    "batch": "b2-06",
+    "text": "Theme 8. Fixed combinations. In English, certain words always go together, and the verb isn't always the one Portuguese uses. Learn each combination as one block.",
+    "heard": "Theme 8 Fixed Combinations In English, certain words always go together, and the verb isn't always the one Portuguese uses. Learn each combination as one block.",
+    "start": 172.72,
+    "end": 186.209
+  },
+  {
+    "id": "foundation-07968",
+    "batch": "b2-06",
+    "text": "It's make, and never take, in American English.",
+    "heard": "It's make and never take in American English.",
+    "start": 186.209,
+    "end": 190.324
+  },
+  {
+    "id": "foundation-07975",
+    "batch": "b2-06",
+    "text": "It's do, not make.",
+    "heard": "It's do, not make.",
+    "start": 190.324,
+    "end": 193.075
+  },
+  {
+    "id": "foundation-07978",
+    "batch": "b2-06",
+    "text": "It's take, not run.",
+    "heard": "It's take, not run.",
+    "start": 193.075,
+    "end": 196.088
+  },
+  {
+    "id": "foundation-07983",
+    "batch": "b2-06",
+    "text": "You look quickly. You'll also hear take a look.",
+    "heard": "You look quickly. You'll also hear take a look.",
+    "start": 196.088,
+    "end": 200.266
+  },
+  {
+    "id": "foundation-07988",
+    "batch": "b2-06",
+    "text": "It's pay, as if attention were money.",
+    "heard": "It's pay, as if attention were money.",
+    "start": 200.266,
+    "end": 204.756
+  },
+  {
+    "id": "foundation-07993",
+    "batch": "b2-06",
+    "text": "Keep: you do what you said you would do.",
+    "heard": "Keep. You do what you said you would do.",
+    "start": 204.756,
+    "end": 207.76
+  },
+  {
+    "id": "foundation-08005",
+    "batch": "b2-07",
+    "text": "Theme 9. Final conversation: a debate with NanoLingo. You're going to debate with NanoLingo: is it better to live in the city or in the country? Organize your opinion, disagree politely, and close with an agreement.",
+    "heard": "Theme 9. Final Conversation. A Debate with Nanolingo. You're going to debate with Nanolingo. Is it better to live in the city or in the country? Organize your opinion, disagree politely, and close with an agreement.",
+    "start": 0.0,
+    "end": 16.487
+  },
+  {
+    "id": "foundation-08010",
+    "batch": "b2-07",
+    "text": "It shows the other side.",
+    "heard": "It shows the other side.",
+    "start": 16.487,
+    "end": 18.771
+  },
+  {
+    "id": "foundation-08015",
+    "batch": "b2-07",
+    "text": "Contrast with even though.",
+    "heard": "Contrast with even though.",
+    "start": 18.771,
+    "end": 21.467
+  },
+  {
+    "id": "foundation-08017",
+    "batch": "b2-07",
+    "text": "Disagreeing politely.",
+    "heard": "Disagreeing politely.",
+    "start": 21.467,
+    "end": 23.872
+  },
+  {
+    "id": "foundation-08019",
+    "batch": "b2-07",
+    "text": "Should have: looking back at the past.",
+    "heard": "should have looking back at the past.",
+    "start": 23.872,
+    "end": 27.235
+  },
+  {
+    "id": "foundation-08022",
+    "batch": "b2-07",
+    "text": "Closing with a summary and an agreement.",
+    "heard": "Closing with a summary and an agreement.",
+    "start": 27.235,
+    "end": 30.595
+  },
+  {
+    "id": "foundation-08030",
+    "batch": "b2-07",
+    "text": "Theme 1. Formal or informal?. Match your language to the situation. In formal writing, avoid contractions: write I am, not I'm. Formal verbs replace words you already know.",
+    "heard": "Theme 1. Formal or informal. Match your language to the situation. In formal writing, avoid contractions. Write, I am, not I'm. Formal verbs replace words you already know.",
+    "start": 30.595,
+    "end": 46.389
+  },
+  {
+    "id": "foundation-08032",
+    "batch": "b2-07",
+    "text": "Could I possibly makes the request very careful.",
+    "heard": "Could I possibly make the request very careful?",
+    "start": 46.389,
+    "end": 50.164
+  },
+  {
+    "id": "foundation-08037",
+    "batch": "b2-07",
+    "text": "Would you mind takes a verb with ing. No, not at all accepts the request.",
+    "heard": "Would you mind, takes a verb with I -N -G. No, not at all, accepts the request.",
+    "start": 50.164,
+    "end": 56.477
+  },
+  {
+    "id": "foundation-08041",
+    "batch": "b2-07",
+    "text": "The formal version of get.",
+    "heard": "the formal version of get.",
+    "start": 56.477,
+    "end": 58.979
+  },
+  {
+    "id": "foundation-08046",
+    "batch": "b2-07",
+    "text": "The formal version of ask for.",
+    "heard": "the formal version of ask for.",
+    "start": 58.979,
+    "end": 61.612
+  },
+  {
+    "id": "foundation-08051",
+    "batch": "b2-07",
+    "text": "The formal version of help. It doesn't mean to watch a movie.",
+    "heard": "The formal version of help. It doesn't mean to watch a movie.",
+    "start": 61.612,
+    "end": 66.102
+  },
+  {
+    "id": "foundation-08058",
+    "batch": "b2-07",
+    "text": "Theme 2. Professional emails. A professional email says why you're writing, presents the subject, and ends politely. In formal writing, keep the words complete.",
+    "heard": "Theme 2 – Professional Emails A professional email says why your writing presents the subject and ends politely. In formal writing, keep the words complete.",
+    "start": 66.102,
+    "end": 78.213
+  },
+  {
+    "id": "foundation-08060",
+    "batch": "b2-07",
+    "text": "It opens the email with your purpose.",
+    "heard": "It opens the email with your purpose.",
+    "start": 78.213,
+    "end": 80.928
+  },
+  {
+    "id": "foundation-08067",
+    "batch": "b2-07",
+    "text": "It presents the attached document.",
+    "heard": "It presents the attached document.",
+    "start": 80.928,
+    "end": 83.544
+  },
+  {
+    "id": "foundation-08072",
+    "batch": "b2-07",
+    "text": "It goes back to something you agreed on before.",
+    "heard": "It goes back to something you agreed on before.",
+    "start": 83.544,
+    "end": 86.586
+  },
+  {
+    "id": "foundation-08075",
+    "batch": "b2-07",
+    "text": "You come back to a subject to check how it's going.",
+    "heard": "You come back to a subject to check how it's going.",
+    "start": 86.586,
+    "end": 89.875
+  },
+  {
+    "id": "foundation-08078",
+    "batch": "b2-07",
+    "text": "After look forward to, use a noun or a verb with ing, not the plain verb.",
+    "heard": "After, look forward to, use a noun or a verb with I -N -G, not the plain verb.",
+    "start": 89.875,
+    "end": 96.053
+  },
+  {
+    "id": "foundation-08081",
+    "batch": "b2-07",
+    "text": "A professional goodbye, before your name.",
+    "heard": "A professional goodbye before your name.",
+    "start": 96.053,
+    "end": 99.273
+  },
+  {
+    "id": "foundation-08089",
+    "batch": "b2-07",
+    "text": "Theme 3. Meetings and presentations. These expressions organize a meeting: opening, moving to the next point, explaining, taking questions, and closing.",
+    "heard": "Theme 3. Meetings and presentations. These expressions organize a meeting, opening, moving to the next point, explaining, taking questions, and closing.",
+    "start": 99.273,
+    "end": 111.261
+  },
+  {
+    "id": "foundation-08091",
+    "batch": "b2-07",
+    "text": "The list of subjects for the meeting. It isn't your personal planner.",
+    "heard": "The list of subjects for the meeting. It isn't your personal planner.",
+    "start": 111.261,
+    "end": 115.944
+  },
+  {
+    "id": "foundation-08094",
+    "batch": "b2-07",
+    "text": "It opens the meeting.",
+    "heard": "It opens the meeting.",
+    "start": 115.944,
+    "end": 117.78
+  },
+  {
+    "id": "foundation-08099",
+    "batch": "b2-07",
+    "text": "It signals a change of subject.",
+    "heard": "It signals a change of subject.",
+    "start": 117.78,
+    "end": 120.208
+  },
+  {
+    "id": "foundation-08102",
+    "batch": "b2-07",
+    "text": "It highlights the central idea.",
+    "heard": "It highlights the central idea.",
+    "start": 120.208,
+    "end": 122.694
+  },
+  {
+    "id": "foundation-08105",
+    "batch": "b2-07",
+    "text": "It invites the audience to take part.",
+    "heard": "It invites the audience to take part.",
+    "start": 122.694,
+    "end": 125.317
+  },
+  {
+    "id": "foundation-08108",
+    "batch": "b2-07",
+    "text": "It announces the final summary.",
+    "heard": "It announces the final summary.",
+    "start": 125.317,
+    "end": 127.9
+  },
+  {
+    "id": "foundation-08118",
+    "batch": "b2-07",
+    "text": "Theme 4. Looking for a job in the US: applying. The American résumé sums up your experience and skills. It doesn't include a photo, your age or your marital status. The cover letter explains why you're right for the job.",
+    "heard": "Theme 4. Looking for a job in the U .S. Applying The American resume sums up your experience and skills. It doesn't include a photo, your age, or your marital status. The cover letter explains why you're right for the job.",
+    "start": 127.9,
+    "end": 143.858
+  },
+  {
+    "id": "foundation-08120",
+    "batch": "b2-07",
+    "text": "A short document for job applications in the US. Resume, with no accent, is also a correct American spelling.",
+    "heard": "A short document for job applications in the U .S. Resume, with no accent, is also a correct American spelling.",
+    "start": 143.858,
+    "end": 151.54
+  },
+  {
+    "id": "foundation-08124",
+    "batch": "b2-07",
+    "text": "It goes with the résumé and explains your application.",
+    "heard": "It goes with the resume and explains your application.",
+    "start": 151.54,
+    "end": 156.278
+  },
+  {
+    "id": "foundation-08126",
+    "batch": "b2-07",
+    "text": "Abilities that matter for the job.",
+    "heard": "Abilities that matter for the job?",
+    "start": 156.278,
+    "end": 159.293
+  },
+  {
+    "id": "foundation-08131",
+    "batch": "b2-07",
+    "text": "People who can confirm your work, with their permission.",
+    "heard": "People who can confirm your work with their permission.",
+    "start": 159.293,
+    "end": 163.219
+  },
+  {
+    "id": "foundation-08137",
+    "batch": "b2-07",
+    "text": "Theme 5. Looking for a job in the US: the interview. In an interview, answer with real examples, not just adjectives. Explain your experience, your strengths, something you're improving, and the salary you expect.",
+    "heard": "Theme 5 – Looking for a job in the U .S., the interview. In an interview, answer with real examples, not just adjectives. Explain your experience, your strengths, something you're improving, and the salary you expect.",
+    "start": 163.219,
+    "end": 181.33
+  },
+  {
+    "id": "foundation-08139",
+    "batch": "b2-07",
+    "text": "A request to present your relevant experience, not your whole personal life.",
+    "heard": "A request to present your relevant experience, not your whole personal life.",
+    "start": 181.33,
+    "end": 186.279
+  },
+  {
+    "id": "foundation-08142",
+    "batch": "b2-07",
+    "text": "Skills you show with examples.",
+    "heard": "Skills you show with examples.",
+    "start": 186.279,
+    "end": 189.084
+  },
+  {
+    "id": "foundation-08147",
+    "batch": "b2-07",
+    "text": "Also say what you're doing to get better.",
+    "heard": "Also, say what you're doing to get better.",
+    "start": 189.084,
+    "end": 192.03
+  },
+  {
+    "id": "foundation-08150",
+    "batch": "b2-07",
+    "text": "The amount or range you expect to make.",
+    "heard": "the amount or range you expect to make.",
+    "start": 192.03,
+    "end": 195.04
+  },
+  {
+    "id": "foundation-08158",
+    "batch": "b2-08",
+    "text": "Theme 6. Numbers and data: percentages, fractions and decimals. In American English, the decimal mark is read point. After it, read the digits one by one. Percentages use percent, and fractions have their own forms.",
+    "heard": "Theme 6. Numbers and data. Percentages, fractions, and decimals. In American English, the decimal mark is read point. After it, read the digits one by one. Percentages use percent, and fractions have their own forms.",
+    "start": 0.0,
+    "end": 17.79
+  },
+  {
+    "id": "foundation-08160",
+    "batch": "b2-08",
+    "text": "Percent doesn't take a plural after the number.",
+    "heard": "Percent doesn't take a plural after the number.",
+    "start": 17.79,
+    "end": 21.573
+  },
+  {
+    "id": "foundation-08163",
+    "batch": "b2-08",
+    "text": "You can also say a half.",
+    "heard": "You can also say a half.",
+    "start": 21.573,
+    "end": 24.206
+  },
+  {
+    "id": "foundation-08166",
+    "batch": "b2-08",
+    "text": "One of three equal parts.",
+    "heard": "One of three equal parts.",
+    "start": 24.206,
+    "end": 26.729
+  },
+  {
+    "id": "foundation-08171",
+    "batch": "b2-08",
+    "text": "Thirds is plural here.",
+    "heard": "Thirds is plural here.",
+    "start": 26.729,
+    "end": 28.761
+  },
+  {
+    "id": "foundation-08173",
+    "batch": "b2-08",
+    "text": "We never say two comma five.",
+    "heard": "We never say 2, 5.",
+    "start": 28.761,
+    "end": 31.823
+  },
+  {
+    "id": "foundation-08177",
+    "batch": "b2-08",
+    "text": "Read two, five: digit by digit.",
+    "heard": "Read 2, 5. Digit by digit.",
+    "start": 31.823,
+    "end": 35.467
+  },
+  {
+    "id": "foundation-08185",
+    "batch": "b2-08",
+    "text": "Theme 7. Numbers and data: charts. When you describe a chart, find the trend and use numbers to back it up. Approximately isn't an exact number.",
+    "heard": "Theme 7. Numbers and Data. Charts. When you describe a chart, find the trend and use numbers to back it up. Approximately isn't an exact number.",
+    "start": 35.467,
+    "end": 47.121
+  },
+  {
+    "id": "foundation-08187",
+    "batch": "b2-08",
+    "text": "To go up in value or amount.",
+    "heard": "to go up in value or amount.",
+    "start": 47.121,
+    "end": 50.082
+  },
+  {
+    "id": "foundation-08192",
+    "batch": "b2-08",
+    "text": "To go down in value or amount.",
+    "heard": "to go down in value or amount.",
+    "start": 50.082,
+    "end": 52.846
+  },
+  {
+    "id": "foundation-08195",
+    "batch": "b2-08",
+    "text": "Not to change in any important way.",
+    "heard": "not to change in any important way.",
+    "start": 52.846,
+    "end": 55.676
+  },
+  {
+    "id": "foundation-08198",
+    "batch": "b2-08",
+    "text": "The highest point on the chart.",
+    "heard": "The highest point on the chart.",
+    "start": 55.676,
+    "end": 57.758
+  },
+  {
+    "id": "foundation-08201",
+    "batch": "b2-08",
+    "text": "A fall, often a faster one.",
+    "heard": "A fall, often a faster one.",
+    "start": 57.758,
+    "end": 60.543
+  },
+  {
+    "id": "foundation-08206",
+    "batch": "b2-08",
+    "text": "A rounded number, not an exact one.",
+    "heard": "A rounded number, not an exact one.",
+    "start": 60.543,
+    "end": 63.467
+  },
+  {
+    "id": "foundation-08214",
+    "batch": "b2-08",
+    "text": "Theme 8. Advanced future. Will be plus ing describes an action in progress at a moment in the future. Will have plus the participle describes something finished by a date in the future.",
+    "heard": "Theme 8. Advanced Future WillB plus ING describes an action in progress at a moment in the future. We'll have, plus the participle, describe something finished by a date in the future.",
+    "start": 63.467,
+    "end": 77.303
+  },
+  {
+    "id": "foundation-08216",
+    "batch": "b2-08",
+    "text": "The future continuous: an action in progress.",
+    "heard": "The future continuous in action in progress.",
+    "start": 77.303,
+    "end": 80.899
+  },
+  {
+    "id": "foundation-08223",
+    "batch": "b2-08",
+    "text": "The future perfect: finished by the moment you mention.",
+    "heard": "The future perfect, finished by the moment you mention.",
+    "start": 80.899,
+    "end": 84.504
+  },
+  {
+    "id": "foundation-08230",
+    "batch": "b2-08",
+    "text": "Something that's going to happen right now.",
+    "heard": "Something that's going to happen right now.",
+    "start": 84.504,
+    "end": 87.264
+  },
+  {
+    "id": "foundation-08235",
+    "batch": "b2-08",
+    "text": "It's probable, not certain.",
+    "heard": "It's probable, not certain.",
+    "start": 87.264,
+    "end": 89.742
+  },
+  {
+    "id": "foundation-08243",
+    "batch": "b2-08",
+    "text": "Theme 9. Extra: phrasal verbs for work. Recognize these verbs at work. You already used follow up in the email lesson. Here you review what it means.",
+    "heard": "Theme 9 Extra Phrasal verbs for work Recognize these verbs at work. You already used follow -up in the email lesson. Here you review what it means.",
+    "start": 89.742,
+    "end": 100.782
+  },
+  {
+    "id": "foundation-08245",
+    "batch": "b2-08",
+    "text": "You organize the meeting.",
+    "heard": "You organize the meeting.",
+    "start": 100.782,
+    "end": 102.519
+  },
+  {
+    "id": "foundation-08249",
+    "batch": "b2-08",
+    "text": "You check on the subject after the first contact.",
+    "heard": "You check on the subject after the first contact.",
+    "start": 102.519,
+    "end": 105.748
+  },
+  {
+    "id": "foundation-08251",
+    "batch": "b2-08",
+    "text": "You decide something isn't going to happen.",
+    "heard": "you decide something isn't going to happen.",
+    "start": 105.748,
+    "end": 108.293
+  },
+  {
+    "id": "foundation-08253",
+    "batch": "b2-08",
+    "text": "You complete a form, in American English.",
+    "heard": "You complete a form in American English.",
+    "start": 108.293,
+    "end": 111.145
+  },
+  {
+    "id": "foundation-08258",
+    "batch": "b2-08",
+    "text": "You turn in a piece of work or a document.",
+    "heard": "You turn in a piece of work or a document.",
+    "start": 111.145,
+    "end": 114.503
+  },
+  {
+    "id": "foundation-08261",
+    "batch": "b2-08",
+    "text": "You use something up, like time or paper.",
+    "heard": "You use something up, like time or paper.",
+    "start": 114.503,
+    "end": 117.842
+  },
+  {
+    "id": "foundation-08269",
+    "batch": "b2-08",
+    "text": "Theme 10. Final conversation: the job interview. NanoLingo plays the recruiter. Review the interview questions and build answers with your own experience. This guided practice doesn't replace the B2 exam.",
+    "heard": "Theme 10 – Final Conversation – The Job Interview NanoLingo plays the recruiter. Review the interview questions and build answers with your own experience. This guided practice doesn't replace the B2 exam.",
+    "start": 117.842,
+    "end": 131.441
+  },
+  {
+    "id": "foundation-08271",
+    "batch": "b2-08",
+    "text": "It presents relevant experience.",
+    "heard": "It presents relevant experience.",
+    "start": 131.441,
+    "end": 134.069
+  },
+  {
+    "id": "foundation-08274",
+    "batch": "b2-08",
+    "text": "Give an example right after.",
+    "heard": "Give an example right after.",
+    "start": 134.069,
+    "end": 136.192
+  },
+  {
+    "id": "foundation-08279",
+    "batch": "b2-08",
+    "text": "It shows how you're working on a difficulty.",
+    "heard": "It shows how you're working on a difficulty.",
+    "start": 136.192,
+    "end": 139.071
+  },
+  {
+    "id": "foundation-08282",
+    "batch": "b2-08",
+    "text": "You can ask the recruiter questions, too.",
+    "heard": "You can ask the recruiter questions too.",
+    "start": 139.071,
+    "end": 141.6
+  }
+]

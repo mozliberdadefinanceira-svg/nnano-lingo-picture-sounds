@@ -42,7 +42,8 @@ describe("offline preparation speed and progress", () => {
     for (const url of lessonAudioUrls()) expect(sizes[url], url).toBeGreaterThan(0);
     // Uncompressed takes made the download several times heavier than needed.
     const megabytes = (urls: string[]) => urls.reduce((sum, url) => sum + (sizes[url] ?? 0), 0) / 1e6;
-    expect(megabytes(mz)).toBeLessThan(480);
+    // 505 MB after the B1/B2 English classroom recordings (28 MB of 64 kbps MP3) were added.
+    expect(megabytes(mz)).toBeLessThan(520);
     expect(Math.max(...mz.map((url) => sizes[url] ?? 0))).toBeLessThan(12e6);
   });
   it("moves the bar by bytes while a large file is still arriving", async () => {

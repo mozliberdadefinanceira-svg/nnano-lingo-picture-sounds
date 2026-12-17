@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { guide } from "@/lib/english-classroom";
 import { ArrowRight, Check, MessagesSquare, Mic, Volume2 } from "lucide-react";
 import { MicButton } from "@/components/Session";
 import { SentenceOrder } from "@/components/SentenceOrder";
@@ -68,10 +69,10 @@ export function FoundationConversation({
       parts = [{ text: turn.partnerEn, lang: "en-US", natural: true, speaker: "teacher" }];
       next = () => setStage("translate");
     } else if (stage === "reply" && (!needsBuilding || formed)) {
-      parts = [{ text: FOUNDATION_CONVERSATION_REPLY, lang }];
+      parts = [guide(FOUNDATION_CONVERSATION_REPLY, lang)];
       next = () => setReplyAudioDone(true);
     } else if (stage === "feedback") {
-      parts = [{ text: feedback ? CLASS_ONE_GENERIC.correct : CLASS_ONE_GENERIC.wrongPractice, lang }];
+      parts = [guide(feedback ? CLASS_ONE_GENERIC.correct : CLASS_ONE_GENERIC.wrongPractice, lang)];
       next = () => {
         setHeard(null);
         setFeedback(null);

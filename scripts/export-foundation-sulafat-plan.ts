@@ -7,6 +7,7 @@ import { GREETINGS_EXERCISE_EN_PT, GREETINGS_EXERCISE_PT_EN } from "../src/lib/g
 import { foundationSpokenParts } from "../src/lib/foundation-lessons";
 import { loadCurriculumVoices, setVoiceScope, voiceClip } from "../src/lib/voice-audio";
 import { speechLang } from "../src/lib/speech";
+import { classroomGuidanceLines } from "../src/lib/english-classroom";
 
 await loadCurriculumVoices();
 // Reuse is checked against the real curriculum catalog, not the unrelated Class 1-only scope.
@@ -31,12 +32,13 @@ const add = (text: string, lang: string, topic: string) => {
   entries.set(identity, entry);
 };
 
-const levels = LEVELS.filter((level) => level.n >= 2 && level.n <= 7);
+const levels = LEVELS.filter((level) => level.n >= 2 && level.n <= 16);
 for (const level of levels) for (const topic of level.topics) for (const locale of ["mz", "br"] as const) {
   const lang = speechLang("pt", locale);
   for (const returning of [false, true]) for (const part of classOneOpeningParts(topic.id, locale, returning)) add(part.text, part.lang, topic.id);
   for (const block of classOneBlocks(topic.id, locale)) for (const part of block.parts) add(part.text, part.lang, topic.id);
   for (const part of foundationSpokenParts(topic.id, locale)) add(part.text, part.lang, topic.id);
+  for (const part of classroomGuidanceLines(topic.id)) add(part.text, part.lang, topic.id);
   for (const word of topic.words) {
     add(word.en, "en-US", topic.id);
     add(ptOf(word, locale), lang, topic.id);

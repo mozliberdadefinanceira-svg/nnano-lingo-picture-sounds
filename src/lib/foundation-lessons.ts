@@ -6,7 +6,7 @@ import type { Locale } from "./content";
 /** The expanded classroom requested for A1/A2 only. Other curriculum classes keep their current journey. */
 export const isFoundationTopic = (topicId: string) => {
   const classNumber = newLesson(topicId)?.classN ?? 0;
-  return classNumber >= 2 && classNumber <= 7;
+  return classNumber >= 2 && classNumber <= 16;
 };
 
 export const FOUNDATION_SENTENCE_INTRO =
@@ -88,7 +88,7 @@ function conversationPairs(topicId: string): FoundationConversationTurn[] {
 /** One recent exchange is woven into the current dialogue, so earlier learning is used rather than merely displayed. */
 export function foundationConversationTurns(topicId: string): FoundationConversationTurn[] {
   if (!isFoundationTopic(topicId)) return [];
-  const lessons = NEW_CLASSES.filter((spec) => spec.n >= 2 && spec.n <= 7).flatMap((spec) => spec.lessons);
+  const lessons = NEW_CLASSES.filter((spec) => spec.n >= 2 && spec.n <= 16).flatMap((spec) => spec.lessons);
   const currentIndex = lessons.findIndex((lesson) => lesson.id === topicId);
   const current = conversationPairs(topicId);
   if (currentIndex <= 0) return current;

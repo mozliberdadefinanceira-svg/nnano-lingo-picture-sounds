@@ -1,9 +1,12 @@
 ## Pedido de 17/12/2026 (15:31) — Classes 8–16 no modelo da primeira aula
-- [ ] Classe 8: igual à primeira classe, como as Classes 2–7 (explicação com comparação e animações → pronúncia → tradução para português → tradução para inglês → provinha no formato existente).
-- [ ] Classes 9–12 (B1): mesma ordem; explicação e quadro (giz) muito mais em inglês, mas inglês muito simples.
-- [ ] Classes 13–16 (B2): mesma ordem; quase tudo em inglês do dia a dia.
-- [ ] O início de cada aula é exatamente como na primeira: explicação com comparação e animações, só depois o resto.
-- [ ] Falas: aproveitar todas as que já existem (ajustando o texto para encaixar); gravar em Sulafat só onde não há fala ou não dá para ajustar.
+- [x] Classe 8: igual às Classes 2–7 (pronúncia para todos os itens, frases, provinha e conversa), em português; nenhuma fala nova foi precisa.
+- [x] Classes 9–12 (B1): mesma ordem; explicação e quadro em inglês muito simples, seguidos da explicação portuguesa já gravada.
+- [x] Classes 13–16 (B2): mesma ordem; explicação, instruções e elogios em inglês do dia a dia; do português fica o significado.
+- [x] Falas: 7.652 linhas reaproveitadas; 633 falas novas em inglês gravadas em Sulafat (17 ficheiros english-classroom-sulafat-*), conferidas por transcrição; inclui "Of course" (10.3), que só tinha voz antiga.
+- [x] Verificado no navegador com voz: explicação completa das aulas 8.1, 9.1 e 13.1 até à prática guiada, sem falhas de áudio. Suite: 1.210 testes passam, 7 ignorados.
+- [ ] Não verificado no navegador: prática, traduções, frases, provinha e conversa das Classes 8–16 até ao fim (só os testes automáticos as cobrem).
+- [ ] Textos fixos dos botões e das etiquetas dos exercícios continuam em português no B1/B2 (ex.: "Usar teclado", "Expressão 1 de 5"); dizer se também devem passar a inglês.
+- [ ] Conta de teste agent-b1-1797524449@example.com ficou criada (sem privilégios); apagar se o dono pedir.
 
 ## Correções pedidas em 17/12/2026 (12:35 e 12:39)
 - [x] 34 exemplos ingleses com erro nas Classes 4–7 corrigidos (ex.: "She watches television", "I am studying English"); só as falas alteradas foram regravadas em Sulafat.

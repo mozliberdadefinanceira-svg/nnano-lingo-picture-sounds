@@ -9,18 +9,18 @@ import {
 } from "@/lib/foundation-lessons";
 import { newLesson } from "@/lib/lessons";
 
-const foundationTopics = LEVELS.filter((level) => level.n >= 2 && level.n <= 7).flatMap((level) => level.topics);
+const foundationTopics = LEVELS.filter((level) => level.n >= 2 && level.n <= 16).flatMap((level) => level.topics);
 
-describe("sala completa das Classes 2–7", () => {
-  it("delimita a expansão a A1/A2 e não inclui a Classe 1 nem B1–C2", () => {
-    expect(foundationTopics).toHaveLength(148);
+describe("sala completa das Classes 2–16", () => {
+  it("delimita a expansão às Classes 2–16 e não inclui a Classe 1 nem C1–C2", () => {
+    expect(foundationTopics).toHaveLength(263);
     for (const topic of foundationTopics) expect(isFoundationTopic(topic.id)).toBe(true);
-    for (const id of ["1.1", "1.10", "8.1", "12.14", "13.1", "16.10", "17.1", "24.1"]) {
+    for (const id of ["1.1", "1.10", "17.1", "24.1"]) {
       expect(isFoundationTopic(id)).toBe(false);
     }
   });
 
-  it("dá pronúncia, guia de leitura e tempo sem microfone a todos os 742 itens", () => {
+  it("dá pronúncia, guia de leitura e tempo sem microfone a todos os 1332 itens", () => {
     let items = 0;
     for (const topic of foundationTopics) {
       const blocks = classOneBlocks(topic.id, "mz");
@@ -33,7 +33,7 @@ describe("sala completa das Classes 2–7", () => {
         expect(pronunciation?.parts.some((part) => part.lang === "en-US" && part.text === word.en)).toBe(true);
       }
     }
-    expect(items).toBe(742);
+    expect(items).toBe(1332);
   });
 
   it("usa as frases oficiais, sem criar matéria ou mudar as respostas aceites", () => {

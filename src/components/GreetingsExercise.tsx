@@ -1,4 +1,5 @@
 import { cancelSpeech } from "@/lib/speech";
+import { guide } from "@/lib/english-classroom";
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeftRight, Check, Eye, Mic, Volume2, X } from "lucide-react";
 import { useGreetingsAutoMic } from "@/lib/greetings-auto-mic";
@@ -57,7 +58,7 @@ export function GreetingsExercise({
     const needsIntroduction = !introduced.current.has(direction);
     const parts: SpokenPart[] = [
       ...(needsIntroduction
-        ? [{ text: direction === "en-pt" ? GREETINGS_EXERCISE_EN_PT : GREETINGS_EXERCISE_PT_EN, lang }]
+        ? [guide(direction === "en-pt" ? GREETINGS_EXERCISE_EN_PT : GREETINGS_EXERCISE_PT_EN, lang)]
         : []),
       ...(direction === "en-pt"
         ? [{ text: word.en, lang: "en-US", natural: true, brisk: true }]
@@ -123,7 +124,7 @@ export function GreetingsExercise({
     setFeedback(ok);
     feedbackTimer.current = setTimeout(() => {
       const stop = speakSequence(
-        [{ text: ok ? CLASS_ONE_GENERIC.correct : CLASS_ONE_GENERIC.wrongPractice, lang }],
+        [guide(ok ? CLASS_ONE_GENERIC.correct : CLASS_ONE_GENERIC.wrongPractice, lang)],
         { onEnd: () => advance(ok), onError: () => advance(ok) },
       );
       stopAudio.current = stop;
