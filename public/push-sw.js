@@ -9,7 +9,7 @@ self.addEventListener("push", (event) => {
   event.waitUntil(self.registration.showNotification(title, {
     body,
     icon: "/icon-192.png",
-    badge: "/favicon.png",
+    badge: "/notification-badge.png",
     tag: typeof data.logId === "string" ? `nanolingo-${data.logId}` : "nanolingo",
     // Each notice rings and vibrates like a normal message, also when the app is open.
     renotify: true,
