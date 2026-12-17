@@ -1,0 +1,2509 @@
+[
+ {
+  "id": "foundation-01409",
+  "text": "E tu? Vais à escola?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Vais à escola?\",\"pt-PT\"]]",
+   "[[\"E tu? Vais à escola?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.1",
+   "6.1"
+  ]
+ },
+ {
+  "id": "foundation-01413",
+  "text": "E tu? Comes arroz?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Comes arroz?\",\"pt-PT\"]]",
+   "[[\"E tu? Comes arroz?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.1",
+   "4.2"
+  ]
+ },
+ {
+  "id": "foundation-01458",
+  "text": "Do you write in your notebook?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Do you write in your notebook?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.2"
+  ]
+ },
+ {
+  "id": "foundation-01459",
+  "text": "E tu? Escreves no teu caderno?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Escreves no teu caderno?\",\"pt-PT\"]]",
+   "[[\"E tu? Escreves no teu caderno?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.2"
+  ]
+ },
+ {
+  "id": "foundation-01463",
+  "text": "E tu? Dormes em casa?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Dormes em casa?\",\"pt-PT\"]]",
+   "[[\"E tu? Dormes em casa?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.2",
+   "4.3"
+  ]
+ },
+ {
+  "id": "foundation-01505",
+  "text": "Do you play with your friends?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Do you play with your friends?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.3"
+  ]
+ },
+ {
+  "id": "foundation-01506",
+  "text": "E tu? Brincas com os teus amigos?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Brincas com os teus amigos?\",\"pt-PT\"]]",
+   "[[\"E tu? Brincas com os teus amigos?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.3"
+  ]
+ },
+ {
+  "id": "foundation-01510",
+  "text": "E tu? Vês televisão?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Vês televisão?\",\"pt-PT\"]]",
+   "[[\"E tu? Vês televisão?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.3",
+   "4.4"
+  ]
+ },
+ {
+  "id": "foundation-01538",
+  "text": "E tu? Trabalhas todos os dias?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Trabalhas todos os dias?\",\"pt-PT\"]]",
+   "[[\"E tu? Trabalhas todos os dias?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.4"
+  ]
+ },
+ {
+  "id": "foundation-01555",
+  "text": "She watches television",
+  "lang": "en-US",
+  "keys": [
+   "[[\"She watches television\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.5"
+  ]
+ },
+ {
+  "id": "foundation-01556",
+  "text": "Ela assiste televisão",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ela assiste televisão\",\"pt-PT\"]]",
+   "[[\"Ela assiste televisão\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.5"
+  ]
+ },
+ {
+  "id": "foundation-01563",
+  "text": "He goes to school",
+  "lang": "en-US",
+  "keys": [
+   "[[\"He goes to school\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.5"
+  ]
+ },
+ {
+  "id": "foundation-01564",
+  "text": "Ele vai à escola",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ele vai à escola\",\"pt-PT\"]]",
+   "[[\"Ele vai à escola\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.5"
+  ]
+ },
+ {
+  "id": "foundation-01566",
+  "text": "She has a car",
+  "lang": "en-US",
+  "keys": [
+   "[[\"She has a car\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.5"
+  ]
+ },
+ {
+  "id": "foundation-01567",
+  "text": "Ela tem um carro",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ela tem um carro\",\"pt-PT\"]]",
+   "[[\"Ela tem um carro\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.5"
+  ]
+ },
+ {
+  "id": "foundation-01569",
+  "text": "He does the work",
+  "lang": "en-US",
+  "keys": [
+   "[[\"He does the work\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.5"
+  ]
+ },
+ {
+  "id": "foundation-01570",
+  "text": "Ele faz o trabalho",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ele faz o trabalho\",\"pt-PT\"]]",
+   "[[\"Ele faz o trabalho\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.5"
+  ]
+ },
+ {
+  "id": "foundation-01571",
+  "text": "Does he work and cook?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Does he work and cook?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.5"
+  ]
+ },
+ {
+  "id": "foundation-01575",
+  "text": "Does she watch television?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Does she watch television?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.5",
+   "4.6"
+  ]
+ },
+ {
+  "id": "foundation-01576",
+  "text": "Ela assiste televisão?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ela assiste televisão?\",\"pt-PT\"]]",
+   "[[\"Ela assiste televisão?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.5",
+   "4.6"
+  ]
+ },
+ {
+  "id": "foundation-01577",
+  "text": "Yes. She watches television.",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Yes. She watches television.\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.5",
+   "4.6"
+  ]
+ },
+ {
+  "id": "foundation-01578",
+  "text": "Sim. Ela assiste televisão.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Sim. Ela assiste televisão.\",\"pt-PT\"]]",
+   "[[\"Sim. Ela assiste televisão.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.5",
+   "4.6"
+  ]
+ },
+ {
+  "id": "foundation-01599",
+  "text": "E tu? Trabalhas hoje?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Trabalhas hoje?\",\"pt-PT\"]]",
+   "[[\"E tu? Trabalhas hoje?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.6"
+  ]
+ },
+ {
+  "id": "foundation-01602",
+  "text": "Does she study today?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Does she study today?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.6",
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01603",
+  "text": "Ela estuda hoje?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ela estuda hoje?\",\"pt-PT\"]]",
+   "[[\"Ela estuda hoje?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.6",
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01618",
+  "text": "Usually significa Normalmente. Usa Usually quando falas de normalmente no tema frequência. Insere a palavra numa frase: I usually study at home. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Usually significa Normalmente. Usa Usually quando falas de normalmente no tema frequência. Insere a palavra numa frase: I usually study at home. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-PT\"]]",
+   "[[\"Usually significa Normalmente. Usa Usually quando falas de normalmente no tema frequência. Insere a palavra numa frase: I usually study at home. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01619",
+  "text": "I usually study at home",
+  "lang": "en-US",
+  "keys": [
+   "[[\"I usually study at home\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01620",
+  "text": "Eu normalmente estudo em casa",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Eu normalmente estudo em casa\",\"pt-PT\"]]",
+   "[[\"Eu normalmente estudo em casa\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01622",
+  "text": "Often significa Muitas vezes. Usa Often quando falas de muitas vezes no tema frequência. Insere a palavra numa frase: I often read books. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Often significa Muitas vezes. Usa Often quando falas de muitas vezes no tema frequência. Insere a palavra numa frase: I often read books. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-PT\"]]",
+   "[[\"Often significa Muitas vezes. Usa Often quando falas de muitas vezes no tema frequência. Insere a palavra numa frase: I often read books. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01623",
+  "text": "I often read books",
+  "lang": "en-US",
+  "keys": [
+   "[[\"I often read books\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01624",
+  "text": "Eu leio livros muitas vezes",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Eu leio livros muitas vezes\",\"pt-PT\"]]",
+   "[[\"Eu leio livros muitas vezes\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01626",
+  "text": "Sometimes significa Às vezes. Usa Sometimes quando falas de às vezes no tema frequência. Insere a palavra numa frase: I sometimes cook at home. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Sometimes significa Às vezes. Usa Sometimes quando falas de às vezes no tema frequência. Insere a palavra numa frase: I sometimes cook at home. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-PT\"]]",
+   "[[\"Sometimes significa Às vezes. Usa Sometimes quando falas de às vezes no tema frequência. Insere a palavra numa frase: I sometimes cook at home. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01627",
+  "text": "I sometimes cook at home",
+  "lang": "en-US",
+  "keys": [
+   "[[\"I sometimes cook at home\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01628",
+  "text": "Eu às vezes cozinho em casa",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Eu às vezes cozinho em casa\",\"pt-PT\"]]",
+   "[[\"Eu às vezes cozinho em casa\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01634",
+  "text": "E tu? Bebes sempre água?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Bebes sempre água?\",\"pt-PT\"]]",
+   "[[\"E tu? Bebes sempre água?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "foundation-01637",
+  "text": "Do you usually study at home?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Do you usually study at home?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.7",
+   "4.8"
+  ]
+ },
+ {
+  "id": "foundation-01638",
+  "text": "E tu? Normalmente estudas em casa?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Normalmente estudas em casa?\",\"pt-PT\"]]",
+   "[[\"E tu? Normalmente estudas em casa?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.7",
+   "4.8"
+  ]
+ },
+ {
+  "id": "foundation-01639",
+  "text": "Yes. I usually study at home.",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Yes. I usually study at home.\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.7",
+   "4.8"
+  ]
+ },
+ {
+  "id": "foundation-01640",
+  "text": "Sim. Eu normalmente estudo em casa.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Sim. Eu normalmente estudo em casa.\",\"pt-PT\"]]",
+   "[[\"Sim. Eu normalmente estudo em casa.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.7",
+   "4.8"
+  ]
+ },
+ {
+  "id": "foundation-01654",
+  "text": "Before significa Antes. Usa Before quando falas de antes no tema referências de tempo. Insere a palavra numa frase: I study before work. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Before significa Antes. Usa Before quando falas de antes no tema referências de tempo. Insere a palavra numa frase: I study before work. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-PT\"]]",
+   "[[\"Before significa Antes. Usa Before quando falas de antes no tema referências de tempo. Insere a palavra numa frase: I study before work. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.8"
+  ]
+ },
+ {
+  "id": "foundation-01655",
+  "text": "I study before work",
+  "lang": "en-US",
+  "keys": [
+   "[[\"I study before work\",\"en-US\"]]"
+  ],
+  "topics": [
+   "4.8"
+  ]
+ },
+ {
+  "id": "foundation-01656",
+  "text": "Eu estudo antes do trabalho",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Eu estudo antes do trabalho\",\"pt-PT\"]]",
+   "[[\"Eu estudo antes do trabalho\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.8"
+  ]
+ },
+ {
+  "id": "foundation-01662",
+  "text": "E tu? Trabalhas agora e estudas mais tarde?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Trabalhas agora e estudas mais tarde?\",\"pt-PT\"]]",
+   "[[\"E tu? Trabalhas agora e estudas mais tarde?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.8",
+   "4.9"
+  ]
+ },
+ {
+  "id": "foundation-01693",
+  "text": "E tu? Trabalhas na segunda-feira?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Trabalhas na segunda-feira?\",\"pt-PT\"]]",
+   "[[\"E tu? Trabalhas na segunda-feira?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.9"
+  ]
+ },
+ {
+  "id": "foundation-01697",
+  "text": "E tu? Trabalhas na terça-feira?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Trabalhas na terça-feira?\",\"pt-PT\"]]",
+   "[[\"E tu? Trabalhas na terça-feira?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.9",
+   "4.10"
+  ]
+ },
+ {
+  "id": "foundation-01734",
+  "text": "E tu? Trabalhas no sábado?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Trabalhas no sábado?\",\"pt-PT\"]]",
+   "[[\"E tu? Trabalhas no sábado?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.10"
+  ]
+ },
+ {
+  "id": "foundation-01738",
+  "text": "E tu? Trabalhas no domingo?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Trabalhas no domingo?\",\"pt-PT\"]]",
+   "[[\"E tu? Trabalhas no domingo?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.10",
+   "4.11"
+  ]
+ },
+ {
+  "id": "foundation-01765",
+  "text": "E tu? Tens vinte livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens vinte livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens vinte livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.11"
+  ]
+ },
+ {
+  "id": "foundation-01769",
+  "text": "E tu? Tens trinta livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens trinta livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens trinta livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.11",
+   "4.12"
+  ]
+ },
+ {
+  "id": "foundation-01795",
+  "text": "E tu? Tens sessenta livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens sessenta livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens sessenta livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.12"
+  ]
+ },
+ {
+  "id": "foundation-01799",
+  "text": "E tu? Tens setenta livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens setenta livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens setenta livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.12",
+   "4.13"
+  ]
+ },
+ {
+  "id": "foundation-01827",
+  "text": "E tu? Tens vinte e um livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens vinte e um livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens vinte e um livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.13"
+  ]
+ },
+ {
+  "id": "foundation-01831",
+  "text": "E tu? Tens trinta e cinco livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens trinta e cinco livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens trinta e cinco livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.13",
+   "4.14"
+  ]
+ },
+ {
+  "id": "foundation-01860",
+  "text": "E tu? Tens cem livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens cem livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens cem livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.14"
+  ]
+ },
+ {
+  "id": "foundation-01864",
+  "text": "E tu? Tens duzentos livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens duzentos livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens duzentos livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.14",
+   "4.15"
+  ]
+ },
+ {
+  "id": "foundation-01893",
+  "text": "E tu? Tens mil livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens mil livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens mil livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.15"
+  ]
+ },
+ {
+  "id": "foundation-01897",
+  "text": "E tu? Tens dois mil livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens dois mil livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens dois mil livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.15",
+   "4.16"
+  ]
+ },
+ {
+  "id": "foundation-01922",
+  "text": "E tu? Tens um milhão livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens um milhão livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens um milhão livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.16"
+  ]
+ },
+ {
+  "id": "foundation-01926",
+  "text": "E tu? Tens dois milhões livros?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens dois milhões livros?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens dois milhões livros?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.16",
+   "4.17"
+  ]
+ },
+ {
+  "id": "foundation-01963",
+  "text": "E tu? Queres comida?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Queres comida?\",\"pt-PT\"]]",
+   "[[\"E tu? Queres comida?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.17"
+  ]
+ },
+ {
+  "id": "foundation-01967",
+  "text": "E tu? Queres arroz?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Queres arroz?\",\"pt-PT\"]]",
+   "[[\"E tu? Queres arroz?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.17",
+   "4.18"
+  ]
+ },
+ {
+  "id": "foundation-02003",
+  "text": "E tu? Queres galinha?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Queres galinha?\",\"pt-PT\"]]",
+   "[[\"E tu? Queres galinha?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.18"
+  ]
+ },
+ {
+  "id": "foundation-02007",
+  "text": "E tu? Queres leite?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Queres leite?\",\"pt-PT\"]]",
+   "[[\"E tu? Queres leite?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.18",
+   "4.19"
+  ]
+ },
+ {
+  "id": "foundation-02045",
+  "text": "E tu? Queres sumo?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Queres sumo?\",\"pt-PT\"]]",
+   "[[\"E tu? Queres sumo?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.19"
+  ]
+ },
+ {
+  "id": "foundation-02049",
+  "text": "E tu? Queres batata?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Queres batata?\",\"pt-PT\"]]",
+   "[[\"E tu? Queres batata?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.19",
+   "4.20"
+  ]
+ },
+ {
+  "id": "foundation-02098",
+  "text": "E tu? Trabalhas de segunda a sexta-feira?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Trabalhas de segunda a sexta-feira?\",\"pt-PT\"]]",
+   "[[\"E tu? Trabalhas de segunda a sexta-feira?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "4.21"
+  ]
+ },
+ {
+  "id": "foundation-02142",
+  "text": "It is three forty-five",
+  "lang": "en-US",
+  "keys": [
+   "[[\"It is three forty-five\",\"en-US\"]]"
+  ],
+  "topics": [
+   "5.2"
+  ]
+ },
+ {
+  "id": "foundation-02143",
+  "text": "São três e quarenta e cinco",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"São três e quarenta e cinco\",\"pt-PT\"]]",
+   "[[\"São três e quarenta e cinco\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.2"
+  ]
+ },
+ {
+  "id": "foundation-02148",
+  "text": "Is it three fifteen?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Is it three fifteen?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "5.2"
+  ]
+ },
+ {
+  "id": "foundation-02150",
+  "text": "Yes. It is three fifteen.",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Yes. It is three fifteen.\",\"en-US\"]]"
+  ],
+  "topics": [
+   "5.2"
+  ]
+ },
+ {
+  "id": "foundation-02151",
+  "text": "Sim. São três e quinze.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Sim. São três e quinze.\",\"pt-PT\"]]",
+   "[[\"Sim. São três e quinze.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.2"
+  ]
+ },
+ {
+  "id": "foundation-02168",
+  "text": "I cook at seven p.m.",
+  "lang": "en-US",
+  "keys": [
+   "[[\"I cook at seven p.m.\",\"en-US\"]]"
+  ],
+  "topics": [
+   "5.3"
+  ]
+ },
+ {
+  "id": "foundation-02169",
+  "text": "Eu cozinho às sete da noite",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Eu cozinho às sete da noite\",\"pt-PT\"]]",
+   "[[\"Eu cozinho às sete da noite\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.3"
+  ]
+ },
+ {
+  "id": "foundation-02175",
+  "text": "E tu? Trabalhas às sete da manhã?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Trabalhas às sete da manhã?\",\"pt-PT\"]]",
+   "[[\"E tu? Trabalhas às sete da manhã?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.3",
+   "5.4"
+  ]
+ },
+ {
+  "id": "foundation-02212",
+  "text": "A cor do teu carro é preto?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"A cor do teu carro é preto?\",\"pt-PT\"]]",
+   "[[\"A cor do teu carro é preto?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.4"
+  ]
+ },
+ {
+  "id": "foundation-02216",
+  "text": "A cor do teu carro é branco?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"A cor do teu carro é branco?\",\"pt-PT\"]]",
+   "[[\"A cor do teu carro é branco?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.4",
+   "5.5"
+  ]
+ },
+ {
+  "id": "foundation-02255",
+  "text": "A cor do teu carro é laranja?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"A cor do teu carro é laranja?\",\"pt-PT\"]]",
+   "[[\"A cor do teu carro é laranja?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.5"
+  ]
+ },
+ {
+  "id": "foundation-02259",
+  "text": "A cor do teu carro é rosa?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"A cor do teu carro é rosa?\",\"pt-PT\"]]",
+   "[[\"A cor do teu carro é rosa?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.5",
+   "5.6"
+  ]
+ },
+ {
+  "id": "foundation-02282",
+  "text": "E tu? Tens um carro?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens um carro?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens um carro?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.6"
+  ]
+ },
+ {
+  "id": "foundation-02307",
+  "text": "He is running",
+  "lang": "en-US",
+  "keys": [
+   "[[\"He is running\",\"en-US\"]]"
+  ],
+  "topics": [
+   "5.7"
+  ]
+ },
+ {
+  "id": "foundation-02308",
+  "text": "Ele está a correr",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ele está a correr\",\"pt-PT\"]]",
+   "[[\"Ele está a correr\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.7"
+  ]
+ },
+ {
+  "id": "foundation-02311",
+  "text": "She is taking a shower",
+  "lang": "en-US",
+  "keys": [
+   "[[\"She is taking a shower\",\"en-US\"]]"
+  ],
+  "topics": [
+   "5.7"
+  ]
+ },
+ {
+  "id": "foundation-02312",
+  "text": "Ela está a tomar banho",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ela está a tomar banho\",\"pt-PT\"]]",
+   "[[\"Ela está a tomar banho\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.7"
+  ]
+ },
+ {
+  "id": "foundation-02314",
+  "text": "E tu? Estás a trabalhar?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estás a trabalhar?\",\"pt-PT\"]]",
+   "[[\"E tu? Estás a trabalhar?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.7"
+  ]
+ },
+ {
+  "id": "foundation-02317",
+  "text": "Are you studying English?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Are you studying English?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "5.7",
+   "5.8"
+  ]
+ },
+ {
+  "id": "foundation-02318",
+  "text": "E tu? Estás a estudar inglês?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estás a estudar inglês?\",\"pt-PT\"]]",
+   "[[\"E tu? Estás a estudar inglês?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.7",
+   "5.8"
+  ]
+ },
+ {
+  "id": "foundation-02319",
+  "text": "Yes. I am studying English.",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Yes. I am studying English.\",\"en-US\"]]"
+  ],
+  "topics": [
+   "5.7",
+   "5.8"
+  ]
+ },
+ {
+  "id": "foundation-02320",
+  "text": "Sim. Eu estou a estudar inglês.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Sim. Eu estou a estudar inglês.\",\"pt-PT\"]]",
+   "[[\"Sim. Eu estou a estudar inglês.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.7",
+   "5.8"
+  ]
+ },
+ {
+  "id": "foundation-02340",
+  "text": "E tu? Estás a cozinhar?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estás a cozinhar?\",\"pt-PT\"]]",
+   "[[\"E tu? Estás a cozinhar?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.8"
+  ]
+ },
+ {
+  "id": "foundation-02363",
+  "text": "E tu? Não estás a trabalhar?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Não estás a trabalhar?\",\"pt-PT\"]]",
+   "[[\"E tu? Não estás a trabalhar?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.9"
+  ]
+ },
+ {
+  "id": "foundation-02506",
+  "text": "E tu? Tens camisa?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens camisa?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens camisa?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.14"
+  ]
+ },
+ {
+  "id": "foundation-02510",
+  "text": "E tu? Tens camiseta?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens camiseta?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens camiseta?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.14",
+   "5.15"
+  ]
+ },
+ {
+  "id": "foundation-02549",
+  "text": "E tu? Tens sapatos?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens sapatos?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens sapatos?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.15"
+  ]
+ },
+ {
+  "id": "foundation-02553",
+  "text": "E tu? Tens ténis?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens ténis?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens ténis?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.15",
+   "5.16"
+  ]
+ },
+ {
+  "id": "foundation-02591",
+  "text": "E tu? Tens cinto?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens cinto?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens cinto?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.16"
+  ]
+ },
+ {
+  "id": "foundation-02595",
+  "text": "E tu? Tens relógio?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Tens relógio?\",\"pt-PT\"]]",
+   "[[\"E tu? Tens relógio?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.16",
+   "5.17"
+  ]
+ },
+ {
+  "id": "foundation-02632",
+  "text": "E tu? Vais para o trabalho de carro?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Vais para o trabalho de carro?\",\"pt-PT\"]]",
+   "[[\"E tu? Vais para o trabalho de carro?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.17"
+  ]
+ },
+ {
+  "id": "foundation-02636",
+  "text": "E tu? Vais para o trabalho de machimbombo?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Vais para o trabalho de machimbombo?\",\"pt-PT\"]]",
+   "[[\"E tu? Vais para o trabalho de machimbombo?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.17",
+   "5.18"
+  ]
+ },
+ {
+  "id": "foundation-02668",
+  "text": "E tu? Vais para o trabalho de comboio?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Vais para o trabalho de comboio?\",\"pt-PT\"]]",
+   "[[\"E tu? Vais para o trabalho de comboio?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.18"
+  ]
+ },
+ {
+  "id": "foundation-02672",
+  "text": "E tu? Vais para o trabalho de avião?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Vais para o trabalho de avião?\",\"pt-PT\"]]",
+   "[[\"E tu? Vais para o trabalho de avião?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.18",
+   "5.19"
+  ]
+ },
+ {
+  "id": "foundation-02717",
+  "text": "E tu? Estás à espera de um táxi?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estás à espera de um táxi?\",\"pt-PT\"]]",
+   "[[\"E tu? Estás à espera de um táxi?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "5.20"
+  ]
+ },
+ {
+  "id": "foundation-02755",
+  "text": "Vocês falam sobre família?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Vocês falam sobre família?\",\"pt-PT\"]]",
+   "[[\"Vocês falam sobre família?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.2"
+  ]
+ },
+ {
+  "id": "foundation-02759",
+  "text": "E tu? És de Moçambique?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? És de Moçambique?\",\"pt-PT\"]]",
+   "[[\"E tu? És de Moçambique?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.2",
+   "6.3",
+   "7.37"
+  ]
+ },
+ {
+  "id": "foundation-02774",
+  "text": "E tu? Bebes chá com leite?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Bebes chá com leite?\",\"pt-PT\"]]",
+   "[[\"E tu? Bebes chá com leite?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.3"
+  ]
+ },
+ {
+  "id": "foundation-02778",
+  "text": "E tu? Bebes café sem açúcar?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Bebes café sem açúcar?\",\"pt-PT\"]]",
+   "[[\"E tu? Bebes café sem açúcar?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.3",
+   "6.4"
+  ]
+ },
+ {
+  "id": "foundation-02799",
+  "text": "E tu? Estás dentro da casa?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estás dentro da casa?\",\"pt-PT\"]]",
+   "[[\"E tu? Estás dentro da casa?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.4"
+  ]
+ },
+ {
+  "id": "foundation-02855",
+  "text": "Straight ahead significa Em frente. Usa Straight ahead quando falas de em frente no tema direções (1). Insere a palavra numa frase: The bank is straight ahead. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Straight ahead significa Em frente. Usa Straight ahead quando falas de em frente no tema direções (1). Insere a palavra numa frase: The bank is straight ahead. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-PT\"]]",
+   "[[\"Straight ahead significa Em frente. Usa Straight ahead quando falas de em frente no tema direções (1). Insere a palavra numa frase: The bank is straight ahead. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.6"
+  ]
+ },
+ {
+  "id": "foundation-02856",
+  "text": "The bank is straight ahead",
+  "lang": "en-US",
+  "keys": [
+   "[[\"The bank is straight ahead\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.6"
+  ]
+ },
+ {
+  "id": "foundation-02857",
+  "text": "O banco fica em frente",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O banco fica em frente\",\"pt-PT\"]]",
+   "[[\"O banco fica em frente\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.6"
+  ]
+ },
+ {
+  "id": "foundation-02875",
+  "text": "Stop here, please",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Stop here, please\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.7"
+  ]
+ },
+ {
+  "id": "foundation-02876",
+  "text": "Para aqui, por favor",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Para aqui, por favor\",\"pt-PT\"]]",
+   "[[\"Para aqui, por favor\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.7"
+  ]
+ },
+ {
+  "id": "foundation-02885",
+  "text": "Come here, please",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Come here, please\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.7"
+  ]
+ },
+ {
+  "id": "foundation-02886",
+  "text": "Vem aqui, por favor",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Vem aqui, por favor\",\"pt-PT\"]]",
+   "[[\"Vem aqui, por favor\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.7"
+  ]
+ },
+ {
+  "id": "foundation-02889",
+  "text": "Don't go now",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Don't go now\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.7"
+  ]
+ },
+ {
+  "id": "foundation-02890",
+  "text": "Não vás agora",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Não vás agora\",\"pt-PT\"]]",
+   "[[\"Não vás agora\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.7"
+  ]
+ },
+ {
+  "id": "foundation-02893",
+  "text": "Let's go home",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Let's go home\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.7"
+  ]
+ },
+ {
+  "id": "foundation-02894",
+  "text": "Vamos para casa",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Vamos para casa\",\"pt-PT\"]]",
+   "[[\"Vamos para casa\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.7"
+  ]
+ },
+ {
+  "id": "foundation-02943",
+  "text": "E tu? Trabalhas e estudas?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Trabalhas e estudas?\",\"pt-PT\"]]",
+   "[[\"E tu? Trabalhas e estudas?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.9"
+  ]
+ },
+ {
+  "id": "foundation-02946",
+  "text": "Tea, please",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Tea, please\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.9",
+   "6.10"
+  ]
+ },
+ {
+  "id": "foundation-02947",
+  "text": "Chá, por favor",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Chá, por favor\",\"pt-PT\"]]",
+   "[[\"Chá, por favor\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.9",
+   "6.10"
+  ]
+ },
+ {
+  "id": "foundation-02962",
+  "text": "Are you tired?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Are you tired?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.10",
+   "6.11",
+   "6.12"
+  ]
+ },
+ {
+  "id": "foundation-02963",
+  "text": "E tu? Estás cansado?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estás cansado?\",\"pt-PT\"]]",
+   "[[\"E tu? Estás cansado?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.10",
+   "6.11",
+   "6.12"
+  ]
+ },
+ {
+  "id": "foundation-02984",
+  "text": "Do you study because you like English?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Do you study because you like English?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.11"
+  ]
+ },
+ {
+  "id": "foundation-02985",
+  "text": "E tu? Estudas porque gostas de inglês?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estudas porque gostas de inglês?\",\"pt-PT\"]]",
+   "[[\"E tu? Estudas porque gostas de inglês?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.11"
+  ]
+ },
+ {
+  "id": "foundation-03035",
+  "text": "E tu? Ainda estás aqui?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Ainda estás aqui?\",\"pt-PT\"]]",
+   "[[\"E tu? Ainda estás aqui?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.13",
+   "6.14"
+  ]
+ },
+ {
+  "id": "foundation-03052",
+  "text": "E tu? Estás de volta?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estás de volta?\",\"pt-PT\"]]",
+   "[[\"E tu? Estás de volta?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.14",
+   "6.23",
+   "6.24"
+  ]
+ },
+ {
+  "id": "foundation-03060",
+  "text": "Help me, please",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Help me, please\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.15"
+  ],
+  "existingVoice": "en-US-AvaMultilingualNeural"
+ },
+ {
+  "id": "foundation-03061",
+  "text": "Ajuda-me, por favor",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ajuda-me, por favor\",\"pt-PT\"]]",
+   "[[\"Ajuda-me, por favor\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.15"
+  ],
+  "existingVoice": "en-US-AvaMultilingualNeural"
+ },
+ {
+  "id": "foundation-03068",
+  "text": "I see her",
+  "lang": "en-US",
+  "keys": [
+   "[[\"I see her\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.15"
+  ]
+ },
+ {
+  "id": "foundation-03069",
+  "text": "Eu vejo-a",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Eu vejo-a\",\"pt-PT\"]]",
+   "[[\"Eu vejo-a\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.15"
+  ]
+ },
+ {
+  "id": "foundation-03076",
+  "text": "I see them",
+  "lang": "en-US",
+  "keys": [
+   "[[\"I see them\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.15"
+  ]
+ },
+ {
+  "id": "foundation-03077",
+  "text": "Eu vejo-os",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Eu vejo-os\",\"pt-PT\"]]",
+   "[[\"Eu vejo-os\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.15"
+  ]
+ },
+ {
+  "id": "foundation-03079",
+  "text": "E tu? Vê-lo?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Vê-lo?\",\"pt-PT\"]]",
+   "[[\"E tu? Vê-lo?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.15",
+   "6.16"
+  ]
+ },
+ {
+  "id": "foundation-03105",
+  "text": "E tu? Sabes nadar?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Sabes nadar?\",\"pt-PT\"]]",
+   "[[\"E tu? Sabes nadar?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.16",
+   "6.17"
+  ]
+ },
+ {
+  "id": "foundation-03123",
+  "text": "He was at home",
+  "lang": "en-US",
+  "keys": [
+   "[[\"He was at home\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.17"
+  ]
+ },
+ {
+  "id": "foundation-03124",
+  "text": "Ele estava em casa",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ele estava em casa\",\"pt-PT\"]]",
+   "[[\"Ele estava em casa\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.17"
+  ]
+ },
+ {
+  "id": "foundation-03127",
+  "text": "She was tired",
+  "lang": "en-US",
+  "keys": [
+   "[[\"She was tired\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.17"
+  ]
+ },
+ {
+  "id": "foundation-03131",
+  "text": "We were at school",
+  "lang": "en-US",
+  "keys": [
+   "[[\"We were at school\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.17"
+  ]
+ },
+ {
+  "id": "foundation-03132",
+  "text": "Nós estávamos na escola",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Nós estávamos na escola\",\"pt-PT\"]]",
+   "[[\"Nós estávamos na escola\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.17"
+  ]
+ },
+ {
+  "id": "foundation-03139",
+  "text": "You were here",
+  "lang": "en-US",
+  "keys": [
+   "[[\"You were here\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.17"
+  ]
+ },
+ {
+  "id": "foundation-03140",
+  "text": "Tu estavas aqui",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Tu estavas aqui\",\"pt-PT\"]]",
+   "[[\"Tu estavas aqui\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.17"
+  ]
+ },
+ {
+  "id": "foundation-03142",
+  "text": "E tu? Estavas em casa ontem?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estavas em casa ontem?\",\"pt-PT\"]]",
+   "[[\"E tu? Estavas em casa ontem?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.17"
+  ]
+ },
+ {
+  "id": "foundation-03145",
+  "text": "Was he at home?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Was he at home?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.17",
+   "6.18"
+  ]
+ },
+ {
+  "id": "foundation-03146",
+  "text": "Ele estava em casa?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Ele estava em casa?\",\"pt-PT\"]]",
+   "[[\"Ele estava em casa?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.17",
+   "6.18"
+  ]
+ },
+ {
+  "id": "foundation-03147",
+  "text": "Yes. He was at home.",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Yes. He was at home.\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.17",
+   "6.18"
+  ]
+ },
+ {
+  "id": "foundation-03148",
+  "text": "Sim. Ele estava em casa.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Sim. Ele estava em casa.\",\"pt-PT\"]]",
+   "[[\"Sim. Ele estava em casa.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.17",
+   "6.18"
+  ]
+ },
+ {
+  "id": "foundation-03170",
+  "text": "E tu? Estavas cansado ontem?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estavas cansado ontem?\",\"pt-PT\"]]",
+   "[[\"E tu? Estavas cansado ontem?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.18"
+  ]
+ },
+ {
+  "id": "foundation-03194",
+  "text": "Were you here?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Were you here?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.19"
+  ]
+ },
+ {
+  "id": "foundation-03195",
+  "text": "E tu? Estavas aqui?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estavas aqui?\",\"pt-PT\"]]",
+   "[[\"E tu? Estavas aqui?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.19"
+  ]
+ },
+ {
+  "id": "foundation-03367",
+  "text": "E tu? Hoje estás feliz?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Hoje estás feliz?\",\"pt-PT\"]]",
+   "[[\"E tu? Hoje estás feliz?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.24"
+  ]
+ },
+ {
+  "id": "foundation-03371",
+  "text": "E tu? Hoje estás triste?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Hoje estás triste?\",\"pt-PT\"]]",
+   "[[\"E tu? Hoje estás triste?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.24",
+   "6.25"
+  ]
+ },
+ {
+  "id": "foundation-03411",
+  "text": "E tu? Hoje estás nervoso?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Hoje estás nervoso?\",\"pt-PT\"]]",
+   "[[\"E tu? Hoje estás nervoso?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.25"
+  ]
+ },
+ {
+  "id": "foundation-03415",
+  "text": "E tu? Hoje estás animado?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Hoje estás animado?\",\"pt-PT\"]]",
+   "[[\"E tu? Hoje estás animado?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.25",
+   "6.26"
+  ]
+ },
+ {
+  "id": "foundation-03458",
+  "text": "E tu? Vais amanhã?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Vais amanhã?\",\"pt-PT\"]]",
+   "[[\"E tu? Vais amanhã?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.27"
+  ]
+ },
+ {
+  "id": "foundation-03461",
+  "text": "Will she be here?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Will she be here?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.27",
+   "6.28"
+  ]
+ },
+ {
+  "id": "foundation-03486",
+  "text": "Were you sick yesterday?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Were you sick yesterday?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "6.28",
+   "7.1"
+  ]
+ },
+ {
+  "id": "foundation-03487",
+  "text": "E tu? Estavas doente ontem?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Estavas doente ontem?\",\"pt-PT\"]]",
+   "[[\"E tu? Estavas doente ontem?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "6.28",
+   "7.1"
+  ]
+ },
+ {
+  "id": "foundation-03524",
+  "text": "O teu aniversário é em janeiro?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu aniversário é em janeiro?\",\"pt-PT\"]]",
+   "[[\"O teu aniversário é em janeiro?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.1"
+  ]
+ },
+ {
+  "id": "foundation-03528",
+  "text": "O teu aniversário é em fevereiro?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu aniversário é em fevereiro?\",\"pt-PT\"]]",
+   "[[\"O teu aniversário é em fevereiro?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.1",
+   "7.2"
+  ]
+ },
+ {
+  "id": "foundation-03567",
+  "text": "O teu aniversário é em julho?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu aniversário é em julho?\",\"pt-PT\"]]",
+   "[[\"O teu aniversário é em julho?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.2"
+  ]
+ },
+ {
+  "id": "foundation-03571",
+  "text": "O teu aniversário é em agosto?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu aniversário é em agosto?\",\"pt-PT\"]]",
+   "[[\"O teu aniversário é em agosto?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.2",
+   "7.3"
+  ]
+ },
+ {
+  "id": "foundation-03610",
+  "text": "O teu aniversário é no dia 1 de dezembro?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu aniversário é no dia 1 de dezembro?\",\"pt-PT\"]]",
+   "[[\"O teu aniversário é no dia 1 de dezembro?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.3"
+  ]
+ },
+ {
+  "id": "foundation-03614",
+  "text": "O teu aniversário é no dia 2 de dezembro?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu aniversário é no dia 2 de dezembro?\",\"pt-PT\"]]",
+   "[[\"O teu aniversário é no dia 2 de dezembro?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.3",
+   "7.4"
+  ]
+ },
+ {
+  "id": "foundation-03697",
+  "text": "O teu aniversário é no dia 7 de dezembro?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu aniversário é no dia 7 de dezembro?\",\"pt-PT\"]]",
+   "[[\"O teu aniversário é no dia 7 de dezembro?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.4"
+  ]
+ },
+ {
+  "id": "foundation-03701",
+  "text": "O teu aniversário é no dia 8 de dezembro?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu aniversário é no dia 8 de dezembro?\",\"pt-PT\"]]",
+   "[[\"O teu aniversário é no dia 8 de dezembro?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.4",
+   "7.5"
+  ]
+ },
+ {
+  "id": "foundation-03733",
+  "text": "The year is twenty twenty-six",
+  "lang": "en-US",
+  "keys": [
+   "[[\"The year is twenty twenty-six\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.5"
+  ]
+ },
+ {
+  "id": "foundation-03734",
+  "text": "O ano é dois mil e vinte e seis",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O ano é dois mil e vinte e seis\",\"pt-PT\"]]",
+   "[[\"O ano é dois mil e vinte e seis\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.5"
+  ]
+ },
+ {
+  "id": "foundation-03736",
+  "text": "O teu aniversário é no dia nove de dezembro?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu aniversário é no dia nove de dezembro?\",\"pt-PT\"]]",
+   "[[\"O teu aniversário é no dia nove de dezembro?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.5"
+  ]
+ },
+ {
+  "id": "foundation-03761",
+  "text": "Is your birthday in March?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Is your birthday in March?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.6"
+  ]
+ },
+ {
+  "id": "foundation-03762",
+  "text": "O teu aniversário é em março?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu aniversário é em março?\",\"pt-PT\"]]",
+   "[[\"O teu aniversário é em março?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.6"
+  ]
+ },
+ {
+  "id": "foundation-03763",
+  "text": "Yes. My birthday is in March.",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Yes. My birthday is in March.\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.6"
+  ]
+ },
+ {
+  "id": "foundation-03764",
+  "text": "Sim. O meu aniversário é em março.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Sim. O meu aniversário é em março.\",\"pt-PT\"]]",
+   "[[\"Sim. O meu aniversário é em março.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.6"
+  ]
+ },
+ {
+  "id": "foundation-03875",
+  "text": "Sun significa Sol. Usa Sun quando falas de sol no tema céu e natureza. Insere a palavra numa frase: The sun is hot. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Sun significa Sol. Usa Sun quando falas de sol no tema céu e natureza. Insere a palavra numa frase: The sun is hot. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-PT\"]]",
+   "[[\"Sun significa Sol. Usa Sun quando falas de sol no tema céu e natureza. Insere a palavra numa frase: The sun is hot. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.10"
+  ]
+ },
+ {
+  "id": "foundation-03876",
+  "text": "The sun is hot",
+  "lang": "en-US",
+  "keys": [
+   "[[\"The sun is hot\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.10"
+  ]
+ },
+ {
+  "id": "foundation-03877",
+  "text": "O sol é quente",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O sol é quente\",\"pt-PT\"]]",
+   "[[\"O sol é quente\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.10"
+  ]
+ },
+ {
+  "id": "foundation-03879",
+  "text": "Moon significa Lua. Usa Moon quando falas de lua no tema céu e natureza. Insere a palavra numa frase: The moon is white. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Moon significa Lua. Usa Moon quando falas de lua no tema céu e natureza. Insere a palavra numa frase: The moon is white. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-PT\"]]",
+   "[[\"Moon significa Lua. Usa Moon quando falas de lua no tema céu e natureza. Insere a palavra numa frase: The moon is white. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.10"
+  ]
+ },
+ {
+  "id": "foundation-03880",
+  "text": "The moon is white",
+  "lang": "en-US",
+  "keys": [
+   "[[\"The moon is white\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.10"
+  ]
+ },
+ {
+  "id": "foundation-03881",
+  "text": "A lua é branca",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"A lua é branca\",\"pt-PT\"]]",
+   "[[\"A lua é branca\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.10"
+  ]
+ },
+ {
+  "id": "foundation-03896",
+  "text": "Is the sun hot?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Is the sun hot?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.10",
+   "7.11"
+  ]
+ },
+ {
+  "id": "foundation-03897",
+  "text": "O sol é quente?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O sol é quente?\",\"pt-PT\"]]",
+   "[[\"O sol é quente?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.10",
+   "7.11"
+  ]
+ },
+ {
+  "id": "foundation-03898",
+  "text": "Yes. The sun is hot.",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Yes. The sun is hot.\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.10",
+   "7.11"
+  ]
+ },
+ {
+  "id": "foundation-03899",
+  "text": "Sim. O sol é quente.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Sim. O sol é quente.\",\"pt-PT\"]]",
+   "[[\"Sim. O sol é quente.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.10",
+   "7.11"
+  ]
+ },
+ {
+  "id": "foundation-04083",
+  "text": "E tu? Queres fruta?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Queres fruta?\",\"pt-PT\"]]",
+   "[[\"E tu? Queres fruta?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.15"
+  ]
+ },
+ {
+  "id": "foundation-04087",
+  "text": "E tu? Queres manga?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Queres manga?\",\"pt-PT\"]]",
+   "[[\"E tu? Queres manga?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.15",
+   "7.16"
+  ]
+ },
+ {
+  "id": "foundation-04127",
+  "text": "E tu? Queres abacate?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Queres abacate?\",\"pt-PT\"]]",
+   "[[\"E tu? Queres abacate?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.16"
+  ]
+ },
+ {
+  "id": "foundation-04131",
+  "text": "E tu? Queres goiaba?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Queres goiaba?\",\"pt-PT\"]]",
+   "[[\"E tu? Queres goiaba?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.16",
+   "7.17"
+  ]
+ },
+ {
+  "id": "foundation-04212",
+  "text": "E tu? Precisas de um copo de água?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Precisas de um copo de água?\",\"pt-PT\"]]",
+   "[[\"E tu? Precisas de um copo de água?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.18",
+   "7.19"
+  ]
+ },
+ {
+  "id": "foundation-04245",
+  "text": "E tu? Precisas de uma faca?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Precisas de uma faca?\",\"pt-PT\"]]",
+   "[[\"E tu? Precisas de uma faca?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.19"
+  ]
+ },
+ {
+  "id": "foundation-04351",
+  "text": "Internet significa Internet. Usa Internet quando falas de internet no tema tecnologia (2). Insere a palavra numa frase: I need the internet. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Internet significa Internet. Usa Internet quando falas de internet no tema tecnologia (2). Insere a palavra numa frase: I need the internet. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-PT\"]]",
+   "[[\"Internet significa Internet. Usa Internet quando falas de internet no tema tecnologia (2). Insere a palavra numa frase: I need the internet. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.22"
+  ]
+ },
+ {
+  "id": "foundation-04352",
+  "text": "I need the internet",
+  "lang": "en-US",
+  "keys": [
+   "[[\"I need the internet\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.22"
+  ]
+ },
+ {
+  "id": "foundation-04353",
+  "text": "Eu preciso da internet",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Eu preciso da internet\",\"pt-PT\"]]",
+   "[[\"Eu preciso da internet\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.22"
+  ]
+ },
+ {
+  "id": "foundation-04359",
+  "text": "E tu? Precisas de um carregador?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Precisas de um carregador?\",\"pt-PT\"]]",
+   "[[\"E tu? Precisas de um carregador?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.22"
+  ]
+ },
+ {
+  "id": "foundation-04636",
+  "text": "E tu? Precisas de caneta e papel?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Precisas de caneta e papel?\",\"pt-PT\"]]",
+   "[[\"E tu? Precisas de caneta e papel?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.29",
+   "7.30"
+  ]
+ },
+ {
+  "id": "foundation-04663",
+  "text": "E tu? Precisas de uma tesoura?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Precisas de uma tesoura?\",\"pt-PT\"]]",
+   "[[\"E tu? Precisas de uma tesoura?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.30"
+  ]
+ },
+ {
+  "id": "foundation-04749",
+  "text": "Couple significa Casal. Usa Couple quando falas de casal no tema relações. Insere a palavra numa frase: They are a couple. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Couple significa Casal. Usa Couple quando falas de casal no tema relações. Insere a palavra numa frase: They are a couple. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-PT\"]]",
+   "[[\"Couple significa Casal. Usa Couple quando falas de casal no tema relações. Insere a palavra numa frase: They are a couple. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.33"
+  ]
+ },
+ {
+  "id": "foundation-04750",
+  "text": "They are a couple",
+  "lang": "en-US",
+  "keys": [
+   "[[\"They are a couple\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.33"
+  ]
+ },
+ {
+  "id": "foundation-04751",
+  "text": "Eles são um casal",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Eles são um casal\",\"pt-PT\"]]",
+   "[[\"Eles são um casal\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.33"
+  ]
+ },
+ {
+  "id": "foundation-04824",
+  "text": "Continent significa Continente. Usa Continent quando falas de continente no tema continentes. Insere a palavra numa frase: Africa is a continent. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"Continent significa Continente. Usa Continent quando falas de continente no tema continentes. Insere a palavra numa frase: Africa is a continent. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-PT\"]]",
+   "[[\"Continent significa Continente. Usa Continent quando falas de continente no tema continentes. Insere a palavra numa frase: Africa is a continent. Repara na ordem das palavras e no artigo ou preposição do exemplo.\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.35"
+  ]
+ },
+ {
+  "id": "foundation-04825",
+  "text": "Africa is a continent",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Africa is a continent\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.35"
+  ]
+ },
+ {
+  "id": "foundation-04826",
+  "text": "África é um continente",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"África é um continente\",\"pt-PT\"]]",
+   "[[\"África é um continente\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.35"
+  ]
+ },
+ {
+  "id": "foundation-04863",
+  "text": "O teu país é bonito?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu país é bonito?\",\"pt-PT\"]]",
+   "[[\"O teu país é bonito?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.36"
+  ]
+ },
+ {
+  "id": "foundation-04900",
+  "text": "E tu? És de Brasil?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? És de Brasil?\",\"pt-PT\"]]",
+   "[[\"E tu? És de Brasil?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.37",
+   "7.38"
+  ]
+ },
+ {
+  "id": "foundation-04925",
+  "text": "E tu? Falas inglês?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Falas inglês?\",\"pt-PT\"]]",
+   "[[\"E tu? Falas inglês?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.38"
+  ]
+ },
+ {
+  "id": "foundation-04928",
+  "text": "Are you Mozambican?",
+  "lang": "en-US",
+  "keys": [
+   "[[\"Are you Mozambican?\",\"en-US\"]]"
+  ],
+  "topics": [
+   "7.38",
+   "7.39"
+  ]
+ },
+ {
+  "id": "foundation-04929",
+  "text": "E tu? És moçambicano?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? És moçambicano?\",\"pt-PT\"]]",
+   "[[\"E tu? És moçambicano?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.38",
+   "7.39"
+  ]
+ },
+ {
+  "id": "foundation-04950",
+  "text": "E tu? Moras numa cidade pequena?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"E tu? Moras numa cidade pequena?\",\"pt-PT\"]]",
+   "[[\"E tu? Moras numa cidade pequena?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.39"
+  ]
+ },
+ {
+  "id": "foundation-04954",
+  "text": "O teu pai é agricultor?",
+  "lang": "pt-PT",
+  "keys": [
+   "[[\"O teu pai é agricultor?\",\"pt-PT\"]]",
+   "[[\"O teu pai é agricultor?\",\"pt-BR\"]]"
+  ],
+  "topics": [
+   "7.39"
+  ]
+ }
+]

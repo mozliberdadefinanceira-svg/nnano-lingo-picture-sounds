@@ -1,10 +1,15 @@
 ## Correções pedidas em 17/12/2026 (12:35 e 12:39)
-- [ ] Corrigir os 34 exemplos ingleses com erro nas Classes 4–7 e regravar só essas falas em Sulafat.
-- [ ] Corrigir as perguntas de diálogo com erro e as suas traduções (E tu? Vais…); regravar só o que mudou.
-- [ ] Apagar as duas contas de teste (aluno.teste…@example.com).
-- [ ] Verificar aula 2.1 até ao fim, envio de comprovativo e aprovação de pagamento.
-- [ ] Investigar e corrigir a causa de o link publicado e a app instalada mostrarem as aulas antigas; aulas novas no lugar certo em Aprender.
-- [ ] Dar papel de administrador a mozliberdadefinanceira@gmail.com e abrir todas as aulas como no original.
+- [x] 34 exemplos ingleses com erro nas Classes 4–7 corrigidos (ex.: "She watches television", "I am studying English"); só as falas alteradas foram regravadas em Sulafat.
+- [x] Perguntas de diálogo com erro corrigidas (ex.: "Does she study today?", "Were you here?", "Will she be here?") e traduções dirigidas a quem responde ("E tu? Vais à escola?", "O teu aniversário…"); 207 falas novas (359 chaves), 0,56 créditos, três ficheiros; cada fala foi ouvida por transcrição individual. Sem escuta humana.
+- [x] Classes 1–3 e 8–24 e gravações anteriores intactas; suite completa: 1.201 testes passam, 7 ignorados.
+- [x] Duas contas de teste (aluno.teste…@example.com) apagadas, com o progresso e as visitas de origem que lhes pertenciam.
+- [x] Aula 2.1 feita até ao fim no navegador em tempo real (10 min 30 s): 14 explicações, 6 práticas, 12 traduções, 2 frases formadas, provinha 8/8, conversa, "Tema conquistado"; sem erros. Respostas pelo teclado (sem microfone no teste). A gravação da conclusão na nuvem não ficou registada nesta corrida porque o teste fechou o navegador no mesmo segundo; o mesmo caminho foi confirmado na aula 1.1.
+- [x] Pagamento verificado com aluno e administrador de teste: dados fictícios guardados em Administração › Pagamentos, plano Básico → M-Pesa → comprovativo (texto + imagem) → "à espera da aprovação" → aprovação na Administração → plano Básico 3 meses + 10 Lilas. Dados fictícios removidos. A análise automática do comprovativo não corre sem OPENAI_API_KEY.
+- [x] mozliberdadefinanceira@gmail.com: papel de administrador e plano Avançado com todas as classes, sem data de fim.
+- [x] App instalada: passa a procurar a versão nova sempre que volta ao primeiro plano ou recupera a rede, e recarrega uma vez na versão nova ao mudar de página ou em segundo plano (nunca a meio de uma aula).
+- [ ] Este projeto nunca foi publicado: nnanolingo.lovable.app pertence ao projeto antigo e não recebe nada daqui. Publicar este projeto e reinstalar a app a partir do novo link (ou apontar o domínio para aqui).
+- [ ] Traduções portuguesas geradas ainda estranhas nas Classes 5–7 (ex.: "Isto é homem", "Este é o meu cabeça", "O local escola fica perto…", "A profissão dela é professor", "Tens um milhão livros"); não foram pedidas, aguardam decisão do dono.
+- [ ] Reintroduzir os dados reais de pagamento e preços em Administração › Pagamentos (dono).
 
 ## Importação para este projeto (ZIP nnanolingo-main + site nnanolingo.lovable.app) — 17/12/2026
 - [x] Código, telas, documentos, regras e pendências copiados; ligação ao servidor do projeto antigo removida.
@@ -18,9 +23,7 @@
 - [x] Configuração (CLOUD_PUBLIC) aponta para o servidor deste projeto; ficheiros de entrada repostos como no original (sem modo demonstração).
 - [x] Aluno novo testado na pré-visualização (17/12): criar conta por e-mail → perguntas de boas-vindas → aula 1.1 completa (12 explicações com áudios Sulafat e da Classe 1, 8 práticas, 16 traduções, provinha 12/12, "Tema conquistado") → sair e entrar de novo num aparelho limpo; progresso guardado na nuvem. Respostas dadas pelo teclado: o ambiente de teste não tem microfone.
 - [x] Planos, Lilas, Teacher Nano, Definições, Convidar, Parceiros, Diálogos e Jogos abrem com conta nova sem erros; Administração recusa quem não é administrador.
-- [ ] Ficaram duas contas de teste (aluno.teste.…@example.com) na base de dados; apagar em Utilizadores quando o dono quiser.
 - [ ] OPENAI_API_KEY: o dono tem de a colocar no campo seguro (Teacher, defesa oral, exame por voz, análise de comprovativos dependem dela).
-- [ ] Conta do dono como admin: criar a conta mozliberdadefinanceira@gmail.com na app e depois atribuir o papel.
 - [ ] Utilizadores e dados: dependem da exportação das tabelas e das contas do projeto original (aguarda o dono).
 
 ## Classes 2–7 no modelo completo da Classe 1 — 17/12/2026
@@ -29,8 +32,6 @@
 - [x] Depois da provinha a 85%, fazer conversa participada com o tema e conteúdo anterior: compreender, formar e falar.
 - [x] Voz Sulafat estrita nas Classes 2–7: 4.970 textos cobertos; só 80 falas novas (122 chaves), custo 0,232 créditos; quatro MP3 (~2 MB) no offline.
 - [x] Classe 1 e Classes 8–24 inalteradas; 360+ testes focados passam, incluindo o percurso integral da aula 2.1.
-- [ ] Navegador móvel: aula 2.1 abriu com áudio Sulafat real e avançou até à explicação 5 de 14; o percurso completo em tempo real não foi visto até ao fim.
-- [ ] Corrigir ~33 exemplos ingleses gerados com erro nas Classes 4–7 (ex.: "These are she watches", "This is a studying") e 8 perguntas de diálogo; regravar só essas falas.
 
 ## Ajustes do teste no telemóvel — 13/12/2026
 - [x] Microfone abre mas não grava: "pode falar" só quando o áudio abre; turno fecha se não vier resultado. Testado por teste; falta confirmar em Android real.

@@ -1,0 +1,22 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Sulafat",
+ "jobs": [
+  {
+   "batch": "pt-1",
+   "id": "speech_55jezt0hfb8ja96febxz92kmwa",
+   "billedMilliCredits": 240
+  },
+  {
+   "batch": "pt-2",
+   "id": "speech_226fd4hy3q9d5bdqyxszk4gyg3",
+   "billedMilliCredits": 222
+  },
+  {
+   "batch": "en",
+   "id": "speech_7s3bn3ed2d83ntv8ggbhc3vhmq",
+   "billedMilliCredits": 98
+  }
+ ],
+ "totalMilliCredits": 560
+}

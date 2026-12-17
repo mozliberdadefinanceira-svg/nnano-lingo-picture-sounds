@@ -66,6 +66,7 @@ use the editor.
 - Receipt AI only sets `ai_approved_at` (service-role RPC); commissions only on admin approval.
 - Observe PWA installation once through the shared install store; onboarding and lesson-start prompts use it so standalone learners never face an install barrier.
 - Keep offline navigation NetworkFirst with a precached public root fallback and explicitly seed pages in the registration wrapper; ordinary fetch warm-ups are not navigation requests.
+- The offline wrapper (`pwa.ts`) asks the worker for updates on foreground/reconnect and reloads once after a newer worker takes control, only on a page change or in the background, because installed apps resume for days and otherwise keep old lessons; never reload mid-lesson.
 - Restore the known device owner before offline session refresh; persist only account-scoped lesson availability, never admin status, while cloud operations retain server authorization.
 - Resolve every `.asset.json` URL through `assetUrl`, which keeps this project's own `/__l5e/` paths, so media never depends on the original NanoLingo project.
 - Guidance replacements use an exact-key overlay; download active Class 1 audio before guidance and legacy packs to prepare offline study sooner without changing teaching voices.

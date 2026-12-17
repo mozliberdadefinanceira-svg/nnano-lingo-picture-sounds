@@ -1,0 +1,1658 @@
+[
+ {
+  "id": "foundation-01409",
+  "batch": "pt-1",
+  "text": "E tu? Vais à escola?",
+  "heard": "E tu? Vais à escola?",
+  "start": 0,
+  "end": 2.567
+ },
+ {
+  "id": "foundation-01413",
+  "batch": "pt-1",
+  "text": "E tu? Comes arroz?",
+  "heard": "E tu, comes arroz?",
+  "start": 2.567,
+  "end": 5.299
+ },
+ {
+  "id": "foundation-01459",
+  "batch": "pt-1",
+  "text": "E tu? Escreves no teu caderno?",
+  "heard": "E tu? Escreves no teu caderno?",
+  "start": 5.299,
+  "end": 8.581
+ },
+ {
+  "id": "foundation-01463",
+  "batch": "pt-1",
+  "text": "E tu? Dormes em casa?",
+  "heard": "E tu? Dormes em casa?",
+  "start": 8.581,
+  "end": 11.367
+ },
+ {
+  "id": "foundation-01506",
+  "batch": "pt-1",
+  "text": "E tu? Brincas com os teus amigos?",
+  "heard": "E tu? Brincas com os teus amigos?",
+  "start": 11.367,
+  "end": 14.551
+ },
+ {
+  "id": "foundation-01510",
+  "batch": "pt-1",
+  "text": "E tu? Vês televisão?",
+  "heard": "E tu? Vê este televisão?",
+  "start": 14.551,
+  "end": 16.945
+ },
+ {
+  "id": "foundation-01538",
+  "batch": "pt-1",
+  "text": "E tu? Trabalhas todos os dias?",
+  "heard": "E tu, trabalhas todos os dias?",
+  "start": 16.945,
+  "end": 19.979
+ },
+ {
+  "id": "foundation-01556",
+  "batch": "pt-1",
+  "text": "Ela assiste televisão",
+  "heard": "Ela assiste televisão.",
+  "start": 19.979,
+  "end": 22.081
+ },
+ {
+  "id": "foundation-01564",
+  "batch": "pt-1",
+  "text": "Ele vai à escola",
+  "heard": "Ele vai à escola.",
+  "start": 22.081,
+  "end": 24.06
+ },
+ {
+  "id": "foundation-01567",
+  "batch": "pt-1",
+  "text": "Ela tem um carro",
+  "heard": "Ela tem um carro.",
+  "start": 24.06,
+  "end": 25.927
+ },
+ {
+  "id": "foundation-01570",
+  "batch": "pt-1",
+  "text": "Ele faz o trabalho",
+  "heard": "Ele faz o trabalho.",
+  "start": 25.927,
+  "end": 27.978
+ },
+ {
+  "id": "foundation-01576",
+  "batch": "pt-1",
+  "text": "Ela assiste televisão?",
+  "heard": "Ela assiste televisão?",
+  "start": 27.978,
+  "end": 29.872
+ },
+ {
+  "id": "foundation-01578",
+  "batch": "pt-1",
+  "text": "Sim. Ela assiste televisão.",
+  "heard": "Sim, ela assiste televisão.",
+  "start": 29.872,
+  "end": 32.512
+ },
+ {
+  "id": "foundation-01599",
+  "batch": "pt-1",
+  "text": "E tu? Trabalhas hoje?",
+  "heard": "E tu, trabalhas hoje?",
+  "start": 32.512,
+  "end": 34.8
+ },
+ {
+  "id": "foundation-01603",
+  "batch": "pt-1",
+  "text": "Ela estuda hoje?",
+  "heard": "Ela estuda hoje?",
+  "start": 34.8,
+  "end": 36.422
+ },
+ {
+  "id": "foundation-01618",
+  "batch": "pt-1",
+  "text": "Usually significa Normalmente. Usa Usually quando falas de normalmente no tema frequência. Insere a palavra numa frase: I usually study at home. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "heard": "Usually significa normalmente. Usa usually quando falas de normalmente no tema frequência. Insere a palavra numa frase. A usually study at home. Repara na ordem das palavras e no artículo ou preposição do exemplo.",
+  "start": 36.422,
+  "end": 52.527
+ },
+ {
+  "id": "foundation-01620",
+  "batch": "pt-1",
+  "text": "Eu normalmente estudo em casa",
+  "heard": "Eu normalmente estudo em casa.",
+  "start": 52.527,
+  "end": 54.923
+ },
+ {
+  "id": "foundation-01622",
+  "batch": "pt-1",
+  "text": "Often significa Muitas vezes. Usa Often quando falas de muitas vezes no tema frequência. Insere a palavra numa frase: I often read books. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "heard": "Ofen significa muitas vezes. Usa often quando falas de muitas vezes no tema frequência. Insere a palavra numa frase. É often read books. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "start": 54.923,
+  "end": 70.861
+ },
+ {
+  "id": "foundation-01624",
+  "batch": "pt-1",
+  "text": "Eu leio livros muitas vezes",
+  "heard": "Eu leio livros muitas vezes.",
+  "start": 70.861,
+  "end": 73.442
+ },
+ {
+  "id": "foundation-01626",
+  "batch": "pt-1",
+  "text": "Sometimes significa Às vezes. Usa Sometimes quando falas de às vezes no tema frequência. Insere a palavra numa frase: I sometimes cook at home. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "heard": "Sometimes significa às vezes. Usa sometimes quando falas de às vezes no tema frequência. Insere a palavra numa frase. I sometimes cook at home. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "start": 73.442,
+  "end": 89.17
+ },
+ {
+  "id": "foundation-01628",
+  "batch": "pt-1",
+  "text": "Eu às vezes cozinho em casa",
+  "heard": "Eu às vezes cozinho em casa.",
+  "start": 89.17,
+  "end": 91.455
+ },
+ {
+  "id": "foundation-01634",
+  "batch": "pt-1",
+  "text": "E tu? Bebes sempre água?",
+  "heard": "E tu, bebe sempre água.",
+  "start": 91.455,
+  "end": 93.805
+ },
+ {
+  "id": "foundation-01638",
+  "batch": "pt-1",
+  "text": "E tu? Normalmente estudas em casa?",
+  "heard": "E tu, normalmente estudas em casa?",
+  "start": 93.805,
+  "end": 96.58
+ },
+ {
+  "id": "foundation-01640",
+  "batch": "pt-1",
+  "text": "Sim. Eu normalmente estudo em casa.",
+  "heard": "Sim, eu normalmente estudo em casa.",
+  "start": 96.58,
+  "end": 99.612
+ },
+ {
+  "id": "foundation-01654",
+  "batch": "pt-1",
+  "text": "Before significa Antes. Usa Before quando falas de antes no tema referências de tempo. Insere a palavra numa frase: I study before work. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "heard": "BEFORE significa ANTES. Usa BEFORE quando falas de ANTES no tema referências de tempo. Insere a palavra numa frase. I study before work. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "start": 99.612,
+  "end": 115.116
+ },
+ {
+  "id": "foundation-01656",
+  "batch": "pt-1",
+  "text": "Eu estudo antes do trabalho",
+  "heard": "Eu estudo antes do trabalho.",
+  "start": 115.116,
+  "end": 117.391
+ },
+ {
+  "id": "foundation-01662",
+  "batch": "pt-1",
+  "text": "E tu? Trabalhas agora e estudas mais tarde?",
+  "heard": "E tu, trabalhas agora e estudas mais tarde?",
+  "start": 117.391,
+  "end": 120.723
+ },
+ {
+  "id": "foundation-01693",
+  "batch": "pt-1",
+  "text": "E tu? Trabalhas na segunda-feira?",
+  "heard": "E tu, trabalhas na segunda -feira?",
+  "start": 120.723,
+  "end": 123.211
+ },
+ {
+  "id": "foundation-01697",
+  "batch": "pt-1",
+  "text": "E tu? Trabalhas na terça-feira?",
+  "heard": "E tu, trabalhas na terça -feira?",
+  "start": 123.211,
+  "end": 125.71
+ },
+ {
+  "id": "foundation-01734",
+  "batch": "pt-1",
+  "text": "E tu? Trabalhas no sábado?",
+  "heard": "E tu, trabalhas no sábado?",
+  "start": 125.71,
+  "end": 127.886
+ },
+ {
+  "id": "foundation-01738",
+  "batch": "pt-1",
+  "text": "E tu? Trabalhas no domingo?",
+  "heard": "E tu, trabalhas no domingo?",
+  "start": 127.886,
+  "end": 130.166
+ },
+ {
+  "id": "foundation-01765",
+  "batch": "pt-1",
+  "text": "E tu? Tens vinte livros?",
+  "heard": "E tu tens 20 livros?",
+  "start": 130.166,
+  "end": 133.059
+ },
+ {
+  "id": "foundation-01769",
+  "batch": "pt-1",
+  "text": "E tu? Tens trinta livros?",
+  "heard": "E tu, tens 30 livros?",
+  "start": 133.059,
+  "end": 136.433
+ },
+ {
+  "id": "foundation-01795",
+  "batch": "pt-1",
+  "text": "E tu? Tens sessenta livros?",
+  "heard": "E tu, tem 60 livros?",
+  "start": 136.433,
+  "end": 139.733
+ },
+ {
+  "id": "foundation-01799",
+  "batch": "pt-1",
+  "text": "E tu? Tens setenta livros?",
+  "heard": "E tu, tem 70 livros!",
+  "start": 139.733,
+  "end": 142.914
+ },
+ {
+  "id": "foundation-01827",
+  "batch": "pt-1",
+  "text": "E tu? Tens vinte e um livros?",
+  "heard": "E tu? Tens 21 livros?",
+  "start": 142.914,
+  "end": 146.036
+ },
+ {
+  "id": "foundation-01831",
+  "batch": "pt-1",
+  "text": "E tu? Tens trinta e cinco livros?",
+  "heard": "E tu, tens 35 livros?",
+  "start": 146.036,
+  "end": 149.406
+ },
+ {
+  "id": "foundation-01860",
+  "batch": "pt-1",
+  "text": "E tu? Tens cem livros?",
+  "heard": "E tu? Tem cem livros!",
+  "start": 149.406,
+  "end": 152.242
+ },
+ {
+  "id": "foundation-01864",
+  "batch": "pt-1",
+  "text": "E tu? Tens duzentos livros?",
+  "heard": "E tu, tens 200 livros?",
+  "start": 152.242,
+  "end": 155.436
+ },
+ {
+  "id": "foundation-01893",
+  "batch": "pt-1",
+  "text": "E tu? Tens mil livros?",
+  "heard": "E tu, tens mil livros?",
+  "start": 155.436,
+  "end": 158.298
+ },
+ {
+  "id": "foundation-01897",
+  "batch": "pt-1",
+  "text": "E tu? Tens dois mil livros?",
+  "heard": "E tu, tens dois mil livros?",
+  "start": 158.298,
+  "end": 161.404
+ },
+ {
+  "id": "foundation-01922",
+  "batch": "pt-1",
+  "text": "E tu? Tens um milhão livros?",
+  "heard": "E tu? Tens 1 milhão livros?",
+  "start": 161.404,
+  "end": 164.595
+ },
+ {
+  "id": "foundation-01926",
+  "batch": "pt-1",
+  "text": "E tu? Tens dois milhões livros?",
+  "heard": "E tu, tens dois milhões de livros?",
+  "start": 164.595,
+  "end": 167.901
+ },
+ {
+  "id": "foundation-01963",
+  "batch": "pt-1",
+  "text": "E tu? Queres comida?",
+  "heard": "E tu? Queres comida?",
+  "start": 167.901,
+  "end": 170.449
+ },
+ {
+  "id": "foundation-01967",
+  "batch": "pt-1",
+  "text": "E tu? Queres arroz?",
+  "heard": "E tu? Queres arroz?",
+  "start": 170.449,
+  "end": 172.874
+ },
+ {
+  "id": "foundation-02003",
+  "batch": "pt-1",
+  "text": "E tu? Queres galinha?",
+  "heard": "E tu, queres galinha?",
+  "start": 172.874,
+  "end": 175.334
+ },
+ {
+  "id": "foundation-02007",
+  "batch": "pt-1",
+  "text": "E tu? Queres leite?",
+  "heard": "E tu? Queres leite?",
+  "start": 175.334,
+  "end": 177.69
+ },
+ {
+  "id": "foundation-02045",
+  "batch": "pt-1",
+  "text": "E tu? Queres sumo?",
+  "heard": "E tu, quer sumo?",
+  "start": 177.69,
+  "end": 179.999
+ },
+ {
+  "id": "foundation-02049",
+  "batch": "pt-1",
+  "text": "E tu? Queres batata?",
+  "heard": "E tu, queres batata?",
+  "start": 179.999,
+  "end": 182.493
+ },
+ {
+  "id": "foundation-02098",
+  "batch": "pt-1",
+  "text": "E tu? Trabalhas de segunda a sexta-feira?",
+  "heard": "E tu, trabalhas de segunda a sexta -feira?",
+  "start": 182.493,
+  "end": 185.741
+ },
+ {
+  "id": "foundation-02143",
+  "batch": "pt-1",
+  "text": "São três e quarenta e cinco",
+  "heard": "São 3 ,45.",
+  "start": 185.741,
+  "end": 188.085
+ },
+ {
+  "id": "foundation-02151",
+  "batch": "pt-1",
+  "text": "Sim. São três e quinze.",
+  "heard": "Sim, são três e quinze.",
+  "start": 188.085,
+  "end": 190.92
+ },
+ {
+  "id": "foundation-02169",
+  "batch": "pt-1",
+  "text": "Eu cozinho às sete da noite",
+  "heard": "Eu cozinho às 7 da noite.",
+  "start": 190.92,
+  "end": 193.25
+ },
+ {
+  "id": "foundation-02175",
+  "batch": "pt-1",
+  "text": "E tu? Trabalhas às sete da manhã?",
+  "heard": "E tu? Trabalhas às 7 da manhã?",
+  "start": 193.25,
+  "end": 196.243
+ },
+ {
+  "id": "foundation-02212",
+  "batch": "pt-1",
+  "text": "A cor do teu carro é preto?",
+  "heard": "Acordo o teu carro é preto.",
+  "start": 196.243,
+  "end": 198.619
+ },
+ {
+  "id": "foundation-02216",
+  "batch": "pt-1",
+  "text": "A cor do teu carro é branco?",
+  "heard": "Acordo o teu carro é branco.",
+  "start": 198.619,
+  "end": 200.832
+ },
+ {
+  "id": "foundation-02255",
+  "batch": "pt-1",
+  "text": "A cor do teu carro é laranja?",
+  "heard": "Acordo o teu carro é laranja?",
+  "start": 200.832,
+  "end": 203.156
+ },
+ {
+  "id": "foundation-02259",
+  "batch": "pt-1",
+  "text": "A cor do teu carro é rosa?",
+  "heard": "Acordo o teu carro é rosa?",
+  "start": 203.156,
+  "end": 205.331
+ },
+ {
+  "id": "foundation-02282",
+  "batch": "pt-1",
+  "text": "E tu? Tens um carro?",
+  "heard": "E tu? Tens um carro?",
+  "start": 205.331,
+  "end": 207.603
+ },
+ {
+  "id": "foundation-02308",
+  "batch": "pt-1",
+  "text": "Ele está a correr",
+  "heard": "Ele está a correr.",
+  "start": 207.603,
+  "end": 209.286
+ },
+ {
+  "id": "foundation-02312",
+  "batch": "pt-1",
+  "text": "Ela está a tomar banho",
+  "heard": "Ela está a tomar banho.",
+  "start": 209.286,
+  "end": 211.319
+ },
+ {
+  "id": "foundation-02314",
+  "batch": "pt-1",
+  "text": "E tu? Estás a trabalhar?",
+  "heard": "E tu? Está -se a trabalhar?",
+  "start": 211.319,
+  "end": 213.75
+ },
+ {
+  "id": "foundation-02318",
+  "batch": "pt-1",
+  "text": "E tu? Estás a estudar inglês?",
+  "heard": "E tu? Estás a estudar inglês?",
+  "start": 213.75,
+  "end": 216.507
+ },
+ {
+  "id": "foundation-02320",
+  "batch": "pt-1",
+  "text": "Sim. Eu estou a estudar inglês.",
+  "heard": "Sim, eu estou a estudar inglês.",
+  "start": 216.507,
+  "end": 219.299
+ },
+ {
+  "id": "foundation-02340",
+  "batch": "pt-1",
+  "text": "E tu? Estás a cozinhar?",
+  "heard": "E tu? Estás a cozinhar?",
+  "start": 219.299,
+  "end": 221.665
+ },
+ {
+  "id": "foundation-02363",
+  "batch": "pt-1",
+  "text": "E tu? Não estás a trabalhar?",
+  "heard": "E tu? Não estás a trabalhar?",
+  "start": 221.665,
+  "end": 224.301
+ },
+ {
+  "id": "foundation-02506",
+  "batch": "pt-1",
+  "text": "E tu? Tens camisa?",
+  "heard": "E tu, tens camisa?",
+  "start": 224.301,
+  "end": 226.57
+ },
+ {
+  "id": "foundation-02510",
+  "batch": "pt-1",
+  "text": "E tu? Tens camiseta?",
+  "heard": "E tu? Tens camiseta?",
+  "start": 226.57,
+  "end": 228.971
+ },
+ {
+  "id": "foundation-02549",
+  "batch": "pt-1",
+  "text": "E tu? Tens sapatos?",
+  "heard": "E tu? Tem sapatos?",
+  "start": 228.971,
+  "end": 231.29
+ },
+ {
+  "id": "foundation-02553",
+  "batch": "pt-1",
+  "text": "E tu? Tens ténis?",
+  "heard": "E tu, tens tênis?",
+  "start": 231.29,
+  "end": 233.532
+ },
+ {
+  "id": "foundation-02591",
+  "batch": "pt-1",
+  "text": "E tu? Tens cinto?",
+  "heard": "E tu, tem cinto?",
+  "start": 233.532,
+  "end": 235.665
+ },
+ {
+  "id": "foundation-02595",
+  "batch": "pt-1",
+  "text": "E tu? Tens relógio?",
+  "heard": "E tu? Tens relógio?",
+  "start": 235.665,
+  "end": 237.892
+ },
+ {
+  "id": "foundation-02632",
+  "batch": "pt-1",
+  "text": "E tu? Vais para o trabalho de carro?",
+  "heard": "E tu? Vais para o trabalho de carro?",
+  "start": 237.892,
+  "end": 240.707
+ },
+ {
+  "id": "foundation-02636",
+  "batch": "pt-1",
+  "text": "E tu? Vais para o trabalho de machimbombo?",
+  "heard": "E tu, vais para o trabalho de Machine Bombo?",
+  "start": 240.707,
+  "end": 243.78
+ },
+ {
+  "id": "foundation-02668",
+  "batch": "pt-1",
+  "text": "E tu? Vais para o trabalho de comboio?",
+  "heard": "E tu, vais para o trabalho de comboio?",
+  "start": 243.78,
+  "end": 246.851
+ },
+ {
+  "id": "foundation-02672",
+  "batch": "pt-1",
+  "text": "E tu? Vais para o trabalho de avião?",
+  "heard": "E tu? Vais para o trabalho de avião?",
+  "start": 246.851,
+  "end": 249.713
+ },
+ {
+  "id": "foundation-02717",
+  "batch": "pt-1",
+  "text": "E tu? Estás à espera de um táxi?",
+  "heard": "E tu? Estás à espera de um taxi?",
+  "start": 249.713,
+  "end": 252.555
+ },
+ {
+  "id": "foundation-02755",
+  "batch": "pt-1",
+  "text": "Vocês falam sobre família?",
+  "heard": "Vocês falam sobre família?",
+  "start": 252.555,
+  "end": 254.684
+ },
+ {
+  "id": "foundation-02759",
+  "batch": "pt-1",
+  "text": "E tu? És de Moçambique?",
+  "heard": "E tu? É de Monsambique?",
+  "start": 254.684,
+  "end": 257.081
+ },
+ {
+  "id": "foundation-02774",
+  "batch": "pt-1",
+  "text": "E tu? Bebes chá com leite?",
+  "heard": "E tu? Bebes chá com leite?",
+  "start": 257.081,
+  "end": 260.118
+ },
+ {
+  "id": "foundation-02778",
+  "batch": "pt-1",
+  "text": "E tu? Bebes café sem açúcar?",
+  "heard": "E tu, bebes café sem açúcar?",
+  "start": 260.118,
+  "end": 263.52
+ },
+ {
+  "id": "foundation-02799",
+  "batch": "pt-2",
+  "text": "E tu? Estás dentro da casa?",
+  "heard": "E tu? Estás dentro da casa?",
+  "start": 0,
+  "end": 3.003
+ },
+ {
+  "id": "foundation-02855",
+  "batch": "pt-2",
+  "text": "Straight ahead significa Em frente. Usa Straight ahead quando falas de em frente no tema direções (1). Insere a palavra numa frase: The bank is straight ahead. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "heard": "Straight -ahead significa enfrente. Usa straight -ahead quando falas de enfrente no tema direções. Insere a palavra numa frase. The bank is straight -ahead. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "start": 3.003,
+  "end": 21.797
+ },
+ {
+  "id": "foundation-02857",
+  "batch": "pt-2",
+  "text": "O banco fica em frente",
+  "heard": "O banco fica em frente.",
+  "start": 21.797,
+  "end": 23.944
+ },
+ {
+  "id": "foundation-02876",
+  "batch": "pt-2",
+  "text": "Para aqui, por favor",
+  "heard": "Para aqui, por favor.",
+  "start": 23.944,
+  "end": 25.832
+ },
+ {
+  "id": "foundation-02886",
+  "batch": "pt-2",
+  "text": "Vem aqui, por favor",
+  "heard": "Venha aqui, por favor.",
+  "start": 25.832,
+  "end": 27.858
+ },
+ {
+  "id": "foundation-02890",
+  "batch": "pt-2",
+  "text": "Não vás agora",
+  "heard": "Não vaz agora.",
+  "start": 27.858,
+  "end": 29.351
+ },
+ {
+  "id": "foundation-02894",
+  "batch": "pt-2",
+  "text": "Vamos para casa",
+  "heard": "Vamos para casa.",
+  "start": 29.351,
+  "end": 30.724
+ },
+ {
+  "id": "foundation-02943",
+  "batch": "pt-2",
+  "text": "E tu? Trabalhas e estudas?",
+  "heard": "E tu, trabalhas e estudas?",
+  "start": 30.724,
+  "end": 33.511
+ },
+ {
+  "id": "foundation-02947",
+  "batch": "pt-2",
+  "text": "Chá, por favor",
+  "heard": "Xá, por favor.",
+  "start": 33.511,
+  "end": 35.231
+ },
+ {
+  "id": "foundation-02963",
+  "batch": "pt-2",
+  "text": "E tu? Estás cansado?",
+  "heard": "E tu, estás cansado?",
+  "start": 35.231,
+  "end": 37.58
+ },
+ {
+  "id": "foundation-02985",
+  "batch": "pt-2",
+  "text": "E tu? Estudas porque gostas de inglês?",
+  "heard": "E tu? Estudas porque gostas de inglês?",
+  "start": 37.58,
+  "end": 40.883
+ },
+ {
+  "id": "foundation-03035",
+  "batch": "pt-2",
+  "text": "E tu? Ainda estás aqui?",
+  "heard": "E tu? Ainda estás aqui?",
+  "start": 40.883,
+  "end": 43.146
+ },
+ {
+  "id": "foundation-03052",
+  "batch": "pt-2",
+  "text": "E tu? Estás de volta?",
+  "heard": "E tu? Estás de volta?",
+  "start": 43.146,
+  "end": 45.404
+ },
+ {
+  "id": "foundation-03061",
+  "batch": "pt-2",
+  "text": "Ajuda-me, por favor",
+  "heard": "Ajuda -me, por favor.",
+  "start": 45.404,
+  "end": 47.21
+ },
+ {
+  "id": "foundation-03069",
+  "batch": "pt-2",
+  "text": "Eu vejo-a",
+  "heard": "Eu vejo -a!",
+  "start": 47.21,
+  "end": 48.498
+ },
+ {
+  "id": "foundation-03077",
+  "batch": "pt-2",
+  "text": "Eu vejo-os",
+  "heard": "Eu vejo os.",
+  "start": 48.498,
+  "end": 49.999
+ },
+ {
+  "id": "foundation-03079",
+  "batch": "pt-2",
+  "text": "E tu? Vê-lo?",
+  "heard": "E tu, vê -lo!",
+  "start": 49.999,
+  "end": 51.78
+ },
+ {
+  "id": "foundation-03105",
+  "batch": "pt-2",
+  "text": "E tu? Sabes nadar?",
+  "heard": "E tu? Sabes nadar?",
+  "start": 51.78,
+  "end": 54.06
+ },
+ {
+  "id": "foundation-03124",
+  "batch": "pt-2",
+  "text": "Ele estava em casa",
+  "heard": "Ele estava em casa.",
+  "start": 54.06,
+  "end": 56.095
+ },
+ {
+  "id": "foundation-03132",
+  "batch": "pt-2",
+  "text": "Nós estávamos na escola",
+  "heard": "Nós estávamos na escola.",
+  "start": 56.095,
+  "end": 58.384
+ },
+ {
+  "id": "foundation-03140",
+  "batch": "pt-2",
+  "text": "Tu estavas aqui",
+  "heard": "Tu estavas aqui.",
+  "start": 58.384,
+  "end": 60.09
+ },
+ {
+  "id": "foundation-03142",
+  "batch": "pt-2",
+  "text": "E tu? Estavas em casa ontem?",
+  "heard": "E tu? Estavas em casa ontem?",
+  "start": 60.09,
+  "end": 62.558
+ },
+ {
+  "id": "foundation-03146",
+  "batch": "pt-2",
+  "text": "Ele estava em casa?",
+  "heard": "Ele estava em casa?",
+  "start": 62.558,
+  "end": 64.154
+ },
+ {
+  "id": "foundation-03148",
+  "batch": "pt-2",
+  "text": "Sim. Ele estava em casa.",
+  "heard": "Sim, ele estava em casa.",
+  "start": 64.154,
+  "end": 66.399
+ },
+ {
+  "id": "foundation-03170",
+  "batch": "pt-2",
+  "text": "E tu? Estavas cansado ontem?",
+  "heard": "E tu? Estavas cansado ontem?",
+  "start": 66.399,
+  "end": 69.021
+ },
+ {
+  "id": "foundation-03195",
+  "batch": "pt-2",
+  "text": "E tu? Estavas aqui?",
+  "heard": "E tu? Estavas aqui?",
+  "start": 69.021,
+  "end": 71.085
+ },
+ {
+  "id": "foundation-03367",
+  "batch": "pt-2",
+  "text": "E tu? Hoje estás feliz?",
+  "heard": "E tu, hoje estás feliz?",
+  "start": 71.085,
+  "end": 73.6
+ },
+ {
+  "id": "foundation-03371",
+  "batch": "pt-2",
+  "text": "E tu? Hoje estás triste?",
+  "heard": "E tu, hoje está triste?",
+  "start": 73.6,
+  "end": 76.143
+ },
+ {
+  "id": "foundation-03411",
+  "batch": "pt-2",
+  "text": "E tu? Hoje estás nervoso?",
+  "heard": "E tu, hoje estás nervoso?",
+  "start": 76.143,
+  "end": 78.786
+ },
+ {
+  "id": "foundation-03415",
+  "batch": "pt-2",
+  "text": "E tu? Hoje estás animado?",
+  "heard": "E tu, hoje estás animado?",
+  "start": 78.786,
+  "end": 81.452
+ },
+ {
+  "id": "foundation-03458",
+  "batch": "pt-2",
+  "text": "E tu? Vais amanhã?",
+  "heard": "E tu? Vais amanhã?",
+  "start": 81.452,
+  "end": 83.651
+ },
+ {
+  "id": "foundation-03487",
+  "batch": "pt-2",
+  "text": "E tu? Estavas doente ontem?",
+  "heard": "E tu? Estavas doente ontem?",
+  "start": 83.651,
+  "end": 86.354
+ },
+ {
+  "id": "foundation-03524",
+  "batch": "pt-2",
+  "text": "O teu aniversário é em janeiro?",
+  "heard": "O teu aniversário é em janeiro?",
+  "start": 86.354,
+  "end": 88.715
+ },
+ {
+  "id": "foundation-03528",
+  "batch": "pt-2",
+  "text": "O teu aniversário é em fevereiro?",
+  "heard": "O teu aniversário é em fevereiro?",
+  "start": 88.715,
+  "end": 91.131
+ },
+ {
+  "id": "foundation-03567",
+  "batch": "pt-2",
+  "text": "O teu aniversário é em julho?",
+  "heard": "O teu aniversário é em julho?",
+  "start": 91.131,
+  "end": 93.305
+ },
+ {
+  "id": "foundation-03571",
+  "batch": "pt-2",
+  "text": "O teu aniversário é em agosto?",
+  "heard": "O teu aniversário é em agosto?",
+  "start": 93.305,
+  "end": 95.511
+ },
+ {
+  "id": "foundation-03610",
+  "batch": "pt-2",
+  "text": "O teu aniversário é no dia 1 de dezembro?",
+  "heard": "O teu aniversário é no dia 1º de dezembro.",
+  "start": 95.511,
+  "end": 98.642
+ },
+ {
+  "id": "foundation-03614",
+  "batch": "pt-2",
+  "text": "O teu aniversário é no dia 2 de dezembro?",
+  "heard": "O teu aniversário é no dia 2 de dezembro?",
+  "start": 98.642,
+  "end": 101.544
+ },
+ {
+  "id": "foundation-03697",
+  "batch": "pt-2",
+  "text": "O teu aniversário é no dia 7 de dezembro?",
+  "heard": "O teu aniversário é no dia 7 de dezembro?",
+  "start": 101.544,
+  "end": 104.499
+ },
+ {
+  "id": "foundation-03701",
+  "batch": "pt-2",
+  "text": "O teu aniversário é no dia 8 de dezembro?",
+  "heard": "O teu aniversário é no dia 8 de dezembro?",
+  "start": 104.499,
+  "end": 107.47
+ },
+ {
+  "id": "foundation-03734",
+  "batch": "pt-2",
+  "text": "O ano é dois mil e vinte e seis",
+  "heard": "O ano é 2026.",
+  "start": 107.47,
+  "end": 110.17
+ },
+ {
+  "id": "foundation-03736",
+  "batch": "pt-2",
+  "text": "O teu aniversário é no dia nove de dezembro?",
+  "heard": "O teu aniversário é no dia 9 de dezembro?",
+  "start": 110.17,
+  "end": 113.297
+ },
+ {
+  "id": "foundation-03762",
+  "batch": "pt-2",
+  "text": "O teu aniversário é em março?",
+  "heard": "O teu aniversário é em março?",
+  "start": 113.297,
+  "end": 115.481
+ },
+ {
+  "id": "foundation-03764",
+  "batch": "pt-2",
+  "text": "Sim. O meu aniversário é em março.",
+  "heard": "Sim, o meu aniversário é em março.",
+  "start": 115.481,
+  "end": 118.405
+ },
+ {
+  "id": "foundation-03875",
+  "batch": "pt-2",
+  "text": "Sun significa Sol. Usa Sun quando falas de sol no tema céu e natureza. Insere a palavra numa frase: The sun is hot. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "heard": "Sun significa sol. Usa sun quando falas de sol no tema céu e natureza. Insere a palavra numa frase. The sun is hot. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "start": 118.405,
+  "end": 133.645
+ },
+ {
+  "id": "foundation-03877",
+  "batch": "pt-2",
+  "text": "O sol é quente",
+  "heard": "O sol é quente.",
+  "start": 133.645,
+  "end": 135.389
+ },
+ {
+  "id": "foundation-03879",
+  "batch": "pt-2",
+  "text": "Moon significa Lua. Usa Moon quando falas de lua no tema céu e natureza. Insere a palavra numa frase: The moon is white. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "heard": "Moon significa Lua, usa Moon quando falas de Lua no tema Céu e Natureza. Insere a palavra numa frase. The Moon is White. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "start": 135.389,
+  "end": 149.983
+ },
+ {
+  "id": "foundation-03881",
+  "batch": "pt-2",
+  "text": "A lua é branca",
+  "heard": "A lua é branca.",
+  "start": 149.983,
+  "end": 151.619
+ },
+ {
+  "id": "foundation-03897",
+  "batch": "pt-2",
+  "text": "O sol é quente?",
+  "heard": "O sol é quente.",
+  "start": 151.619,
+  "end": 153.173
+ },
+ {
+  "id": "foundation-03899",
+  "batch": "pt-2",
+  "text": "Sim. O sol é quente.",
+  "heard": "Sim, o sol é quente.",
+  "start": 153.173,
+  "end": 155.386
+ },
+ {
+  "id": "foundation-04083",
+  "batch": "pt-2",
+  "text": "E tu? Queres fruta?",
+  "heard": "E tu queres fruta?",
+  "start": 155.386,
+  "end": 157.702
+ },
+ {
+  "id": "foundation-04087",
+  "batch": "pt-2",
+  "text": "E tu? Queres manga?",
+  "heard": "E tu, queres manga?",
+  "start": 157.702,
+  "end": 159.97
+ },
+ {
+  "id": "foundation-04127",
+  "batch": "pt-2",
+  "text": "E tu? Queres abacate?",
+  "heard": "E tu, queres abacate?",
+  "start": 159.97,
+  "end": 162.364
+ },
+ {
+  "id": "foundation-04131",
+  "batch": "pt-2",
+  "text": "E tu? Queres goiaba?",
+  "heard": "E tu queres goiaba?",
+  "start": 162.364,
+  "end": 164.722
+ },
+ {
+  "id": "foundation-04212",
+  "batch": "pt-2",
+  "text": "E tu? Precisas de um copo de água?",
+  "heard": "E tu, precisas de um copo de água?",
+  "start": 164.722,
+  "end": 167.631
+ },
+ {
+  "id": "foundation-04245",
+  "batch": "pt-2",
+  "text": "E tu? Precisas de uma faca?",
+  "heard": "E tu, precisas de uma faca?",
+  "start": 167.631,
+  "end": 170.198
+ },
+ {
+  "id": "foundation-04351",
+  "batch": "pt-2",
+  "text": "Internet significa Internet. Usa Internet quando falas de internet no tema tecnologia (2). Insere a palavra numa frase: I need the internet. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "heard": "Internet significa Internet. Usa Internet quando falas de Internet no tema tecnologia 2. Insere a palavra numa frase. I need the Internet. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "start": 170.198,
+  "end": 185.919
+ },
+ {
+  "id": "foundation-04353",
+  "batch": "pt-2",
+  "text": "Eu preciso da internet",
+  "heard": "Eu preciso da internet.",
+  "start": 185.919,
+  "end": 187.833
+ },
+ {
+  "id": "foundation-04359",
+  "batch": "pt-2",
+  "text": "E tu? Precisas de um carregador?",
+  "heard": "E tu, precisas de um carregador?",
+  "start": 187.833,
+  "end": 190.554
+ },
+ {
+  "id": "foundation-04636",
+  "batch": "pt-2",
+  "text": "E tu? Precisas de caneta e papel?",
+  "heard": "E tu, precisas de caneta e papel?",
+  "start": 190.554,
+  "end": 193.657
+ },
+ {
+  "id": "foundation-04663",
+  "batch": "pt-2",
+  "text": "E tu? Precisas de uma tesoura?",
+  "heard": "E tu, precisas de uma tesoura.",
+  "start": 193.657,
+  "end": 196.42
+ },
+ {
+  "id": "foundation-04749",
+  "batch": "pt-2",
+  "text": "Couple significa Casal. Usa Couple quando falas de casal no tema relações. Insere a palavra numa frase: They are a couple. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "heard": "Kapow significa casal. Usa kapow quando falas de casal no tema Relações. Insere a palavra numa frase. They are a couple. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "start": 196.42,
+  "end": 210.896
+ },
+ {
+  "id": "foundation-04751",
+  "batch": "pt-2",
+  "text": "Eles são um casal",
+  "heard": "Eles são um casal.",
+  "start": 210.896,
+  "end": 212.645
+ },
+ {
+  "id": "foundation-04824",
+  "batch": "pt-2",
+  "text": "Continent significa Continente. Usa Continent quando falas de continente no tema continentes. Insere a palavra numa frase: Africa is a continent. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "heard": "Continent significa continente. Usa continent quando falas de continente no tema continentes. Insere a palavra numa frase. Africa is a continent. Repara na ordem das palavras e no artigo ou preposição do exemplo.",
+  "start": 212.645,
+  "end": 228.638
+ },
+ {
+  "id": "foundation-04826",
+  "batch": "pt-2",
+  "text": "África é um continente",
+  "heard": "África é um continente.",
+  "start": 228.638,
+  "end": 230.805
+ },
+ {
+  "id": "foundation-04863",
+  "batch": "pt-2",
+  "text": "O teu país é bonito?",
+  "heard": "O teu país é bonito!",
+  "start": 230.805,
+  "end": 232.547
+ },
+ {
+  "id": "foundation-04900",
+  "batch": "pt-2",
+  "text": "E tu? És de Brasil?",
+  "heard": "E tu? És de Brasil?",
+  "start": 232.547,
+  "end": 234.842
+ },
+ {
+  "id": "foundation-04925",
+  "batch": "pt-2",
+  "text": "E tu? Falas inglês?",
+  "heard": "E tu? Falas inglês.",
+  "start": 234.842,
+  "end": 237.215
+ },
+ {
+  "id": "foundation-04929",
+  "batch": "pt-2",
+  "text": "E tu? És moçambicano?",
+  "heard": "E tu, és moçambicano?",
+  "start": 237.215,
+  "end": 239.644
+ },
+ {
+  "id": "foundation-04950",
+  "batch": "pt-2",
+  "text": "E tu? Moras numa cidade pequena?",
+  "heard": "E tu, moras numa cidade pequena?",
+  "start": 239.644,
+  "end": 242.495
+ },
+ {
+  "id": "foundation-04954",
+  "batch": "pt-2",
+  "text": "O teu pai é agricultor?",
+  "heard": "O teu pai é agricultor?",
+  "start": 242.495,
+  "end": 244.08
+ },
+ {
+  "id": "foundation-01458",
+  "batch": "en",
+  "text": "Do you write in your notebook?",
+  "heard": "Do you write in your notebook?",
+  "start": 0,
+  "end": 2.024
+ },
+ {
+  "id": "foundation-01505",
+  "batch": "en",
+  "text": "Do you play with your friends?",
+  "heard": "Do you play with your friends?",
+  "start": 2.024,
+  "end": 4.261
+ },
+ {
+  "id": "foundation-01555",
+  "batch": "en",
+  "text": "She watches television",
+  "heard": "She watches television.",
+  "start": 4.261,
+  "end": 6.355
+ },
+ {
+  "id": "foundation-01563",
+  "batch": "en",
+  "text": "He goes to school",
+  "heard": "He goes to school.",
+  "start": 6.355,
+  "end": 8.159
+ },
+ {
+  "id": "foundation-01566",
+  "batch": "en",
+  "text": "She has a car",
+  "heard": "She has a car.",
+  "start": 8.159,
+  "end": 9.894
+ },
+ {
+  "id": "foundation-01569",
+  "batch": "en",
+  "text": "He does the work",
+  "heard": "He does the work.",
+  "start": 9.894,
+  "end": 11.631
+ },
+ {
+  "id": "foundation-01571",
+  "batch": "en",
+  "text": "Does he work and cook?",
+  "heard": "Does he work and cook?",
+  "start": 11.631,
+  "end": 13.559
+ },
+ {
+  "id": "foundation-01575",
+  "batch": "en",
+  "text": "Does she watch television?",
+  "heard": "Does she watch television?",
+  "start": 13.559,
+  "end": 15.654
+ },
+ {
+  "id": "foundation-01577",
+  "batch": "en",
+  "text": "Yes. She watches television.",
+  "heard": "Yes, she watches television.",
+  "start": 15.654,
+  "end": 18.259
+ },
+ {
+  "id": "foundation-01602",
+  "batch": "en",
+  "text": "Does she study today?",
+  "heard": "Does she study today?",
+  "start": 18.259,
+  "end": 20.253
+ },
+ {
+  "id": "foundation-01619",
+  "batch": "en",
+  "text": "I usually study at home",
+  "heard": "I usually study at home.",
+  "start": 20.253,
+  "end": 22.669
+ },
+ {
+  "id": "foundation-01623",
+  "batch": "en",
+  "text": "I often read books",
+  "heard": "I often read books.",
+  "start": 22.669,
+  "end": 24.786
+ },
+ {
+  "id": "foundation-01627",
+  "batch": "en",
+  "text": "I sometimes cook at home",
+  "heard": "I sometimes cook at home.",
+  "start": 24.786,
+  "end": 26.925
+ },
+ {
+  "id": "foundation-01637",
+  "batch": "en",
+  "text": "Do you usually study at home?",
+  "heard": "Do you usually study at home?",
+  "start": 26.925,
+  "end": 29.393
+ },
+ {
+  "id": "foundation-01639",
+  "batch": "en",
+  "text": "Yes. I usually study at home.",
+  "heard": "Yes, I usually study at home.",
+  "start": 29.393,
+  "end": 32.262
+ },
+ {
+  "id": "foundation-01655",
+  "batch": "en",
+  "text": "I study before work",
+  "heard": "I study before work.",
+  "start": 32.262,
+  "end": 34.49
+ },
+ {
+  "id": "foundation-02142",
+  "batch": "en",
+  "text": "It is three forty-five",
+  "heard": "It is 345.",
+  "start": 34.49,
+  "end": 36.742
+ },
+ {
+  "id": "foundation-02148",
+  "batch": "en",
+  "text": "Is it three fifteen?",
+  "heard": "Is it 315?",
+  "start": 36.742,
+  "end": 38.613
+ },
+ {
+  "id": "foundation-02150",
+  "batch": "en",
+  "text": "Yes. It is three fifteen.",
+  "heard": "Yes, it is 315.",
+  "start": 38.613,
+  "end": 41.091
+ },
+ {
+  "id": "foundation-02168",
+  "batch": "en",
+  "text": "I cook at seven p.m.",
+  "heard": "I cook at 7 p .m.",
+  "start": 41.091,
+  "end": 43.304
+ },
+ {
+  "id": "foundation-02307",
+  "batch": "en",
+  "text": "He is running",
+  "heard": "He is running.",
+  "start": 43.304,
+  "end": 44.889
+ },
+ {
+  "id": "foundation-02311",
+  "batch": "en",
+  "text": "She is taking a shower",
+  "heard": "She is taking a shower.",
+  "start": 44.889,
+  "end": 46.877
+ },
+ {
+  "id": "foundation-02317",
+  "batch": "en",
+  "text": "Are you studying English?",
+  "heard": "Are you studying English?",
+  "start": 46.877,
+  "end": 48.963
+ },
+ {
+  "id": "foundation-02319",
+  "batch": "en",
+  "text": "Yes. I am studying English.",
+  "heard": "Yes, I am studying English.",
+  "start": 48.963,
+  "end": 51.558
+ },
+ {
+  "id": "foundation-02856",
+  "batch": "en",
+  "text": "The bank is straight ahead",
+  "heard": "The bank is straight ahead.",
+  "start": 51.558,
+  "end": 53.634
+ },
+ {
+  "id": "foundation-02875",
+  "batch": "en",
+  "text": "Stop here, please",
+  "heard": "Stop here, please.",
+  "start": 53.634,
+  "end": 55.346
+ },
+ {
+  "id": "foundation-02885",
+  "batch": "en",
+  "text": "Come here, please",
+  "heard": "Come here, please.",
+  "start": 55.346,
+  "end": 57.018
+ },
+ {
+  "id": "foundation-02889",
+  "batch": "en",
+  "text": "Don't go now",
+  "heard": "Don't go now.",
+  "start": 57.018,
+  "end": 58.476
+ },
+ {
+  "id": "foundation-02893",
+  "batch": "en",
+  "text": "Let's go home",
+  "heard": "Let's go home.",
+  "start": 58.476,
+  "end": 59.99
+ },
+ {
+  "id": "foundation-02946",
+  "batch": "en",
+  "text": "Tea, please",
+  "heard": "Tea, please.",
+  "start": 59.99,
+  "end": 61.456
+ },
+ {
+  "id": "foundation-02962",
+  "batch": "en",
+  "text": "Are you tired?",
+  "heard": "Are you tired?",
+  "start": 61.456,
+  "end": 62.983
+ },
+ {
+  "id": "foundation-02984",
+  "batch": "en",
+  "text": "Do you study because you like English?",
+  "heard": "Do you study because you like English?",
+  "start": 62.983,
+  "end": 65.558
+ },
+ {
+  "id": "foundation-03060",
+  "batch": "en",
+  "text": "Help me, please",
+  "heard": "Help me please.",
+  "start": 65.558,
+  "end": 67.079
+ },
+ {
+  "id": "foundation-03068",
+  "batch": "en",
+  "text": "I see her",
+  "heard": "I see her.",
+  "start": 67.079,
+  "end": 68.498
+ },
+ {
+  "id": "foundation-03076",
+  "batch": "en",
+  "text": "I see them",
+  "heard": "I see them.",
+  "start": 68.498,
+  "end": 69.984
+ },
+ {
+  "id": "foundation-03123",
+  "batch": "en",
+  "text": "He was at home",
+  "heard": "He was at home.",
+  "start": 69.984,
+  "end": 71.614
+ },
+ {
+  "id": "foundation-03127",
+  "batch": "en",
+  "text": "She was tired",
+  "heard": "She was tired.",
+  "start": 71.614,
+  "end": 73.282
+ },
+ {
+  "id": "foundation-03131",
+  "batch": "en",
+  "text": "We were at school",
+  "heard": "We were at school.",
+  "start": 73.282,
+  "end": 75.031
+ },
+ {
+  "id": "foundation-03139",
+  "batch": "en",
+  "text": "You were here",
+  "heard": "You were here.",
+  "start": 75.031,
+  "end": 76.588
+ },
+ {
+  "id": "foundation-03145",
+  "batch": "en",
+  "text": "Was he at home?",
+  "heard": "Was he at home?",
+  "start": 76.588,
+  "end": 78.226
+ },
+ {
+  "id": "foundation-03147",
+  "batch": "en",
+  "text": "Yes. He was at home.",
+  "heard": "Yes, he was at home.",
+  "start": 78.226,
+  "end": 80.302
+ },
+ {
+  "id": "foundation-03194",
+  "batch": "en",
+  "text": "Were you here?",
+  "heard": "Were you here?",
+  "start": 80.302,
+  "end": 81.756
+ },
+ {
+  "id": "foundation-03461",
+  "batch": "en",
+  "text": "Will she be here?",
+  "heard": "Will she be here?",
+  "start": 81.756,
+  "end": 83.387
+ },
+ {
+  "id": "foundation-03486",
+  "batch": "en",
+  "text": "Were you sick yesterday?",
+  "heard": "Were you sick yesterday?",
+  "start": 83.387,
+  "end": 85.343
+ },
+ {
+  "id": "foundation-03733",
+  "batch": "en",
+  "text": "The year is twenty twenty-six",
+  "heard": "The year is 2026.",
+  "start": 85.343,
+  "end": 87.843
+ },
+ {
+  "id": "foundation-03761",
+  "batch": "en",
+  "text": "Is your birthday in March?",
+  "heard": "Is your birthday in March?",
+  "start": 87.843,
+  "end": 89.911
+ },
+ {
+  "id": "foundation-03763",
+  "batch": "en",
+  "text": "Yes. My birthday is in March.",
+  "heard": "Yes, my birthday is in March.",
+  "start": 89.911,
+  "end": 92.567
+ },
+ {
+  "id": "foundation-03876",
+  "batch": "en",
+  "text": "The sun is hot",
+  "heard": "The sun is hot.",
+  "start": 92.567,
+  "end": 94.423
+ },
+ {
+  "id": "foundation-03880",
+  "batch": "en",
+  "text": "The moon is white",
+  "heard": "The moon is white.",
+  "start": 94.423,
+  "end": 96.278
+ },
+ {
+  "id": "foundation-03896",
+  "batch": "en",
+  "text": "Is the sun hot?",
+  "heard": "Is the sun hot?",
+  "start": 96.278,
+  "end": 97.988
+ },
+ {
+  "id": "foundation-03898",
+  "batch": "en",
+  "text": "Yes. The sun is hot.",
+  "heard": "Yes, the sun is hot.",
+  "start": 97.988,
+  "end": 100.198
+ },
+ {
+  "id": "foundation-04352",
+  "batch": "en",
+  "text": "I need the internet",
+  "heard": "I need the internet.",
+  "start": 100.198,
+  "end": 102.01
+ },
+ {
+  "id": "foundation-04750",
+  "batch": "en",
+  "text": "They are a couple",
+  "heard": "They are a couple.",
+  "start": 102.01,
+  "end": 103.679
+ },
+ {
+  "id": "foundation-04825",
+  "batch": "en",
+  "text": "Africa is a continent",
+  "heard": "Africa is a continent.",
+  "start": 103.679,
+  "end": 105.786
+ },
+ {
+  "id": "foundation-04928",
+  "batch": "en",
+  "text": "Are you Mozambican?",
+  "heard": "Are you Mozambican?",
+  "start": 105.786,
+  "end": 107.48
+ }
+]

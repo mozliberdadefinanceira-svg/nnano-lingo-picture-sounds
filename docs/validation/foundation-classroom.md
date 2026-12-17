@@ -34,3 +34,8 @@
 - Verificação móvel 360×800 com conta temporária admin e gravações reais: resultado registado após a execução final.
 - O navegador de teste não tem microfone físico: as respostas são escritas. A qualidade auditiva e o reconhecimento no telemóvel do dono continuam a exigir escuta/teste humano.
 - Nada publicado nem implantado no Cloudflare por esta alteração.
+
+## Correções de 17/12/2026 (Classes 4–7)
+- 34 exemplos gerados com inglês errado receberam frases escritas à mão em `lessons/teaching-polish` (`correctedExamples`); as perguntas de diálogo passam a tratar negativas, modais, verbos compostos e orações com vírgula, e a tradução da pergunta usa a segunda pessoa.
+- Gravadas só as falas novas: 207 textos (359 chaves) em três blocos Sulafat (`foundation-corrections-jobs.json`, 0,56 créditos); nenhuma gravação anterior foi substituída. Catálogo: `src/lib/voice-pack-corrections.json`.
+- Limites medidos pelas pausas reais do ficheiro e cada fala transcrita isoladamente (`foundation-corrections-measurements.json`); um limite errado ("Queres leite?/Queres sumo?") foi corrigido antes de empacotar. Sem escuta humana.
