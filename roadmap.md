@@ -1,10 +1,11 @@
 ## Pedido de 17/12/2026 (20:18) — computador e definições
-- [ ] Visual próprio no computador, mantendo o telemóvel: menu lateral, Início em grade e painel de progresso.
-- [ ] Aulas, Teacher Nano, jogos, diálogos e Definições adaptados ao computador; atalhos 1–4 e Enter.
-- [ ] Definições mais curtas, com plano em uma linha, controlos por interruptor e microfone/WhatsApp em “Mais”.
-- [ ] Notificações: estado confirmado, um interruptor, opções esbatidas ao desligar e teste discreto.
-- [ ] Convite de notificações pequeno e flutuante; some ao ativar, recusar ou dispensar.
-- [ ] Testes automáticos e verificação visual em computador e telemóvel; não publicar sem autorização.
+- [x] Visual próprio no computador, mantendo o telemóvel: menu lateral, Início em grade e painel de progresso.
+- [x] Aulas, Teacher Nano, jogos, diálogos e Definições adaptados ao computador; atalhos 1–4 e Enter.
+- [x] Definições mais curtas, com plano em uma linha, controlos por interruptor e microfone/WhatsApp em “Mais”.
+- [x] Notificações: estado confirmado, um interruptor, opções esbatidas ao desligar e teste discreto; teste envia só para aparelhos da própria conta.
+- [x] Convite de notificações pequeno e flutuante; some ao ativar, recusar ou dispensar.
+- [x] Verificação visual em computador e telemóvel: Início, Definições, Teacher, Diálogos e Jogos; sem erros nem rolagem lateral. Testes focados: 23 passam.
+- [x] Suite completa: 1.219 testes passam, 7 ignorados, 0 falhas; abertura de aula no computador também verificada. Não publicado, como pedido.
 
 ## Pedido de 17/12/2026 (15:31) — Classes 8–16 no modelo da primeira aula
 - [x] Classe 8: igual às Classes 2–7 (pronúncia para todos os itens, frases, provinha e conversa), em português; nenhuma fala nova foi precisa.

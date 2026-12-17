@@ -753,6 +753,8 @@ body { font-family: var(--font-sans); }
   .desktop-account-avatar { display: grid; width: 38px; height: 38px; flex-shrink: 0; place-items: center; border-radius: 12px; background: var(--secondary); color: var(--primary); font-weight: 850; }
   .desktop-account strong { font-size: 13px; }
   .desktop-account small { display: block; margin-top: 2px; color: var(--muted-foreground); font-size: 11px; }
+  .install-banner { width: calc(100% - 264px); margin-left: 264px; }
+  .install-banner > div { max-width: none; padding-inline: 12px; }
   .desktop-main { width: calc(100% - 264px); max-width: none; min-height: 100dvh; margin-left: 264px; padding: 30px 36px 44px !important; }
   .desktop-page { width: 100%; max-width: 1380px; margin-inline: auto; }
   .desktop-shell-full .desktop-main { height: 100dvh; min-height: 0; overflow: hidden; }

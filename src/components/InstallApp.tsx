@@ -36,7 +36,7 @@ export function InstallBanner() {
   const [open, setOpen] = useState(false);
   if (standalone) return null;
   return <>
-    <div className="sticky top-0 z-40 border-b border-primary/25 bg-card/95 px-3 py-2 backdrop-blur">
+    <div className="install-banner sticky top-0 z-40 border-b border-primary/25 bg-card/95 px-3 py-2 backdrop-blur">
       <div className="mx-auto flex max-w-md items-center justify-between gap-3"><span className="flex min-w-0 items-center gap-2 text-sm font-bold"><Smartphone className="size-5 shrink-0 text-primary" />NanoLingo no teu aparelho</span><Button size="sm" onClick={() => setOpen(true)}><Download />Instalar</Button></div>
     </div>
     <Dialog open={open} onOpenChange={setOpen}><DialogContent className="max-h-[90dvh] w-[calc(100%-2rem)] max-w-md overflow-y-auto pt-10"><DialogTitle className="sr-only">Instalar NanoLingo</DialogTitle><DialogDescription className="sr-only">Adicionar o aplicativo à tela de início.</DialogDescription><InstallInvitation onContinue={() => setOpen(false)} /></DialogContent></Dialog>
