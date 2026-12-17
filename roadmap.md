@@ -7,7 +7,9 @@
 - [x] Pagamento verificado com aluno e administrador de teste: dados fictícios guardados em Administração › Pagamentos, plano Básico → M-Pesa → comprovativo (texto + imagem) → "à espera da aprovação" → aprovação na Administração → plano Básico 3 meses + 10 Lilas. Dados fictícios removidos. A análise automática do comprovativo não corre sem OPENAI_API_KEY.
 - [x] mozliberdadefinanceira@gmail.com: papel de administrador e plano Avançado com todas as classes, sem data de fim.
 - [x] App instalada: passa a procurar a versão nova sempre que volta ao primeiro plano ou recupera a rede, e recarrega uma vez na versão nova ao mudar de página ou em segundo plano (nunca a meio de uma aula).
-- [ ] Este projeto nunca foi publicado: nnanolingo.lovable.app pertence ao projeto antigo e não recebe nada daqui. Publicar este projeto e reinstalar a app a partir do novo link (ou apontar o domínio para aqui).
+- [x] Causa das aulas antigas: este projeto nunca tinha sido publicado e nnanolingo.lovable.app pertence ao projeto antigo. Publicado em 17/12/2026 em https://nnano-lingo-picture-sounds.lovable.app; o site abre e a parte instalável fica ativa (183 ficheiros guardados).
+- [ ] Dono: instalar de novo a app a partir do novo link (a instalada do link antigo nunca recebe esta versão). A troca automática para uma versão futura só se confirma na próxima publicação, num telemóvel.
+- [ ] A imagem de comprovativo de teste (68 bytes) ficou na pasta privada de comprovativos: o aluno não a pode apagar e não há ferramenta de remoção aqui.
 - [ ] Traduções portuguesas geradas ainda estranhas nas Classes 5–7 (ex.: "Isto é homem", "Este é o meu cabeça", "O local escola fica perto…", "A profissão dela é professor", "Tens um milhão livros"); não foram pedidas, aguardam decisão do dono.
 - [ ] Reintroduzir os dados reais de pagamento e preços em Administração › Pagamentos (dono).
 
