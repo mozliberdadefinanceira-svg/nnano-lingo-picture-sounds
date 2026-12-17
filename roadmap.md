@@ -1,12 +1,16 @@
 ## Importação para este projeto (ZIP nnanolingo-main + site nnanolingo.lovable.app) — 17/12/2026
 - [x] Código, telas, documentos, regras e pendências copiados; ligação ao servidor do projeto antigo removida.
 - [x] Imagens e áudios (646 ficheiros, 669 MB) trazidos de nnanolingo.lovable.app e guardados neste projeto; tamanhos conferidos um a um.
-- [x] Página de vendas, entrada (marcada como demonstração) e página do aluno abrem na pré-visualização.
-- [x] Testes do projeto original executados aqui: 1.197 passam, 7 ignorados, 1 falha.
-- [ ] Teste que falha (voice-plan: elogio em português espera a voz Francisca e recebe Sulafat); não toquei nessa regra — confirmar com o dono qual voz é a certa.
+- [x] Página de vendas, entrada e página do aluno abrem na pré-visualização.
+- [x] Testes do projeto original executados aqui: 1.198 passam, 7 ignorados.
+- [x] Elogio e "passaste a provinha" em português voltam a usar a Francisca (decisão do dono, 17/12); suite completa: 1.198 passam, 7 ignorados, 0 falham.
+- [ ] Dentro das aulas gravadas numa só voz (Classe 1 e base, Sulafat) o elogio continua Sulafat, como no original e como os testes do original exigem; mudar aí só se o dono confirmar.
 - [x] Lovable Cloud ligado; as 33 alterações de base de dados do ZIP (0000–0032) aplicadas sem mudanças; tabelas e funções conferidas iguais às do original.
 - [x] Pastas privadas de comprovativos e imagens de pagamento criadas; entrada por e-mail/telemóvel ligada com confirmação automática; tarefa de notificações de 15 minutos criada; nova chave de notificações gerada.
 - [x] Configuração (CLOUD_PUBLIC) aponta para o servidor deste projeto; ficheiros de entrada repostos como no original (sem modo demonstração).
+- [x] Aluno novo testado na pré-visualização (17/12): criar conta por e-mail → perguntas de boas-vindas → aula 1.1 completa (12 explicações com áudios Sulafat e da Classe 1, 8 práticas, 16 traduções, provinha 12/12, "Tema conquistado") → sair e entrar de novo num aparelho limpo; progresso guardado na nuvem. Respostas dadas pelo teclado: o ambiente de teste não tem microfone.
+- [x] Planos, Lilas, Teacher Nano, Definições, Convidar, Parceiros, Diálogos e Jogos abrem com conta nova sem erros; Administração recusa quem não é administrador.
+- [ ] Ficaram duas contas de teste (aluno.teste.…@example.com) na base de dados; apagar em Utilizadores quando o dono quiser.
 - [ ] OPENAI_API_KEY: o dono tem de a colocar no campo seguro (Teacher, defesa oral, exame por voz, análise de comprovativos dependem dela).
 - [ ] Conta do dono como admin: criar a conta mozliberdadefinanceira@gmail.com na app e depois atribuir o papel.
 - [ ] Utilizadores e dados: dependem da exportação das tabelas e das contas do projeto original (aguarda o dono).

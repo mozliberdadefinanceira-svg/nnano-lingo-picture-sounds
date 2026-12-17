@@ -25,7 +25,7 @@
   "source": "Cloud email/password (phone-derived addresses), auto-confirm",
   "outcome": "migrate",
   "status": "pending",
-  "next_action": "email/password with auto-confirm enabled and new sign-up verified; existing users need an export (emails and original IDs)"
+  "next_action": "new sign-up, sign-out/sign-in on a clean device and cloud progress sync verified in the browser; existing users still need an export (emails and original IDs)"
  },
  {
   "capability": "authorization",
@@ -102,6 +102,6 @@
   "source": "build, tests, browser",
   "outcome": "pending",
   "status": "pending",
-  "next_action": ""
+  "next_action": "new-learner flow and lesson 1.1 verified by keyboard answers; microphone, Teacher/defense/receipt AI (need OPENAI_API_KEY), admin area and push delivery not verified"
  }
 ]

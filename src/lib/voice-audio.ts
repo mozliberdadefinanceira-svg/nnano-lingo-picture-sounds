@@ -44,8 +44,15 @@ export type VoiceScope = keyof typeof SCOPES | "foundation";
 let scope: VoiceScope | null = null;
 export const setVoiceScope = (next: VoiceScope | null) => { scope = next; };
 export const voiceScope = () => scope;
+// Owner's rule: Portuguese praise and "topic passed" feedback use Francisca; lessons recorded in a single Sulafat voice (a scope) keep that voice.
+const FRANCISCA_FEEDBACK = new Set(["Muito bem. Resposta correta.", "Passaste a provinha. O próximo tema está aberto. Noutro dia terás uma revisão rápida para confirmar que ainda te lembras."]);
 export const voiceClip = (parts: AudioKeyPart[]) => {
  if (parts.some(part => part.voiceRole === "conversation")) return undefined;
+ const only = parts.length === 1 ? parts[0] : undefined;
+ if (!scope && only && only.lang.startsWith("pt") && FRANCISCA_FEEDBACK.has(only.text)) {
+  const praise = VOICE_AUDIO[audioKey(parts)];
+  if (praise) return praise;
+ }
   const scoped = scope === "greetings" ? SCOPES.greetings : undefined;
   if (scope === "foundation") {
     const key = audioKey(parts);
