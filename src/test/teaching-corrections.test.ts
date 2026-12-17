@@ -40,4 +40,24 @@ describe("correções das Classes 4–7 pedidas pelo dono (17/12/2026)", () => {
       expect(voiceClip([{ text, lang }])?.voice, text).toBe("Sulafat");
     }
   });
+  it("traduz os exemplos gerados para português natural, com artigo e género certos", () => {
+    expect(example("6.21", "Head")).toEqual(["This is my head", "Esta é a minha cabeça"]);
+    expect(example("5.12", "Man")).toEqual(["This is a man", "Este é um homem"]);
+    expect(example("7.23", "School")).toEqual(["The school is near my house", "A escola fica perto da minha casa"]);
+    expect(example("7.26", "Teacher")).toEqual(["She is a teacher", "Ela é professora"]);
+    expect(example("4.16", "One million")?.[1]).toBe("Eu tenho um milhão de livros");
+    expect(example("7.31", "Uncle")?.[1]).toBe("Este é o meu tio");
+    expect(example("7.37", "Brazil")?.[1]).toBe("Eu sou do Brasil");
+    expect(example("5.4", "Black")?.[1]).toBe("O meu carro é preto");
+    expect(talk("4.16")[0]?.[1]).toBe("E tu? Tens um milhão de livros?");
+    for (const n of [4, 5, 6, 7]) for (let i = 1; i < 40; i++) for (const item of newLesson(`${n}.${i}`)?.spec.items ?? []) {
+      expect(item.ex?.[1] ?? "", `${n}.${i} ${item.en}`).not.toMatch(/O local |A profissão dela|da minha família|Este é o meu (cabeça|orelha|boca|mão|perna)|milh(ão|ões) livros|^Isto é (homem|mulher|pessoa|bebé)$|Eu sou de (Brasil|Canadá)|na dia/);
+    }
+  });
+  it("as traduções corrigidas estão gravadas com a voz Sulafat", () => {
+    setVoiceScope("foundation");
+    for (const [text, lang] of [["Esta é a minha cabeça", "pt-PT"], ["Ela é professora", "pt-BR"], ["A escola fica perto da minha casa", "pt-PT"], ["Isto é a Europa", "pt-PT"], ["This is my back", "en-US"]] as const) {
+      expect(voiceClip([{ text, lang }])?.voice, text).toBe("Sulafat");
+    }
+  });
 });

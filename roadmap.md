@@ -1,3 +1,10 @@
+## Pedido de 17/12/2026 (15:31) — Classes 8–16 no modelo da primeira aula
+- [ ] Classe 8: igual à primeira classe, como as Classes 2–7 (explicação com comparação e animações → pronúncia → tradução para português → tradução para inglês → provinha no formato existente).
+- [ ] Classes 9–12 (B1): mesma ordem; explicação e quadro (giz) muito mais em inglês, mas inglês muito simples.
+- [ ] Classes 13–16 (B2): mesma ordem; quase tudo em inglês do dia a dia.
+- [ ] O início de cada aula é exatamente como na primeira: explicação com comparação e animações, só depois o resto.
+- [ ] Falas: aproveitar todas as que já existem (ajustando o texto para encaixar); gravar em Sulafat só onde não há fala ou não dá para ajustar.
+
 ## Correções pedidas em 17/12/2026 (12:35 e 12:39)
 - [x] 34 exemplos ingleses com erro nas Classes 4–7 corrigidos (ex.: "She watches television", "I am studying English"); só as falas alteradas foram regravadas em Sulafat.
 - [x] Perguntas de diálogo com erro corrigidas (ex.: "Does she study today?", "Were you here?", "Will she be here?") e traduções dirigidas a quem responde ("E tu? Vais à escola?", "O teu aniversário…"); 207 falas novas (359 chaves), 0,56 créditos, três ficheiros; cada fala foi ouvida por transcrição individual. Sem escuta humana.
@@ -10,7 +17,7 @@
 - [x] Causa das aulas antigas: este projeto nunca tinha sido publicado e nnanolingo.lovable.app pertence ao projeto antigo. Publicado em 17/12/2026 em https://nnano-lingo-picture-sounds.lovable.app; o site abre e a parte instalável fica ativa (183 ficheiros guardados).
 - [ ] Dono: instalar de novo a app a partir do novo link (a instalada do link antigo nunca recebe esta versão). A troca automática para uma versão futura só se confirma na próxima publicação, num telemóvel.
 - [ ] A imagem de comprovativo de teste (68 bytes) ficou na pasta privada de comprovativos: o aluno não a pode apagar e não há ferramenta de remoção aqui.
-- [ ] Traduções portuguesas geradas ainda estranhas nas Classes 5–7 (ex.: "Isto é homem", "Este é o meu cabeça", "O local escola fica perto…", "A profissão dela é professor", "Tens um milhão livros"); não foram pedidas, aguardam decisão do dono.
+- [x] Traduções portuguesas estranhas das Classes 4–7 corrigidas (17/12, 15:18): 137 exemplos e as perguntas/respostas derivadas (artigo e género certos: "Esta é a minha cabeça", "Este é um homem", "A escola fica perto…", "Ela é professora", "um milhão de livros", "Eu sou do Brasil", "O meu carro é preto"); 265 falas novas gravadas em Sulafat (4 ficheiros foundation-sulafat-corrections-pt-3/4/5 e en-2), cada uma conferida por transcrição; nenhuma gravação anterior substituída. Suite: 1.203 passam, 7 ignorados.
 - [ ] Reintroduzir os dados reais de pagamento e preços em Administração › Pagamentos (dono).
 
 ## Importação para este projeto (ZIP nnanolingo-main + site nnanolingo.lovable.app) — 17/12/2026

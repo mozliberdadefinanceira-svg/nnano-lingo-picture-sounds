@@ -1,22 +1,42 @@
 {
- "model": "google/gemini-3.8-flash-tts",
- "voice": "Sulafat",
- "jobs": [
-  {
-   "batch": "pt-1",
-   "id": "speech_55jezt0hfb8ja96febxz92kmwa",
-   "billedMilliCredits": 240
-  },
-  {
-   "batch": "pt-2",
-   "id": "speech_226fd4hy3q9d5bdqyxszk4gyg3",
-   "billedMilliCredits": 222
-  },
-  {
-   "batch": "en",
-   "id": "speech_7s3bn3ed2d83ntv8ggbhc3vhmq",
-   "billedMilliCredits": 98
-  }
- ],
- "totalMilliCredits": 560
+  "model": "google/gemini-3.8-flash-tts",
+  "voice": "Sulafat",
+  "jobs": [
+    {
+      "batch": "pt-1",
+      "id": "speech_55jezt0hfb8ja96febxz92kmwa",
+      "billedMilliCredits": 240
+    },
+    {
+      "batch": "pt-2",
+      "id": "speech_226fd4hy3q9d5bdqyxszk4gyg3",
+      "billedMilliCredits": 222
+    },
+    {
+      "batch": "en",
+      "id": "speech_7s3bn3ed2d83ntv8ggbhc3vhmq",
+      "billedMilliCredits": 98
+    },
+    {
+      "batch": "pt-3",
+      "id": "speech_4kcrd6vvh180xtcxafchdnk18n"
+    },
+    {
+      "batch": "pt-4",
+      "id": "speech_2az7ee5kg08g4ahzw9w9kpf96x"
+    },
+    {
+      "batch": "pt-5",
+      "id": "speech_42yhjre6f187d9gdx589n23245"
+    },
+    {
+      "batch": "pt-5 (Isto é a Europa)",
+      "id": "speech_7pmd1402c494b8rakk365ynr35"
+    },
+    {
+      "batch": "en-2",
+      "id": "speech_13z9vswksp9zwv5y1rcrj42ny8"
+    }
+  ],
+  "totalMilliCredits": 560
 }

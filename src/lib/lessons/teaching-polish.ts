@@ -24,7 +24,19 @@ const correctedExamples: Record<string, Pair> = {
   '7.5:twenty twenty-six': ['The year is twenty twenty-six', 'O ano é dois mil e vinte e seis'], '7.6:in march': ['My birthday is in March', 'O meu aniversário é em março'], '7.6:on monday': ['I work on Monday', 'Eu trabalho na segunda-feira'],
   '7.10:sun': ['The sun is hot', 'O sol é quente'], '7.10:moon': ['The moon is white', 'A lua é branca'], '7.22:internet': ['I need the internet', 'Eu preciso da internet'],
   '7.33:couple': ['They are a couple', 'Eles são um casal'], '7.35:continent': ['Africa is a continent', 'África é um continente'],
+  '4.10:day': ['I work every day', 'Eu trabalho todos os dias'], '4.10:week': ['I work every week', 'Eu trabalho todas as semanas'], '4.10:month': ['I work every month', 'Eu trabalho todos os meses'], '4.10:weekend': ['I cook on the weekend', 'Eu cozinho no fim de semana'],
+  '4.15:two point five': ['The number is two point five', 'O número é dois vírgula cinco'],
+  '5.12:man': ['This is a man', 'Este é um homem'], '5.12:woman': ['This is a woman', 'Esta é uma mulher'], '5.12:person': ['This is a person', 'Esta é uma pessoa'], '5.12:baby': ['This is a baby', 'Este é um bebé'],
+  '6.23:back': ['This is my back', 'Estas são as minhas costas'],
+  '7.7:second': ['Wait one second, please', 'Espera um segundo, por favor'], '7.7:year': ['A year has twelve months', 'Um ano tem doze meses'],
+  '7.11:ground': ['This is the ground', 'Isto é o chão'], '7.29:book': ['I read books', 'Eu leio livros'],
 };
+/** Portuguese nouns that take uma / a / minha; every other generated noun is masculine. */
+const feminine = new Set(['cabeça', 'orelha', 'boca', 'mão', 'perna', 'escola', 'igreja', 'farmácia', 'loja', 'padaria', 'rua', 'estrada', 'praia', 'esquadra', 'camisa', 'camiseta', 'saia', 'mochila', 'batata', 'cebola', 'manga', 'goiaba', 'papaia', 'banana', 'melancia', 'esquina', 'estrela', 'montanha', 'colina', 'cheia', 'seca', 'folha', 'semente', 'sala de estar', 'sala de jantar', 'varanda', 'chávena', 'caneca', 'colher', 'frigideira', 'chaleira', 'concha', 'bacia', 'televisão', 'bateria', 'câmara', 'borracha', 'província', 'cidade', 'aldeia', 'tia', 'sobrinha', 'namorada', 'cunhada', 'mulheres']);
+const a = (pt: string) => feminine.has(pt) ? 'uma' : 'um';
+/** "She is a…" needs the feminine name of the job. */
+const herJob: Record<string, string> = { teacher: 'professora', doctor: 'médica', nurse: 'enfermeira', cook: 'cozinheira', farmer: 'agricultora', vendor: 'vendedora de rua', salesperson: 'vendedora de loja', mechanic: 'mecânica', engineer: 'engenheira', employer: 'empregadora', employee: 'empregada', politician: 'política' };
+const fromCountry: Record<string, string> = { Brasil: 'do Brasil', Canadá: 'do Canadá' };
 function exampleFor(lesson: LessonSpec, item: ItemSpec): Pair {
   const en = item.en.toLowerCase(), pt = primaryMeaning(item);
   const corrected = correctedExamples[`${lesson.id}:${en}`];
@@ -36,27 +48,28 @@ function exampleFor(lesson: LessonSpec, item: ItemSpec): Pair {
   if (/^7\.[34]$/.test(lesson.id) && ordinalDays[en]) return [`My birthday is on December ${en}`, `O meu aniversário é no dia ${ordinalDays[en]} de dezembro`];
   if (/^7\.[12]$/.test(lesson.id)) return [`My birthday is in ${item.en}`, `O meu aniversário é em ${pt}`];
   if (/^4\.(9|10)$/.test(lesson.id) && /day$/.test(en)) return [`I work on ${item.en}`, `Eu trabalho ${en === 'saturday' || en === 'sunday' ? 'no' : 'na'} ${pt}`];
-  if (/^4\.(11|12|13|14|15|16)$/.test(lesson.id)) return [`I have ${en} books`, `Eu tenho ${pt} livros`];
-  if (/^4\.(17|18|19)$/.test(lesson.id) || /^7\.(15|16)$/.test(lesson.id)) return [`I want ${countable.has(en) ? /^[aeiou]/.test(en) ? 'an ' : 'a ' : ''}${en}`, `Eu quero ${pt}`];
-  if (/^5\.[45]$/.test(lesson.id)) return [`My car is ${en}`, `A cor do meu carro é ${pt}`];
-  if (/^5\.(14|15|16)$/.test(lesson.id)) return [`I have ${/s$/.test(en) ? '' : 'a '}${en}`, `Eu tenho ${pt}`];
+  if (/^4\.(11|12|13|14|15|16)$/.test(lesson.id)) return [`I have ${en} books`, `Eu tenho ${pt}${lesson.id === '4.16' ? ' de' : ''} livros`];
+  if (/^4\.(17|18|19)$/.test(lesson.id) || /^7\.(15|16)$/.test(lesson.id)) return [`I want ${countable.has(en) ? /^[aeiou]/.test(en) ? 'an ' : 'a ' : ''}${en}`, `Eu quero ${countable.has(en) ? `${a(pt)} ` : ''}${pt}`];
+  if (/^5\.[45]$/.test(lesson.id)) return [`My car is ${en}`, `O meu carro é ${pt}`];
+  if (/^5\.(14|15|16)$/.test(lesson.id)) return [`I have ${/s$/.test(en) && en !== 'dress' ? '' : 'a '}${en}`, `Eu tenho ${/s$/.test(pt) ? '' : `${a(pt)} `}${pt}`];
   if (/^5\.(17|18)$/.test(lesson.id)) return [`I go to work by ${en}`, `Eu vou para o trabalho de ${pt}`];
   if (/^6\.(24|25)$/.test(lesson.id)) return [`I am ${en} today`, `Hoje estou ${pt}`];
-  if (/^6\.(21|22|23)$/.test(lesson.id)) return [`This is my ${en}`, `Este é o meu ${pt}`];
+  if (/^6\.(21|22|23)$/.test(lesson.id)) return [`This is my ${en}`, `${feminine.has(pt) ? 'Esta é a minha' : 'Este é o meu'} ${pt}`];
   if (/^7\.[89]$/.test(lesson.id)) return [`There is ${/^[aeiou]/.test(en) ? 'an' : 'a'} ${en} in the yard`, `Há ${/^(cow|goat|sheep)$/.test(en) ? 'uma' : 'um'} ${pt} no quintal`];
-  if (/^7\.(26|27|28)$/.test(lesson.id)) return [`She is ${/^[aeiou]/.test(en) ? 'an' : 'a'} ${en}`, `A profissão dela é ${pt}`];
-  if (/^7\.(23|24|25)$/.test(lesson.id)) return [`The ${en} is near my house`, `O local ${pt} fica perto da minha casa`];
+  if (/^7\.(26|27|28)$/.test(lesson.id)) return [`She is ${/^[aeiou]/.test(en) ? 'an' : 'a'} ${en}`, `Ela é ${herJob[en] ?? pt}`];
+  if (/^7\.(23|24|25)$/.test(lesson.id)) return [`The ${en} is near my house`, `${feminine.has(pt) ? 'A' : 'O'} ${pt} fica perto da minha casa`];
   if (/^7\.(12)$/.test(lesson.id)) return [`It is ${en} today`, `Hoje o tempo está ${pt}`];
   if (existing) return [existing[0], existing[1]];
   if (item.en.trim().split(/\s+/).length > 2) return [item.en, item.pt];
-  if (lesson.id === '7.35') return [`This is ${item.en}`, `Isto é ${pt}`];
-  if (/^7\.(37)$/.test(lesson.id)) return [`I am from ${item.en === 'United States' ? 'the ' : ''}${item.en}`, `Eu sou de ${item.pt.split(',')[0] ?? item.pt}`];
+  if (lesson.id === '7.35') return [`This is ${item.en}`, `Isto é a ${item.pt}`];
+  if (/^7\.(37)$/.test(lesson.id)) return [`I am from ${item.en === 'United States' ? 'the ' : ''}${item.en}`, `Eu sou ${fromCountry[item.pt] ?? `de ${item.pt}`}`];
   if (lesson.id === '7.38') return [['english','portuguese'].includes(en) ? `I speak ${item.en}` : `I am ${item.en}`, ['english','portuguese'].includes(en) ? `Eu falo ${pt}` : `Eu sou ${pt}`];
   if (lesson.id === '7.33' && ['single','married'].includes(en)) return [`I am ${en}`, `Eu sou ${pt}`];
   if (lesson.id === '7.32' && en === 'wife') return ['This is my wife', 'Esta é a minha esposa'];
-  if (/^7\.(31|32|33|34)$/.test(lesson.id)) return [`This is my ${en}`, `Esta pessoa é ${pt} da minha família`];
-  if ((/s$/.test(en) || /^(men|women|children|people|teeth|feet|scissors)$/.test(en)) && !/^(glass|grass|boss)$/.test(en)) return [`These are ${en}`, `Estes são ${pt}`];
-  return [`This is ${/^(grass|rain|sand|ground|hair|internet|lightning|thunder|glue|paper|music)$/.test(en) ? '' : /s$/.test(en) ? '' : /^[aeiou]/.test(en) ? 'an ' : 'a '}${en}`, `Isto é ${pt}`];
+  if (/^7\.(31|32|33|34)$/.test(lesson.id)) return [`This is my ${en}`, `${feminine.has(pt) ? 'Esta é a minha' : 'Este é o meu'} ${pt}`];
+  if ((/s$/.test(en) || /^(men|women|children|people|teeth|feet|scissors)$/.test(en)) && !/^(glass|grass|boss)$/.test(en)) return [`These are ${en}`, `${feminine.has(pt) ? 'Estas' : 'Estes'} são ${pt}`];
+  const mass = /^(grass|rain|sand|ground|hair|internet|lightning|thunder|glue|paper|music)$/.test(en);
+  return [`This is ${mass || /s$/.test(en) ? '' : /^[aeiou]/.test(en) ? 'an ' : 'a '}${en}`, `Isto é ${/^(grass|rain|sand|glue)$/.test(en) || /s$/.test(en) ? '' : `${a(pt)} `}${pt}`];
 }
 function usageFor(lesson: LessonSpec, item: ItemSpec, example: Pair) {
   const en = item.en.toLowerCase();
