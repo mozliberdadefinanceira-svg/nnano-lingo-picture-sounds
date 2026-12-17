@@ -232,6 +232,13 @@
       "when": 1797505774676,
       "tag": "0032_premium_annual_plan",
       "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "7",
+      "when": 1797542447406,
+      "tag": "0033_restrict_lilas_settings_read_to_active_prices",
+      "breakpoints": true
     }
   ]
 }

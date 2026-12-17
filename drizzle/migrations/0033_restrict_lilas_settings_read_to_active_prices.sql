@@ -1,0 +1,2 @@
+ALTER POLICY "Students read Lilas prices" ON public.lilas_settings USING (id = 1 AND (SELECT auth.uid()) IS NOT NULL);
+COMMENT ON POLICY "Students read Lilas prices" ON public.lilas_settings IS 'Signed-in learners read only the active singleton price configuration; administrator update rules remain unchanged.';
