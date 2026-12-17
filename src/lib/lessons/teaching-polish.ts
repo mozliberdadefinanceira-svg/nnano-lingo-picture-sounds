@@ -10,8 +10,25 @@ const connectorExamples: Record<string, Pair> = {
 const ordinalDays: Record<string, number> = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10, eleventh: 11, twelfth: 12, thirteenth: 13, fourteenth: 14, fifteenth: 15, sixteenth: 16, seventeenth: 17, eighteenth: 18, nineteenth: 19, twentieth: 20, 'twenty-first': 21, thirtieth: 30, 'thirty-first': 31 };
 const primaryMeaning = (item: ItemSpec) => item.pt.split(',')[0]?.toLowerCase() ?? item.pt.toLowerCase();
 const countable = new Set(['egg', 'potato', 'tomato', 'onion', 'banana', 'mango', 'coconut', 'cashew', 'lemon', 'avocado', 'guava', 'papaya', 'pineapple', 'watermelon']);
+/** Hand-written examples for items the generic "This is a…" pattern cannot express (verb forms, adverbs, times, commands, pronouns). */
+const correctedExamples: Record<string, Pair> = {
+  '4.5:she watches': ['She watches television', 'Ela assiste televisão'], '4.5:he goes': ['He goes to school', 'Ele vai à escola'], '4.5:she has': ['She has a car', 'Ela tem um carro'], '4.5:he does': ['He does the work', 'Ele faz o trabalho'],
+  '4.7:usually': ['I usually study at home', 'Eu normalmente estudo em casa'], '4.7:often': ['I often read books', 'Eu leio livros muitas vezes'], '4.7:sometimes': ['I sometimes cook at home', 'Eu às vezes cozinho em casa'],
+  '4.8:before': ['I study before work', 'Eu estudo antes do trabalho'],
+  '5.2:three fifteen': ['It is three fifteen', 'São três e quinze'], '5.2:three forty-five': ['It is three forty-five', 'São três e quarenta e cinco'], '5.3:seven p.m.': ['I cook at seven p.m.', 'Eu cozinho às sete da noite'],
+  '5.7:studying': ['I am studying English', 'Eu estou a estudar inglês'], '5.7:running': ['He is running', 'Ele está a correr'], '5.7:taking': ['She is taking a shower', 'Ela está a tomar banho'],
+  '6.6:straight ahead': ['The bank is straight ahead', 'O banco fica em frente'],
+  '6.7:stop': ['Stop here, please', 'Para aqui, por favor'], '6.7:come here': ['Come here, please', 'Vem aqui, por favor'], "6.7:don't go": ["Don't go now", 'Não vás agora'], "6.7:let's go": ["Let's go home", 'Vamos para casa'],
+  '6.15:me': ['Help me, please', 'Ajuda-me, por favor'], '6.15:her': ['I see her', 'Eu vejo-a'], '6.15:them': ['I see them', 'Eu vejo-os'],
+  '6.17:he was': ['He was at home', 'Ele estava em casa'], '6.17:she was': ['She was tired', 'Ela estava cansada'], '6.17:we were': ['We were at school', 'Nós estávamos na escola'], '6.17:you were': ['You were here', 'Tu estavas aqui'],
+  '7.5:twenty twenty-six': ['The year is twenty twenty-six', 'O ano é dois mil e vinte e seis'], '7.6:in march': ['My birthday is in March', 'O meu aniversário é em março'], '7.6:on monday': ['I work on Monday', 'Eu trabalho na segunda-feira'],
+  '7.10:sun': ['The sun is hot', 'O sol é quente'], '7.10:moon': ['The moon is white', 'A lua é branca'], '7.22:internet': ['I need the internet', 'Eu preciso da internet'],
+  '7.33:couple': ['They are a couple', 'Eles são um casal'], '7.35:continent': ['Africa is a continent', 'África é um continente'],
+};
 function exampleFor(lesson: LessonSpec, item: ItemSpec): Pair {
   const en = item.en.toLowerCase(), pt = primaryMeaning(item);
+  const corrected = correctedExamples[`${lesson.id}:${en}`];
+  if (corrected) return corrected;
   const existing = lesson.combos.find(([text]) => text.toLowerCase().includes(en));
   if (en === 'read' && lesson.id === '4.1') return ['I read books', 'Eu leio livros'];
   if (verbExamples[en] && /^4\.[123]$/.test(lesson.id)) return verbExamples[en];
@@ -33,7 +50,7 @@ function exampleFor(lesson: LessonSpec, item: ItemSpec): Pair {
   if (existing) return [existing[0], existing[1]];
   if (item.en.trim().split(/\s+/).length > 2) return [item.en, item.pt];
   if (lesson.id === '7.35') return [`This is ${item.en}`, `Isto é ${pt}`];
-  if (/^7\.(37)$/.test(lesson.id)) return [`I am from ${item.en === 'United States' ? 'the ' : ''}${item.en}`, `Eu sou de ${pt}`];
+  if (/^7\.(37)$/.test(lesson.id)) return [`I am from ${item.en === 'United States' ? 'the ' : ''}${item.en}`, `Eu sou de ${item.pt.split(',')[0] ?? item.pt}`];
   if (lesson.id === '7.38') return [['english','portuguese'].includes(en) ? `I speak ${item.en}` : `I am ${item.en}`, ['english','portuguese'].includes(en) ? `Eu falo ${pt}` : `Eu sou ${pt}`];
   if (lesson.id === '7.33' && ['single','married'].includes(en)) return [`I am ${en}`, `Eu sou ${pt}`];
   if (lesson.id === '7.32' && en === 'wife') return ['This is my wife', 'Esta é a minha esposa'];
@@ -53,23 +70,49 @@ function usageFor(lesson: LessonSpec, item: ItemSpec, example: Pair) {
   if (/^6\.(24|25)$/.test(lesson.id)) return `Usa ${en} para descrever como te sentes. Em inglês, usa am/is/are, não have: ${example[0]}.`;
   return `Usa ${item.en} quando falas de ${primaryMeaning(item)} no tema ${lesson.title.toLowerCase()}. Insere a palavra numa frase: ${example[0]}. Repara na ordem das palavras e no artigo ou preposição do exemplo.`;
 }
-const clean = (text: string) => text.replace(/[.!]$/, '');
+// Keep the period of a.m./p.m.; only the sentence's own final mark is removed.
+const clean = (text: string) => /\b[ap]\.m\.$/.test(text) ? text : text.replace(/[.!]$/, '');
+/** Question forms address the listener: I → you, my → your. */
+const toYouEn = (text: string) => text.replace(/\bI am\b/g, 'you are').replace(/\bI\b/g, 'you').replace(/\bmy\b/g, 'your');
+const youVerbs: Record<string, string> = { vou: 'vais', como: 'comes', escrevo: 'escreves', durmo: 'dormes', brinco: 'brincas', vejo: 'vês', trabalho: 'trabalhas', bebo: 'bebes', tenho: 'tens', quero: 'queres', estou: 'estás', sou: 'és', falo: 'falas', moro: 'moras', preciso: 'precisas', sei: 'sabes', estava: 'estavas', estudo: 'estudas', gosto: 'gostas', leio: 'lês', acordo: 'acordas', cozinho: 'cozinhas', tomo: 'tomas', compro: 'compras', pago: 'pagas', venho: 'vens', ouço: 'ouves' };
+const beforeNoun = new Set(['o', 'a', 'os', 'as', 'do', 'da', 'no', 'na', 'ao', 'um', 'uma', 'meu', 'teu']);
+/** Portuguese question to the listener: first-person verbs and possessives become second person (tu). */
+function toYouPt(pt: string) {
+  const words = pt.replace(/^Eu /i, '').replace(/\bvejo-([oa])(s?)\b/i, 'vê-l$1$2').split(' ');
+  const turned = words.map((word, index) => {
+    const lower = word.toLowerCase(), verb = youVerbs[lower], previous = words[index - 1]?.toLowerCase();
+    if (verb && !(previous && beforeNoun.has(previous))) return verb;
+    return lower === 'meu' ? 'teu' : lower === 'meus' ? 'teus' : lower === 'minha' ? 'tua' : lower === 'minhas' ? 'tuas' : word;
+  }).join(' ');
+  return turned.charAt(0).toUpperCase() + turned.slice(1);
+}
+const baseVerb = (verb: string) => verb === 'has' ? 'have' : verb === 'does' ? 'do' : /ies$/.test(verb) ? verb.slice(0, -3) + 'y' : /(ches|shes|xes|oes)$/.test(verb) ? verb.slice(0, -2) : verb.replace(/s$/, '');
 /** Question and answer are connected; no two exercise sentences masquerading as a conversation. */
 function exchange(pair: Pair): Pair[] {
   const [raw, pt] = pair; const en = clean(raw).replace(/^I'm /i, "I am ").replace(/^It's /i, "It is ").replace(/^I'd like /i, "I would like ");
   let question = '', questionPt = '';
-  const personal = en.match(/^I (am|was|can|will|would) (.+)$/i);
+  // A question asks about the first idea only; the answer keeps the whole sentence.
+  const clause = en.split(/, (?:but|so) | and I /)[0] ?? en;
+  const ptClause = clause === en ? pt : pt.split(/, (?:mas|por isso) | e /)[0] ?? pt;
+  const personal = clause.match(/^I (am|was|can|will|would) (.+)$/i);
   const there = en.match(/^There (is|are|was|were) (.+)$/i);
   const subject = en.match(/^(He|She|It|This|That|We|They|The .+?|My .+?) (is|are|was|were) (.+)$/i);
-  if (personal) { question = `${personal[1]?.toLowerCase() === 'am' ? 'Are' : personal[1]?.toLowerCase() === 'was' ? 'Were' : personal[1]} you ${personal[2]}?`; questionPt = `E tu? ${pt.replace(/^Eu /i, '')}?`; }
+  if (personal) { question = `${personal[1]?.toLowerCase() === 'am' ? 'Are' : personal[1]?.toLowerCase() === 'was' ? 'Were' : personal[1]} you ${toYouEn(personal[2] ?? '')}?`; questionPt = `E tu? ${toYouPt(ptClause)}?`; }
   else if (there) { question = `${there[1]} there ${there[2]}?`; questionPt = `${pt}?`; }
-  else if (subject) { question = `${subject[2]} ${subject[1]?.toLowerCase().replace(/^my /, "your ")} ${subject[3]}?`; questionPt = `${pt}?`; }
-  else if (/^I (?!don't|have only)/.test(en) && !en.includes(',')) { question = `Do you ${en.slice(2)}?`; questionPt = `E tu? ${pt.replace(/^Eu /i, '')}?`; }
-  if (/^I don't /i.test(en)) { question = `Do you ${en.slice(8)}?`; questionPt = `E tu? ${pt}?`; }
-  if (/^I can't /i.test(en)) { question = `Can you ${en.slice(8)}?`; questionPt = `E tu? ${pt}?`; }
-  if (/^(We|They) (?!are|were)/i.test(en)) { const verb = en.replace(/^(We|They) /i, ''); question = `Do ${en.startsWith('We') ? 'you' : 'they'} ${verb}?`; questionPt = `${pt}?`; }
-  if (/^(He|She) (?!is|was)/i.test(en)) { const subject = en.slice(0, en.indexOf(' ')); const rest = en.slice(en.indexOf(' ') + 1); const [verb = '', ...tail] = rest.split(' '); const base = verb === 'has' ? 'have' : verb === 'does' ? 'do' : /ies$/.test(verb) ? verb.slice(0,-3)+'y' : /(ches|shes|xes|oes)$/.test(verb) ? verb.slice(0,-2) : verb.replace(/s$/, ''); question = `Does ${subject.toLowerCase()} ${base} ${tail.join(' ')}?`; questionPt = `${pt}?`; }
-  if (question) { const negative = /\bnot\b|n't/.test(en); return [[question.charAt(0).toUpperCase() + question.slice(1), questionPt], [`${negative ? 'No' : 'Yes'}. ${en}.`, `${negative ? 'Não' : 'Sim'}. ${pt}.`]]; }
+  else if (subject) { const mine = /^my /i.test(subject[1] ?? ''); question = `${subject[2]} ${subject[1]?.toLowerCase().replace(/^my /, "your ")} ${subject[3]}?`; questionPt = `${mine ? pt.replace(/\bmeu(s?)\b/, 'teu$1').replace(/\bminha(s?)\b/, 'tua$1') : pt}?`; }
+  else if (/^I (?!don't|can't|wasn't|have only)/.test(en) && !en.includes(',')) { question = `Do you ${toYouEn(en.slice(2))}?`; questionPt = `E tu? ${toYouPt(pt)}?`; }
+  const positivePt = () => toYouPt(pt.replace(/^Eu /i, '').replace(/^não /i, ''));
+  if (/^I don't /i.test(en)) { question = `Do you ${toYouEn(en.slice(8))}?`; questionPt = `E tu? ${positivePt()}?`; }
+  if (/^I can't /i.test(en)) { question = `Can you ${toYouEn(en.slice(8))}?`; questionPt = `E tu? ${positivePt()}?`; }
+  if (/^I wasn't /i.test(en)) { question = `Were you ${toYouEn(en.slice(9))}?`; questionPt = `E tu? ${positivePt()}?`; }
+  if (/^(We|They) (?!are|were)/i.test(en)) { const verb = en.replace(/^(We|They) /i, ''); question = `Do ${en.startsWith('We') ? 'you' : 'they'} ${verb}?`; questionPt = `${en.startsWith('We') ? pt.replace(/^Nós (\S+?)amos\b/, 'Vocês $1am') : pt}?`; }
+  if (/^(He|She) (?!is|was)/i.test(en)) {
+    const subject = en.slice(0, en.indexOf(' ')).toLowerCase(); const rest = en.slice(en.indexOf(' ') + 1); const [verb = '', ...tail] = rest.split(' ');
+    if (verb === "doesn't") { question = `Does ${subject} ${tail.join(' ')}?`; questionPt = `${pt.replace(/ não /, ' ')}?`; }
+    else if (/^(will|can|would|should|must)$/.test(verb)) { question = `${verb} ${subject} ${tail.join(' ')}?`; questionPt = `${pt}?`; }
+    else { question = `Does ${subject} ${[baseVerb(verb), ...tail.map((word, index) => tail[index - 1] === 'and' ? baseVerb(word) : word)].join(' ')}?`; questionPt = `${pt}?`; }
+  }
+  if (question) { const negative = /\bnot\b|n't/.test(en); return [[question.charAt(0).toUpperCase() + question.slice(1), questionPt], [`${negative ? 'No' : 'Yes'}. ${en}${en.endsWith('.') ? '' : '.'}`, `${negative ? 'Não' : 'Sim'}. ${pt}.`]]; }
   if (en.endsWith('?')) {
     if (/How much/i.test(en)) return [[en, pt], ['It is one hundred meticais', 'Custa cem meticais']];
     if (/What time/i.test(en)) return [[en, pt], ["It is seven o'clock", 'São sete horas']];
@@ -80,9 +123,11 @@ function exchange(pair: Pair): Pair[] {
     if (/Does/i.test(en)) return [[en, pt], ['Yes, she does', 'Sim']];
     if (/Where/i.test(en)) return [[en, pt], ['It is near my house', 'Fica perto da minha casa']];
     if (/How was/i.test(en)) return [[en, pt], ['It was good. I studied English', 'Foi bom. Estudei inglês']];
+    const choice = en.match(/^(.+) or .+\?$/), choicePt = pt.match(/^(.+) ou .+\?$/);
+    if (choice && choicePt) return [[en, pt], [`${choice[1]}, please`, `${choicePt[1]}, por favor`]];
   }
   if (/^(Go|Turn|Wait|Don't|Stop)/i.test(en)) return [['Can you help me, please?', 'Podes ajudar-me, por favor?'], [en, pt]];
-  if (/^(A |An |Tea |Coffee )/i.test(en)) return [['What do you want?', 'O que queres?'], [`I want ${en.toLowerCase()}`, `Eu quero ${pt.toLowerCase()}`]];
+  if (/^(A |An |Tea |Coffee )/i.test(en)) return [['What do you want?', 'O que queres?'], [`I want ${en.charAt(0).toLowerCase()}${en.slice(1)}`, `Eu quero ${pt.charAt(0).toLowerCase()}${pt.slice(1)}`]];
   if (/^(It's|It is|Half past|Quarter|Three|Seven)/i.test(en)) return [['What time is it?', 'Que horas são?'], [en, pt]];
   return [['Can you help me, please?', 'Podes ajudar-me, por favor?'], [en, pt]];
 }

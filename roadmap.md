@@ -1,3 +1,11 @@
+## Correções pedidas em 17/12/2026 (12:35 e 12:39)
+- [ ] Corrigir os 34 exemplos ingleses com erro nas Classes 4–7 e regravar só essas falas em Sulafat.
+- [ ] Corrigir as perguntas de diálogo com erro e as suas traduções (E tu? Vais…); regravar só o que mudou.
+- [ ] Apagar as duas contas de teste (aluno.teste…@example.com).
+- [ ] Verificar aula 2.1 até ao fim, envio de comprovativo e aprovação de pagamento.
+- [ ] Investigar e corrigir a causa de o link publicado e a app instalada mostrarem as aulas antigas; aulas novas no lugar certo em Aprender.
+- [ ] Dar papel de administrador a mozliberdadefinanceira@gmail.com e abrir todas as aulas como no original.
+
 ## Importação para este projeto (ZIP nnanolingo-main + site nnanolingo.lovable.app) — 17/12/2026
 - [x] Código, telas, documentos, regras e pendências copiados; ligação ao servidor do projeto antigo removida.
 - [x] Imagens e áudios (646 ficheiros, 669 MB) trazidos de nnanolingo.lovable.app e guardados neste projeto; tamanhos conferidos um a um.

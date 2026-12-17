@@ -14,7 +14,7 @@ import { useEffect, useSyncExternalStore, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { registerOffline } from "../lib/pwa";
+import { applyOfflineUpdate, registerOffline } from "../lib/pwa";
 import { supabase } from "@/integrations/supabase/client";
 import { startCloudSync, stopCloudSync } from "../lib/cloud-sync";
 import { activateLocalAccount, localAccountId, subscribeAccount } from "../lib/local-account";
@@ -144,6 +144,8 @@ function RootComponent() {
   useEffect(() => { void registerOffline().catch(() => undefined); primeSpeechOnFirstTap(); return observeInstallation(); }, []);
   useEffect(() => observeCampaignVisits(), []);
   const pathname = useRouterState({ select: (state) => state.location.pathname });
+  // A newer version is waiting: changing page is the moment that interrupts no lesson or form.
+  useEffect(() => { applyOfflineUpdate(); }, [pathname]);
   const progress = useProgress();
   // Accounts older than the welcome questions have lessons but no profile: they are past onboarding too.
   const hasProfile = !!progress.profile || progress.topicsDone.length > 0;
