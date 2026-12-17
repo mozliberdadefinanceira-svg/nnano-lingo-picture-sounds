@@ -1,0 +1,16 @@
+[
+ {"capability":"code","source":"code archive nnanolingo-main.zip (GitHub mozliberdadefinanceira-svg/nnanolingo)","outcome":"migrate","status":"verified","next_action":"source copied; build OK; sales page, sign-in screen and learner home render"},
+ {"capability":"schema","source":".lovable/migrate-external-project/sql 0000-0027","outcome":"migrate","status":"pending","next_action":"apply the 28 migrations once Lovable Cloud is enabled for this project"},
+ {"capability":"records","source":"none in archive","outcome":"migrate","status":"pending","next_action":"request per-table CSV/JSON exports from the original project's Lovable Cloud"},
+ {"capability":"auth identities","source":"Cloud email/password (phone-derived addresses), auto-confirm","outcome":"migrate","status":"pending","next_action":"needs Cloud plus a users export (emails and original user IDs); passwords do not carry over"},
+ {"capability":"authorization","source":"user_roles + has_role + security-definer RPCs","outcome":"migrate","status":"pending","next_action":"comes with the schema; owner account must then be granted admin"},
+ {"capability":"uploaded file bytes","source":"646 CDN assets (669 MB) fetched from https://nnanolingo.lovable.app","outcome":"migrate","status":"verified","next_action":"646 assets re-uploaded here, sizes matched, pointers and voice-pack URLs rewritten; payment receipts are not in the archive"},
+ {"capability":"external providers","source":"OpenAI own key (OPENAI_API_KEY), Lovable AI Gateway, Web Push (VAPID)","outcome":"preserve","status":"pending","next_action":"needs Cloud; then request OPENAI_API_KEY securely and generate a new VAPID key"},
+ {"capability":"public endpoints","source":"/api/live, /api/teacher-nano, /api/public/cloud/*, /api/public/push/clicked, /api/public/jobs/notifications","outcome":"preserve","status":"pending","next_action":"copied; not exercised (need Cloud)"},
+ {"capability":"callbacks","source":"none detected","outcome":"n/a","status":"verified","next_action":""},
+ {"capability":"webhooks","source":"none detected","outcome":"n/a","status":"verified","next_action":""},
+ {"capability":"schedules","source":"notifications job every 15 minutes","outcome":"migrate","status":"pending","next_action":"recreate after Cloud is enabled"},
+ {"capability":"secrets","source":"OPENAI_API_KEY, VAPID_PRIVATE_KEY, LOVABLE_API_KEY, LOVABLE_CRON_SECRET","outcome":"preserve","status":"pending","next_action":"none set yet"},
+ {"capability":"cutover","source":"https://nnanolingo.lovable.app stays live; nanolingo.ducma.online relays to an earlier copy","outcome":"pending","status":"pending","next_action":"owner decides when to publish here and repoint the external host"},
+ {"capability":"verification","source":"build, tests, browser","outcome":"pending","status":"pending","next_action":""}
+]
