@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mic, Play } from "lucide-react";
+import { ChevronDown, Mic, Play } from "lucide-react";
 import { lastMicTrace, listen, recognitionSupported, isMobileDevice, LISTEN_MESSAGES, type ListenError } from "@/lib/speech";
 import { startRecording, recorderSupported } from "@/lib/mirror";
 
@@ -57,16 +57,19 @@ export function MicCheck({ lang }: { lang: string }) {
   }
 
   return (
-    <section id="microfone" className="mt-8 scroll-mt-6">
-      <h2 className="mb-2 font-bold">Diagnóstico do microfone</h2>
-      <button onClick={run} disabled={running} className="flex w-full items-center justify-center gap-2 rounded-2xl bg-primary py-3 font-bold text-primary-foreground disabled:opacity-60">
-        <Mic className="h-5 w-5" />{running ? "A testar…" : "Testar o microfone"}
-      </button>
-      {running && level > 0 && <div className="mt-2 h-2 overflow-hidden rounded-full bg-muted" aria-hidden="true"><div className="h-full bg-destructive transition-[width] duration-75" style={{ width: `${Math.min(100, level * 100)}%` }} /></div>}
-      {rows && <ul className="mt-3 space-y-2" aria-live="polite">
-        {rows.map((r) => <li key={r.label} className="rounded-2xl bg-card p-3 text-sm"><b>{r.ok === null ? "⏳" : r.ok ? "✅" : "⚠️"} {r.label}</b><p className="text-muted-foreground">{r.detail}</p></li>)}
-      </ul>}
-      {take && !running && <button onClick={() => void new Audio(take).play()} className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl bg-secondary py-2 font-bold text-secondary-foreground"><Play className="h-4 w-4" />Ouvir a minha gravação</button>}
-    </section>
+    <details id="microfone" className="settings-disclosure scroll-mt-6">
+      <summary><span><Mic aria-hidden="true" />Testar o microfone</span><ChevronDown aria-hidden="true" /></summary>
+      <div className="settings-disclosure-content">
+        <p>Verifica a permissão, a ligação e a gravação antes de praticar.</p>
+        <button onClick={run} disabled={running} className="flex w-full items-center justify-center gap-2 rounded-2xl bg-primary px-4 py-3 font-bold text-primary-foreground disabled:opacity-60">
+          <Mic className="h-5 w-5" />{running ? "A testar…" : "Começar teste"}
+        </button>
+        {running && level > 0 && <div className="mt-2 h-2 overflow-hidden rounded-full bg-muted" aria-hidden="true"><div className="h-full bg-destructive transition-[width] duration-75" style={{ width: `${Math.min(100, level * 100)}%` }} /></div>}
+        {rows && <ul className="mt-3 space-y-2" aria-live="polite">
+          {rows.map((r) => <li key={r.label} className="rounded-2xl bg-secondary p-3 text-sm"><b>{r.ok === null ? "⏳" : r.ok ? "✅" : "⚠️"} {r.label}</b><p className="text-muted-foreground">{r.detail}</p></li>)}
+        </ul>}
+        {take && !running && <button onClick={() => void new Audio(take).play()} className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl bg-secondary py-2 font-bold text-secondary-foreground"><Play className="h-4 w-4" />Ouvir a minha gravação</button>}
+      </div>
+    </details>
   );
 }

@@ -1,3 +1,11 @@
+## Pedido de 17/12/2026 (20:18) — computador e definições
+- [ ] Visual próprio no computador, mantendo o telemóvel: menu lateral, Início em grade e painel de progresso.
+- [ ] Aulas, Teacher Nano, jogos, diálogos e Definições adaptados ao computador; atalhos 1–4 e Enter.
+- [ ] Definições mais curtas, com plano em uma linha, controlos por interruptor e microfone/WhatsApp em “Mais”.
+- [ ] Notificações: estado confirmado, um interruptor, opções esbatidas ao desligar e teste discreto.
+- [ ] Convite de notificações pequeno e flutuante; some ao ativar, recusar ou dispensar.
+- [ ] Testes automáticos e verificação visual em computador e telemóvel; não publicar sem autorização.
+
 ## Pedido de 17/12/2026 (15:31) — Classes 8–16 no modelo da primeira aula
 - [x] Classe 8: igual às Classes 2–7 (pronúncia para todos os itens, frases, provinha e conversa), em português; nenhuma fala nova foi precisa.
 - [x] Classes 9–12 (B1): mesma ordem; explicação e quadro em inglês muito simples, seguidos da explicação portuguesa já gravada.

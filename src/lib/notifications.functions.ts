@@ -51,9 +51,14 @@ export const recordPaymentCheckout = createServerFn({ method: "POST" }).middlewa
   return { ok: true };
 });
 
+export const getRegisteredPushDevice = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth]).inputValidator((input: unknown) => z.object({ endpoint: z.string().url().max(4096).refine(value => new URL(value).protocol === "https:") }).parse(input)).handler(async ({ context, data }) => {
+  const { data: device, error } = await context.supabase.from("push_subscriptions").select("id").eq("user_id", context.userId).eq("endpoint", data.endpoint).maybeSingle();
+  if (error) throw new Error("Não foi possível confirmar este aparelho.");
+  return { registered: !!device };
+});
+
 export const sendTestNotification = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth]).handler(async ({ context }) => {
-  const role = await context.supabase.rpc("has_role", { _user_id: context.userId, _role: "admin" });
-  requireAdminRole(role.data, !!role.error);
+  // Every learner can test only their own devices; no administrator role or other account is involved.
   const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
   const { notifyAccount } = await import("./notifications.server");
   const result = await notifyAccount(supabaseAdmin, context.userId, "admin_test", `admin_test:${crypto.randomUUID()}`, {}, false, false);

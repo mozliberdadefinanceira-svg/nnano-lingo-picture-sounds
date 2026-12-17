@@ -50,7 +50,7 @@ function Games() {
         <div className="flex flex-wrap gap-2"><Button onClick={() => { update((q) => ({ ...q, guidesSeen: guideSeen(q.guidesSeen, `game:${pending}`), gamePlayedAt: new Date().toISOString() })); setG(pending); setPending(null); }}>Começar partida</Button><Button variant="ghost" onClick={() => setPending(null)}>Voltar</Button></div>
       </div>}
       {!g && !pending && (
-        <div className="space-y-3">
+        <div className="game-menu space-y-3">
           <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">🎁 Novos desafios · 100% grátis · sem Lilas</p>
           <Card onClick={() => choose("reading")} emoji="📖" title="Desafio da leitura" text="De palavras a histórias longas: lê, explica e sobe de nível." />
           <Card onClick={() => choose("dictation")} emoji="✍️" title="Ditado" text="Ouve Jennifer ou Francisca e escreve sem IA." />
@@ -81,7 +81,7 @@ function Games() {
 }
 function Card(p: { onClick: () => void; emoji: string; title: string; text: string }) {
   return (
-    <button onClick={p.onClick} className="flex w-full items-center gap-4 rounded-3xl border-2 border-border bg-card p-5 text-left">
+    <button onClick={p.onClick} className="game-card flex w-full items-center gap-4 rounded-3xl border-2 border-border bg-card p-5 text-left">
       <span className="text-4xl">{p.emoji}</span>
       <span><b className="block font-display text-lg">{p.title}</b><span className="text-sm text-muted-foreground">{p.text}</span></span>
     </button>

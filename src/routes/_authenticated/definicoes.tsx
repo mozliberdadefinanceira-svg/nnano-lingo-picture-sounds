@@ -2,31 +2,29 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { UnreadBadge } from "@/components/AreaInbox";
 import { useEffect, useState } from "react";
 import { useQueryClient, useSuspenseQuery } from "@tanstack/react-query";
-import { Volume2, VolumeX } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { countryOf } from "@/lib/account";
 import { flushAndForget } from "@/lib/cloud-sync";
 import { Shell } from "@/components/Shell";
 import { MicCheck } from "@/components/MicCheck";
-import { PlanOffers } from "@/components/PlanOffers";
-import { LaunchOfferBanner } from "@/components/LaunchOfferBanner";
-import { useNow } from "@/lib/launch-offer";
-import { T, LEVELS, gradeName, topicLabel, type Locale } from "@/lib/content";
-import { studentClass } from "@/lib/admin";
-import { useProgress, update, nextLearningTopic } from "@/lib/progress";
+import { T, type Locale } from "@/lib/content";
+import { useProgress, update } from "@/lib/progress";
 import { Button } from "@/components/ui/button";
+import { Switch } from "@/components/ui/switch";
 import { guidanceVoiceOn } from "@/lib/guidance";
 import { checkoutQuery } from "@/lib/checkout-query";
 import { WhatsAppContact } from "@/components/WhatsAppContact";
 import { useLessonAccess } from "@/lib/lesson-access-query";
 import { NotificationSettings } from "@/components/NotificationSettings";
+import { PLAN_LABEL } from "@/lib/plans";
 
 export const Route = createFileRoute("/_authenticated/definicoes")({
   head: () => ({ meta: [
     { title: "Definições — NanoLingo" },
-    { name: "description", content: "O teu perfil, classes, planos, idioma de apoio e preferências de voz no NanoLingo." },
+    { name: "description", content: "O teu perfil, plano, notificações, idioma de apoio e preferências de voz no NanoLingo." },
     { property: "og:title", content: "Definições — NanoLingo" },
-    { property: "og:description", content: "Gere o teu perfil, plano, idioma de apoio e voz do NanoLingo." },
+    { property: "og:description", content: "Gere o teu perfil, plano, notificações, idioma de apoio e voz do NanoLingo." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
   ]}),
@@ -63,47 +61,21 @@ function Account({ part }: { part: "profile" | "exit" }) {
     finally { setLeaving(false); }
   }
   const c = me ? countryOf(me.country) : null;
-  // The contact can be added after skipping the welcome step.
   if (part === "exit") return (
-    <section className="mt-10 border-t border-border pt-6">
-      <WhatsAppContact />
+    <section className="settings-card settings-signout" aria-label="Sair da conta">
       <Button variant="outline" disabled={leaving} onClick={() => void signOut()} className="w-full font-bold text-destructive">{leaving ? "A guardar e sair…" : "Sair da conta"}</Button>
       {exitError && <p role="alert" className="mt-2 text-sm text-destructive">{exitError}</p>}
     </section>
   );
   return (
-    <section className="mb-6 flex items-center gap-4 rounded-2xl border-2 border-border bg-card p-4">
-      <span className="grid size-14 shrink-0 place-items-center rounded-full bg-primary font-display text-2xl font-bold text-primary-foreground">{(me?.name || "?").trim().charAt(0).toUpperCase()}</span>
+    <div className="settings-profile-line">
+      <span className="settings-avatar">{(me?.name || "?").trim().charAt(0).toUpperCase()}</span>
       <div className="min-w-0">
         <p className="truncate font-display text-xl font-bold">{me?.name || "…"}</p>
         <p className="break-all text-sm text-muted-foreground">{me?.contact}</p>
-        <p className="text-xs text-muted-foreground">{c ? `${c.flag} ${c.name} · ☁️ progresso guardado na nuvem` : ""}</p>
+        <p className="text-xs text-muted-foreground">{c ? `${c.flag} ${c.name} · Progresso guardado na nuvem` : ""}</p>
       </div>
-    </section>
-  );
-}
-
-function Classes() {
-  const p = useProgress();
-  const admin = useLessonAccess().data?.isAdmin === true;
-  const current = studentClass(p);
-  const level = LEVELS.find(l => l.n === current);
-  const topic = nextLearningTopic(p) ?? level?.topics.at(-1);
-  return (
-    <section className="mb-8">
-      <h2 className="mb-2 font-bold">As classes</h2>
-      <div className="mb-3 rounded-2xl border-2 border-primary bg-primary/10 p-4">
-        <p className="text-xs font-bold uppercase tracking-wide text-primary">Estás aqui</p>
-        <p className="font-display text-lg font-bold">{gradeName(current, p.locale)} · {level?.title}</p>
-        {topic && <p className="text-sm text-muted-foreground">{topic.emoji} {topicLabel(topic)}</p>}
-      </div>
-      <ol className="grid grid-cols-2 gap-2 sm:grid-cols-5">{LEVELS.map(l => {
-        const done = (p.examsPassed ?? []).includes(l.n), on = l.n === current;
-        return <li key={l.n} className={`rounded-xl border p-2 text-center text-xs ${on ? "border-primary bg-primary/10 font-bold" : done ? "border-border bg-secondary" : "border-border bg-card text-muted-foreground"}`}>
-          <p className="font-bold">{done ? "✅ " : on ? "📍 " : admin ? "🔓 " : "🔒 "}{gradeName(l.n, p.locale)}</p><p className="truncate">{l.title}</p>
-        </li>;
-      })}</ol>
-    </section>
+    </div>
   );
 }
 
@@ -114,97 +86,57 @@ function VoiceControl({ title, description, enabled, onChange }: {
   onChange: (enabled: boolean) => void;
 }) {
   return (
-    <section className="mt-8" aria-labelledby={`voice-${title.toLowerCase().replace(/[^a-z]+/g, "-")}`}>
-      <h2 id={`voice-${title.toLowerCase().replace(/[^a-z]+/g, "-")}`} className="font-bold">{title}</h2>
-      <p className="mt-1 text-sm text-muted-foreground">{description}</p>
-      <div role="group" aria-label={title} className="mt-3 grid grid-cols-2 gap-2">
-        <Button variant={enabled ? "default" : "outline"} aria-pressed={enabled} onClick={() => onChange(true)} className="h-auto whitespace-normal py-3">
-          <Volume2 />Ativar
-        </Button>
-        <Button variant={!enabled ? "default" : "outline"} aria-pressed={!enabled} onClick={() => onChange(false)} className="h-auto whitespace-normal py-3">
-          <VolumeX />Desativar
-        </Button>
-      </div>
-      <p role="status" className="mt-2 text-sm font-semibold">{enabled ? "Ativada" : "Desativada"}</p>
-    </section>
+    <div className="settings-toggle-row">
+      <div><h3>{title}</h3><p>{description}</p><p role="status" className="settings-toggle-state">{enabled ? "Ativada" : "Desativada"}</p></div>
+      <Switch aria-label={title} checked={enabled} onCheckedChange={onChange} />
+    </div>
   );
 }
 
 function Settings() {
   const p = useProgress();
-  const navigate = useNavigate();
   const { data } = useSuspenseQuery(checkoutQuery);
   const admin = useLessonAccess().data?.isAdmin === true;
-  const now = useNow();
-  const pending = data.requests.some(request => request.status === "pending");
   return (
     <Shell>
-      <h1 className="mb-4 font-display text-3xl font-bold">Definições</h1>
-      <Account part="profile" />
-      <Classes />
+      <header className="settings-heading"><h1>Definições</h1><p>Ajusta o NanoLingo ao teu jeito de aprender.</p></header>
+      <div className="settings-grid">
+        <section className="settings-card settings-profile" aria-labelledby="settings-profile">
+          <h2 id="settings-profile" className="settings-group-title">Perfil</h2>
+          <Account part="profile" />
+          <Link to="/planos" search={{}} className="settings-link-row"><span><strong>Plano atual</strong><small>{admin ? "Administrador · acesso completo" : `NanoLingo ${PLAN_LABEL[data.plan]}`}</small></span><span className="settings-link-action">Ver planos<ChevronRight /></span></Link>
+        </section>
 
-      <section aria-labelledby="settings-plans">
-        <h2 id="settings-plans" className="font-display text-2xl font-bold">Planos NanoLingo</h2>
-        <p className="mt-1 text-sm text-muted-foreground">{admin ? "Conta de administrador: acesso completo sem pagamento. As opções servem apenas para consulta." : "Escolhe o plano e faz o pagamento em MT ou R$."}</p>
-        {!admin && <LaunchOfferBanner offer={data.offer} now={now} />}
-        <PlanOffers currentPlan={data.plan} settings={data.settings} pending={pending} offer={data.offer} now={now} onSelect={plan => void navigate({ to: "/planos", search: { plan, step: "method" } })} />
-      </section>
+        <section className="settings-card" aria-labelledby="settings-sound">
+          <h2 id="settings-sound" className="settings-group-title">Som e voz</h2>
+          <VoiceControl title="Voz do NanoLingo" description="Falas do mascote; os áudios das lições continuam." enabled={p.mentorVoice !== false} onChange={enabled => update(q => ({ ...q, mentorVoice: enabled }))} />
+          <VoiceControl title="Orientações faladas" description="Explicações faladas que orientam o aluno." enabled={guidanceVoiceOn(p)} onChange={enabled => update(q => ({ ...q, guidanceVoice: enabled }))} />
+          <VoiceControl title="Não posso falar agora" description="Ouve e toca na resposta, sem microfone." enabled={p.noMic === true} onChange={enabled => update(q => ({ ...q, noMic: enabled }))} />
+          <div className="settings-compact-choice"><div><h3>Ritmo da fala</h3><p>Velocidade das vozes em português e inglês.</p></div><div className="settings-segmented">{([["calm", "Calmo"], ["normal", "Normal"]] as const).map(([pace, label]) => <button key={pace} aria-pressed={(p.speechPace ?? "normal") === pace} onClick={() => update(q => ({ ...q, speechPace: pace }))}>{label}</button>)}</div></div>
+        </section>
 
-      <section className="mt-8" aria-labelledby="support-language">
-        <h2 id="support-language" className="mb-2 font-bold">Idioma de apoio</h2>
-        <div className="space-y-2">
-          {(["mz", "br"] as Locale[]).map((locale) => (
-            <button key={locale} onClick={() => update((q) => ({ ...q, locale }))}
-              className={`flex w-full items-center gap-3 rounded-2xl border-2 p-4 font-semibold ${p.locale === locale ? "border-primary bg-primary/10" : "border-border bg-card"}`}>
-              {locale === "mz" ? "🇲🇿" : "🇧🇷"} {T[locale].settingsLang}
-            </button>
-          ))}
-        </div>
-      </section>
+        <NotificationSettings />
 
-      <NotificationSettings />
+        <section className="settings-card" aria-labelledby="support-language">
+          <h2 id="support-language" className="settings-group-title">Idioma de apoio</h2>
+          <p className="settings-description">A língua usada para explicar e orientar as tuas aulas.</p>
+          <div className="settings-language-options">
+            {(["mz", "br"] as Locale[]).map(locale => (
+              <button key={locale} aria-pressed={p.locale === locale} onClick={() => update(q => ({ ...q, locale }))}>{locale === "mz" ? "🇲🇿" : "🇧🇷"}<span>{T[locale].settingsLang}</span></button>
+            ))}
+          </div>
+        </section>
 
-      <VoiceControl
-        title="Voz do NanoLingo"
-        description="Controla apenas as falas do mascote; os áudios das lições continuam."
-        enabled={p.mentorVoice !== false}
-        onChange={enabled => update(q => ({ ...q, mentorVoice: enabled }))}
-      />
-      <VoiceControl
-        title="Orientações faladas em português"
-        description="Ativa ou desativa as explicações faladas que orientam o aluno."
-        enabled={guidanceVoiceOn(p)}
-        onChange={enabled => update(q => ({ ...q, guidanceVoice: enabled }))}
-      />
+        <section className="settings-card settings-more" aria-labelledby="settings-more">
+          <h2 id="settings-more" className="settings-group-title">Mais</h2>
+          <Link to="/convidar" className="settings-link-row"><span><strong>Convidar amigos</strong><small>Partilha o teu código pessoal.</small></span><UnreadBadge area="partner" /><ChevronRight /></Link>
+          <Link to="/voz" className="settings-link-row"><span><strong>Cápsula da Minha Voz</strong><small>Compara a primeira tentativa com a voz de agora.</small></span><ChevronRight /></Link>
+          <MicCheck lang="en-US" />
+          <details className="settings-disclosure"><summary><span>O teu WhatsApp</span><ChevronRight /></summary><div className="settings-disclosure-content"><WhatsAppContact /></div></details>
+        </section>
 
-      <section className="mt-8" aria-labelledby="speech-pace">
-        <h2 id="speech-pace" className="mb-1 font-bold">Ritmo da fala</h2>
-        <p className="mb-2 text-sm text-muted-foreground">Escolhe a velocidade das vozes em português e inglês.</p>
-        <div className="grid grid-cols-2 gap-2">
-          {([["calm", "🐢 Calmo", "Mais lento e suave"], ["normal", "▶️ Normal", "Velocidade natural"]] as const).map(([pace, label, hint]) => (
-            <button key={pace} aria-pressed={(p.speechPace ?? "normal") === pace} onClick={() => update((q) => ({ ...q, speechPace: pace }))}
-              className={`rounded-2xl border-2 p-3 text-left ${(p.speechPace ?? "normal") === pace ? "border-primary bg-primary/10" : "border-border bg-card"}`}>
-              <span className="block font-semibold">{label}</span><span className="text-xs text-muted-foreground">{hint}</span>
-            </button>
-          ))}
-        </div>
-      </section>
-      <VoiceControl
-        title="Não posso falar agora"
-        description="Os exercícios deixam de usar o microfone: ouves e tocas na resposta certa."
-        enabled={p.noMic === true}
-        onChange={enabled => update(q => ({ ...q, noMic: enabled }))}
-      />
-
-      <MicCheck lang="en-US" />
-      <Link to="/convidar" className="mt-6 flex items-center gap-2 border-t border-border py-4 font-bold text-primary">🎁 Convidar amigos<UnreadBadge area="partner" /></Link>
-      <Link to="/voz" className="block border-t border-border py-4 font-bold text-primary">🎙️ Cápsula da Minha Voz · antes e depois</Link>
-      <div className="mt-8 rounded-2xl bg-secondary p-4">
-        <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Inglês da trilha</p>
-        <p className="mt-1 font-bold">🇺🇸 Inglês americano</p>
-        <p className="text-sm text-muted-foreground">Áudios e expressões priorizam o inglês dos Estados Unidos.</p>
+        <Account part="exit" />
       </div>
-      <Account part="exit" />
     </Shell>
   );
 }

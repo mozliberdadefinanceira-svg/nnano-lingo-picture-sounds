@@ -10,43 +10,64 @@ export function PushPermissionCard({ eligible: forced = false }: { eligible?: bo
   const progress = useProgress();
   const access = useLessonAccess();
   const [dismissed, setDismissed] = useState(true);
+  const [open, setOpen] = useState(false);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   useEffect(() => {
-    // A device that already allowed notifications needs no invitation.
     const allowed = "Notification" in window && Notification.permission === "granted" && !pushPreviewRefused();
-    setDismissed(allowed || localStorage.getItem(accountKey("nanolingo:push-card", localAccountId())) === "dismissed");
+    const refused = "Notification" in window && Notification.permission === "denied";
+    setDismissed(allowed || refused || localStorage.getItem(accountKey("nanolingo:push-card", localAccountId())) === "dismissed");
   }, []);
-  // Shown as soon as the sign-up questions are answered: the first screen of a new account.
   const eligible = forced || !!progress.profile || progress.topicsDone.length > 0 || !!access.data?.trial;
   if (!eligible || dismissed) return null;
 
-  const dismiss = () => { localStorage.setItem(accountKey("nanolingo:push-card", localAccountId()), "dismissed"); setDismissed(true); };
+  const dismiss = () => {
+    localStorage.setItem(accountKey("nanolingo:push-card", localAccountId()), "dismissed");
+    setDismissed(true);
+    setOpen(false);
+  };
   const enable = async () => {
-    setBusy(true); setMessage("");
+    setBusy(true);
+    setMessage("");
     try {
       const result = await enablePushNotifications(navigator.userAgent);
-      if (result === "enabled") { setMessage("Notificações ativadas neste aparelho."); dismiss(); }
-      else if (result === "denied") setMessage("O navegador bloqueou a permissão. Podes ativar nas definições de notificações deste site.");
+      if (result === "enabled") dismiss();
+      else if (result === "denied") dismiss();
       else if (result === "unsupported") setMessage("Este navegador não suporta notificações em segundo plano.");
       else if (result === "error") setMessage("Não foi possível ativar agora. Tenta novamente nas Definições.");
-    } catch { setMessage("Não foi possível ativar agora. O teu estudo continua disponível."); }
-    finally { setBusy(false); }
+    } catch {
+      setMessage("Não foi possível ativar agora. O teu estudo continua disponível.");
+    } finally {
+      setBusy(false);
+    }
   };
 
-  return <section aria-label="Lembretes de estudo" className="relative mb-4 w-full rounded-2xl border-2 border-primary/25 bg-card p-4 text-left shadow-sm">
-    <Button variant="ghost" size="icon" aria-label="Fechar convite de notificações" onClick={dismiss} className="absolute right-1 top-1 size-8 text-muted-foreground"><X /></Button>
-    <div className="flex items-start gap-3 pr-6"><span className="grid size-10 shrink-0 place-items-center rounded-full bg-primary/10 text-primary"><Bell /></span><div>
-      <h2 className="font-display text-lg font-bold">Não percas o teu ritmo no inglês</h2>
-      <p className="mt-1 text-sm text-muted-foreground">Quem recebe um lembrete por dia estuda mais vezes e aprende mais depressa. Ativa agora, leva 2 segundos.</p>
-    </div></div>
-    <ul className="mt-3 grid gap-1.5 text-sm">
-      {["Um lembrete à hora que escolheres, para não perderes a sequência", "Aviso imediato quando o teu pagamento for aprovado", "Novas aulas e ofertas antes de toda a gente"].map(line => <li key={line} className="flex items-start gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" />{line}</li>)}
-    </ul>
-    <p className="mt-2 text-xs text-muted-foreground">Sem spam. Podes desligar quando quiseres nas Definições.</p>
-    {pushPreviewRefused() ? <p role="status" className="mt-3 text-sm font-semibold">As notificações em segundo plano funcionam no app publicado; nesta pré-visualização podes testar as preferências.</p>
-      : isIPhoneWithoutInstalledApp() ? <p role="status" className="mt-3 text-sm font-semibold">No iPhone, instala primeiro: Partilhar → Adicionar ao ecrã principal. Depois abre o app instalado para ativar.</p>
-      : <Button className="mt-3 w-full" disabled={busy} onClick={() => void enable()}>{busy ? "A ativar…" : "Permitir notificações"}</Button>}
-    {message && <p role="status" className="mt-2 text-sm">{message}</p>}
-  </section>;
+  return (
+    <div className="push-permission-float">
+      {open && (
+        <section role="dialog" aria-label="Lembretes de estudo" className="push-permission-popover">
+          <Button variant="ghost" size="icon" aria-label="Fechar convite de notificações" onClick={dismiss} className="absolute right-1 top-1 size-8 text-muted-foreground"><X /></Button>
+          <h2>Não percas o teu ritmo</h2>
+          <p>Um lembrete por dia ajuda-te a estudar mais vezes e a aprender com continuidade.</p>
+          <ul>
+            {["Lembrete à hora que escolheres", "Aviso quando o pagamento for aprovado", "Novas aulas e ofertas em primeira mão"].map(line => (
+              <li key={line}><Check aria-hidden="true" />{line}</li>
+            ))}
+          </ul>
+          <small>Sem spam. Podes mudar quando quiseres nas Definições.</small>
+          {pushPreviewRefused() ? (
+            <p role="status" className="push-permission-note">No app publicado podes ativar as notificações deste aparelho.</p>
+          ) : isIPhoneWithoutInstalledApp() ? (
+            <p role="status" className="push-permission-note">No iPhone: Partilhar → Adicionar ao ecrã principal. Depois abre o app instalado.</p>
+          ) : (
+            <Button className="mt-3 w-full" disabled={busy} onClick={() => void enable()}>{busy ? "A ativar…" : "Permitir notificações"}</Button>
+          )}
+          {message && <p role="status" className="push-permission-note">{message}</p>}
+        </section>
+      )}
+      <button type="button" className="push-permission-trigger" aria-label="Ativar lembretes de estudo" aria-expanded={open} onClick={() => setOpen(value => !value)}>
+        <Bell aria-hidden="true" /><span>Lembretes</span>
+      </button>
+    </div>
+  );
 }

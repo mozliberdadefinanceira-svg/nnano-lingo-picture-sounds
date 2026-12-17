@@ -30,6 +30,7 @@ import { Button } from "@/components/ui/button";
 import { LaunchOfferBanner } from "@/components/LaunchOfferModal";
 import { WhatsAppShare } from "@/components/WhatsAppShare";
 import { StartLessonButton } from "@/components/InstallApp";
+import { DesktopHomePanel } from "@/components/DesktopHomePanel";
 import { hasSkillTracks } from "@/lib/skills";
 import { homeOpened, openHome } from "@/lib/home-start";
 
@@ -112,9 +113,11 @@ function Home() {
 
   return (
     <Shell>
+      <div className="desktop-home-layout">
+        <div className="desktop-home-main">
       <LaunchOfferBanner />
       {p.profile && <p className="mb-4 rounded-2xl bg-secondary p-3 text-sm">{PROMOTIONAL_NOTICE}</p>}
-      <header className="mb-4 flex flex-wrap items-center justify-between gap-3">
+      <header className="home-header mb-4 flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
           <h1 className="font-display text-3xl font-bold text-primary">NanoLingo</h1>
           <p className="text-xs font-semibold text-muted-foreground">Do zero à vida real · inglês americano</p>
@@ -126,7 +129,7 @@ function Home() {
         </div>
       </header>
 
-      <section className="mb-5 border-y-2 border-primary/30 py-4">
+      <section className="home-continue mb-5 border-y-2 border-primary/30 py-4">
         <p className="text-sm font-bold text-primary">{firstLesson ? "Comece por aqui" : `Classe ${activeLevel ?? 10} · O teu próximo passo`}</p>
         <h2 className="mt-1 font-display text-2xl font-bold leading-tight">
           {pendingExercise ? `Exercício ${pendingExercise.part === "meio" ? 1 : 2}` : pendingDefense ? "Hora da defesa!" : pendingTeacher ? "Encontro com o professor" : current ? `${current.emoji} ${topicLabel(current)}` : finished ? "Trilha concluída!" : "Hora do exame!"}
@@ -226,7 +229,7 @@ function Home() {
                 <div className="mb-4 flex items-center gap-3 rounded-2xl bg-muted p-3 text-sm font-semibold text-muted-foreground"><GraduationCap className="h-5 w-5" />Habilidades abrem com a classe</div>
               ))}
               {!open && <p className="mb-3 rounded-2xl bg-muted px-3 py-2 text-xs font-semibold text-muted-foreground">{l.n===2?"Passa na defesa da":"Passa no exame da"} {gradeName(l.n - 1, p.locale)} para praticar estes temas.</p>}
-              <div className="space-y-2">
+              <div className="home-topic-list space-y-2">
                 {l.topics.map((t) => {
                   const tOpen = !!access?.isAdmin || topicUnlocked(p, t.id) || grantedLesson(access, t.id);
                   const inner = (
@@ -267,6 +270,9 @@ function Home() {
           </section>
         );
       })}</div>
+        </div>
+        <DesktopHomePanel />
+      </div>
       {showWarmup && <WarmupCard onDismiss={() => { dismissWarmup(); setShowWarmup(false); }} />}
     </Shell>
   );

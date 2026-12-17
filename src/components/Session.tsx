@@ -85,7 +85,7 @@ function TapPick({ tap, english, onPick }: { tap: { correct: string; options?: s
   return (
     <div className="flex w-full max-w-sm flex-col items-center gap-2">
       <p className="text-center text-sm font-semibold text-muted-foreground">{english ? "Toca na frase em inglês" : "Toca na tradução certa"}</p>
-      {options.map((o) => <button key={o} onClick={() => onPick(o)} className="w-full rounded-2xl border-2 border-border bg-card p-3 text-lg font-semibold active:scale-95">{o}</button>)}
+      {options.map((o) => <button key={o} data-lesson-choice onClick={() => onPick(o)} className="w-full rounded-2xl border-2 border-border bg-card p-3 text-lg font-semibold active:scale-95">{o}</button>)}
       <BackToMic onClick={() => update((q) => ({ ...q, noMic: false }))} />
     </div>
   );
@@ -144,7 +144,7 @@ function VoiceMicButton({ lang, onResult, disabled, answer, practice, autoStart 
         <form className="flex w-full max-w-sm gap-2" onSubmit={(e) => { e.preventDefault(); if (typed.trim()) { onResult([typed.trim()]); setTyped(""); } }}>
           <input autoFocus value={typed} onChange={(e) => setTyped(e.target.value)} placeholder={ui("Escreve o que dirias…")} aria-label={ui("Resposta escrita")}
             className="min-w-0 flex-1 rounded-2xl border-2 border-border bg-card px-4 py-3 text-lg outline-none focus:border-primary" />
-          <button disabled={disabled} className="rounded-2xl bg-primary px-5 font-bold text-primary-foreground disabled:opacity-40">OK</button>
+          <button data-lesson-confirm disabled={disabled} className="rounded-2xl bg-primary px-5 font-bold text-primary-foreground disabled:opacity-40">OK</button>
         </form>)}
         {supported && <BackToMic onClick={() => { keyboardPreferred = false; setKb(false); }} />}
       </div>
@@ -228,7 +228,7 @@ function TapChoices({ step: s, loc, compact, known, onPick }: { step: Step; loc:
       <p className="text-center text-sm font-semibold text-muted-foreground">{english ? "Escreve a expressão em inglês" : "Escreve a tradução em português"}</p>
       <form className="flex w-full gap-2" onSubmit={(event) => { event.preventDefault(); const value = typed.trim(); if (value) onPick(value.toLowerCase() === correct.toLowerCase(), value); }}>
         <input autoFocus value={typed} onChange={(event) => setTyped(event.target.value)} aria-label={ui("Resposta escrita")} className="min-w-0 flex-1 rounded-2xl border-2 border-border bg-card px-4 py-3 outline-none focus:border-primary" />
-        <button className="rounded-2xl bg-primary px-5 font-bold text-primary-foreground">OK</button>
+        <button data-lesson-confirm className="rounded-2xl bg-primary px-5 font-bold text-primary-foreground">OK</button>
       </form>
       <BackToMic onClick={() => update((q) => ({ ...q, noMic: false }))} />
     </div>
@@ -239,7 +239,7 @@ function TapChoices({ step: s, loc, compact, known, onPick }: { step: Step; loc:
       <div className="grid w-full grid-cols-2 gap-2">
         {options.map((o) => (
           <div key={o} className="flex items-stretch gap-1">
-            <button onClick={() => onPick(o === correct, o)} className={`min-w-0 flex-1 rounded-2xl border-2 border-border bg-card ${compact ? "p-2 text-sm" : "p-3"} font-semibold active:scale-95`}>{o}</button>
+            <button data-lesson-choice onClick={() => onPick(o === correct, o)} className={`min-w-0 flex-1 rounded-2xl border-2 border-border bg-card ${compact ? "p-2 text-sm" : "p-3"} font-semibold active:scale-95`}>{o}</button>
             {english && <button onClick={() => speak(o)} aria-label={`Ouvir ${o}`} className="shrink-0 rounded-2xl border-2 border-border bg-card px-2"><Volume2 className="h-4 w-4 text-primary" /></button>}
           </div>
         ))}
@@ -262,7 +262,7 @@ function KeyboardChoices({ answer, english, disabled, onPick }: { answer: string
   return (
     <div className="flex w-full max-w-sm flex-col gap-2">
       <p className="text-center text-sm font-semibold text-muted-foreground">{ui("Toca na resposta certa")}</p>
-      {options.map((o) => <button key={o} disabled={disabled} onClick={() => onPick(o)} className="rounded-2xl border-2 border-border bg-card p-3 text-lg font-semibold active:scale-95 disabled:opacity-40">{o}</button>)}
+      {options.map((o) => <button key={o} data-lesson-choice disabled={disabled} onClick={() => onPick(o)} className="rounded-2xl border-2 border-border bg-card p-3 text-lg font-semibold active:scale-95 disabled:opacity-40">{o}</button>)}
     </div>
   );
 }
@@ -633,7 +633,7 @@ export function Session({ initial, allowHelp = true, requeue = true, timer, supp
           {help.map((o) => {
             const right = o === (wantsPt ? pt : s.word.en);
             return (
-              <button key={o} onClick={() => setPicked(o)}
+              <button key={o} data-lesson-choice onClick={() => setPicked(o)}
                 className={`rounded-2xl border-2 p-3 font-semibold transition ${picked === o ? (right ? "border-success bg-success/10" : "border-destructive bg-destructive/10 animate-[shake_.3s]") : "border-border bg-card"}`}>
                 {o}
               </button>
@@ -662,7 +662,7 @@ export function Session({ initial, allowHelp = true, requeue = true, timer, supp
             <p className="mt-1 text-center text-sm text-muted-foreground">Ouvi: “{confirm.heard}”</p>
             <div className="mt-4 grid grid-cols-3 gap-2">
               {confirm.options.map((o) => (
-                <button key={o} onClick={() => attempt(o === target, confirm.heard)} className="rounded-2xl border-2 border-border bg-secondary p-3 font-semibold text-secondary-foreground">{o}</button>
+                <button key={o} data-lesson-choice onClick={() => attempt(o === target, confirm.heard)} className="rounded-2xl border-2 border-border bg-secondary p-3 font-semibold text-secondary-foreground">{o}</button>
               ))}
             </div>
           </div>
@@ -694,7 +694,7 @@ export function Session({ initial, allowHelp = true, requeue = true, timer, supp
                 <p className={compact ? "font-display text-lg font-bold" : "font-display text-2xl font-bold"}>{target}</p>
               </div>
             ))}
-            {!fb.ok && <Button onClick={next} className={compact ? "mt-1.5 h-9 w-full whitespace-normal py-2 text-xs font-bold" : "mt-4 h-auto w-full whitespace-normal py-3 font-bold"}>
+            {!fb.ok && <Button data-lesson-confirm onClick={next} className={compact ? "mt-1.5 h-9 w-full whitespace-normal py-2 text-xs font-bold" : "mt-4 h-auto w-full whitespace-normal py-3 font-bold"}>
               {topicExam || !requeue ? ui("Continuar") : "Tentar de novo"}<ArrowRight className="h-5 w-5" />
             </Button>}
           </div>

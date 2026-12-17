@@ -290,7 +290,7 @@ export function TeacherNano() {
       <audio ref={audioRef} />
       <audio ref={live.audioRef} />
       {stage === "entry" ? (
-        <div className="flex flex-col gap-5">
+        <div className="teacher-entry flex flex-col gap-5">
           <div className="flex items-start justify-between gap-3">
             <div>
               <h1 className="font-display text-3xl font-bold">🤖 Teacher Nano</h1>
@@ -301,7 +301,7 @@ export function TeacherNano() {
             </Link>
           </div>
 
-          <div className="grid gap-3">
+          <div className="teacher-kind-grid grid gap-3">
             <button
               type="button"
               onClick={() => setKind("learn")}
@@ -369,8 +369,8 @@ export function TeacherNano() {
           </p>
         </div>
       ) : (
-        <div className="flex min-h-0 flex-1 flex-col gap-3">
-          <div className="flex items-center justify-between gap-2">
+        <div className="teacher-room flex min-h-0 flex-1 flex-col gap-3">
+          <div className="teacher-room-header flex items-center justify-between gap-2">
             <button type="button" onClick={leave} className="flex items-center gap-1 text-sm font-semibold text-muted-foreground">
               <ChevronLeft className="h-5 w-5" /> Sair
             </button>
@@ -379,7 +379,7 @@ export function TeacherNano() {
 
           <Face mood={mood} />
 
-          <div className="min-h-0 flex-1 space-y-3 overflow-y-auto rounded-3xl border border-border bg-card p-3">
+          <div className="teacher-messages min-h-0 flex-1 space-y-3 overflow-y-auto rounded-3xl border border-border bg-card p-3">
             {turns.map((turn, i) => (
               <p
                 key={`${i}-${turn.text.slice(0, 8)}`}
@@ -439,7 +439,7 @@ export function TeacherNano() {
             </div>
           ) : (
             <form
-              className="flex items-center gap-2 pb-2"
+              className="teacher-composer flex items-center gap-2 pb-2"
               onSubmit={(e) => {
                 e.preventDefault();
                 if (draft.trim()) void send(draft.trim());
@@ -493,7 +493,7 @@ function Choice({
   onChange: (value: string) => void;
 }) {
   return (
-    <div>
+    <div className="teacher-choice">
       <p className="mb-2 text-sm font-semibold text-muted-foreground">{label}</p>
       <div className="grid grid-cols-2 gap-2">
         {options.map((option) => (
@@ -528,7 +528,7 @@ function Face({ mood }: { mood: Mood }) {
         ? "M 40 42 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0 M 56 42 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0"
         : "M 38 42 a 5 5 0 1 0 10 0 a 5 5 0 1 0 -10 0 M 52 42 a 5 5 0 1 0 10 0 a 5 5 0 1 0 -10 0";
   return (
-    <div className="flex items-center justify-center gap-3 rounded-3xl border border-border bg-card p-3">
+    <div className="teacher-face flex items-center justify-center gap-3 rounded-3xl border border-border bg-card p-3">
       <svg viewBox="0 0 100 100" className="h-16 w-16" aria-hidden>
         <circle cx="50" cy="50" r="46" fill="currentColor" className="text-secondary" />
         <path d={eyes} stroke="currentColor" className="text-primary" strokeWidth="3" fill="none" strokeLinecap="round" />
