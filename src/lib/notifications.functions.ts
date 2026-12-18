@@ -1,4 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
+import { isPushServiceEndpoint } from "./push-endpoint";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 import { requireAdminRole } from "./admin";
@@ -10,7 +11,7 @@ const preferencesSchema = z.object({
   timezone: z.enum(["Africa/Maputo", "America/Sao_Paulo"]),
 });
 const subscriptionSchema = z.object({
-  endpoint: z.string().url().max(4096).refine(value => new URL(value).protocol === "https:"),
+  endpoint: z.string().url().max(4096).refine(isPushServiceEndpoint),
   p256dh: z.string().min(10).max(512), auth: z.string().min(10).max(512), userAgent: z.string().max(500).default(""),
 });
 
@@ -51,7 +52,7 @@ export const recordPaymentCheckout = createServerFn({ method: "POST" }).middlewa
   return { ok: true };
 });
 
-export const getRegisteredPushDevice = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth]).inputValidator((input: unknown) => z.object({ endpoint: z.string().url().max(4096).refine(value => new URL(value).protocol === "https:") }).parse(input)).handler(async ({ context, data }) => {
+export const getRegisteredPushDevice = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth]).inputValidator((input: unknown) => z.object({ endpoint: z.string().url().max(4096).refine(isPushServiceEndpoint) }).parse(input)).handler(async ({ context, data }) => {
   const { data: device, error } = await context.supabase.from("push_subscriptions").select("id").eq("user_id", context.userId).eq("endpoint", data.endpoint).maybeSingle();
   if (error) throw new Error("Não foi possível confirmar este aparelho.");
   return { registered: !!device };

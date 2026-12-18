@@ -1,3 +1,4 @@
+import { isPushServiceEndpoint } from "./push-endpoint";
 // Web Push (RFC 8291 aes128gcm + RFC 8292 VAPID) on Web Crypto and fetch only,
 // because the published server runs on Workers where the Node `web-push` package cannot load.
 import { p256 } from "@noble/curves/nist.js";
@@ -64,6 +65,7 @@ export async function vapidAuthorization(endpoint: string, subject: string, priv
 
 /** Sends one notification; throws PushSendError with the push service status when it is refused. */
 export async function sendWebPush(device: PushDevice, payload: string, options: { ttl: number; subject: string; privateKey: string }): Promise<void> {
+  if (!isPushServiceEndpoint(device.endpoint)) throw new PushSendError(410, "Destination is not a browser push service");
   const [body, authorization] = await Promise.all([encryptPushPayload(device, payload), vapidAuthorization(device.endpoint, options.subject, options.privateKey)]);
   const response = await fetch(device.endpoint, {
     method: "POST",

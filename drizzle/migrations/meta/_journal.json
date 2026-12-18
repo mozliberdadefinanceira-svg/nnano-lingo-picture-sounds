@@ -239,6 +239,13 @@
       "when": 1797542447406,
       "tag": "0033_restrict_lilas_settings_read_to_active_prices",
       "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "7",
+      "when": 1797608492288,
+      "tag": "0034_harden_role_check_and_lilas_requests",
+      "breakpoints": true
     }
   ]
 }

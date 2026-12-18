@@ -6,6 +6,7 @@ import { requireAdminRole, studentSchema } from "./admin";
 import { calculateLilas, lilasPurchaseSchema, PIX_LILAS_KEY } from "./lilas";
 import { firstName, parseMoney } from "./payment-ai";
 import { readPaymentSettings, type PaymentSettings } from "./payments";
+import { PROOF_LINK_SECONDS } from "./plans";
 
 const pricesSchema = z.object({
   textPrice: z.number().int().min(0).max(10000),
@@ -88,14 +89,15 @@ export const submitLilasPurchase = createServerFn({ method: "POST" }).middleware
     const settings = readPaymentSettings(info.data);
     const recipient = recipientFor(settings, data.country, data.method);
     const lilas = calculateLilas(data.amount, data.country);
-    const inserted = await context.supabase.from("lilas_purchase_requests").insert({
+    // Written with the server key: students cannot create requests directly, so the Lilas count always comes from the amount.
+    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+    const inserted = await supabaseAdmin.from("lilas_purchase_requests").insert({
       user_id: context.userId, country: data.country, method: data.method, amount: data.amount, lilas,
       proof_text: data.proofText, proof_path: data.proofPath, recipient_name: recipient,
     }).select("id").single();
     if (inserted.error || !inserted.data) throw new Error(inserted.error?.code === "23505" ? "Já tens um pedido à espera de análise." : "Não foi possível enviar o pedido.");
 
     await (await import("./area-notifications.server")).flushAreaNotificationsQuietly();
-    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
     let note = "IA indisponível; verificação manual pelo administrador.";
     let aiName = "", aiAmount: number | null = null, aiLilas: number | null = null;
     try {
@@ -146,7 +148,7 @@ export const getAdminLilasPanel = createServerFn({ method: "POST" }).middleware(
   const rows = await Promise.all((requests.data ?? []).map(async (row) => {
     let proofUrl = "";
     if (row.proof_path) {
-      const signed = await context.supabase.storage.from("payment-proofs").createSignedUrl(row.proof_path, 3600);
+      const signed = await context.supabase.storage.from("payment-proofs").createSignedUrl(row.proof_path, PROOF_LINK_SECONDS);
       proofUrl = signed.data?.signedUrl ?? "";
     }
     const student = list.find((item) => item.id === row.user_id);

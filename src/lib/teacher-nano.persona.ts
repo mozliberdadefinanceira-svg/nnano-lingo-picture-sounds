@@ -111,3 +111,10 @@ export function teacherNanoOpening(options: { kind: TeacherNanoKind; voice: Teac
     ? `${hello} I'm Teacher Nano, your English friend. ${options.voice === "female" ? "I'm glad you're here." : "Good to see you."} Tell me one thing about your day, in English — a whole sentence if you can.`
     : `${hello} I'm Teacher Nano. ${options.voice === "female" ? "Let's learn something new today." : "Ready to learn something new?"} What would you like to work on: a new word, a sentence, or a question you have?`;
 }
+
+/** The course position told to the tutor is rebuilt on the server from validated values, so a learner cannot add instructions to it. */
+export function teacherLevelNote(level: string | undefined, topicsDone: number | undefined): string {
+  const safeLevel = level && /^[A-Za-z0-9+ -]{1,16}$/.test(level) ? level : "not set";
+  const done = Number.isFinite(topicsDone) ? Math.min(5000, Math.max(0, Math.trunc(topicsDone as number))) : 0;
+  return `Class level: ${safeLevel}; topics finished: ${done}.`;
+}

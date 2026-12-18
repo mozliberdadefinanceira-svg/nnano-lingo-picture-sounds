@@ -6,6 +6,7 @@ import { measureTeacherRecording, teacherWavSpeechSeconds } from "./teacher-nano
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 import { AI_UPDATE_MESSAGE, audioDurationSeconds, INSUFFICIENT_LILAS_MESSAGE, transcriptionText } from "./lilas";
 import {
+  teacherLevelNote,
   teacherNanoInstructions,
   teacherNanoOpening,
   type TeacherNanoKind,
@@ -33,7 +34,8 @@ const turnInput = z.object({
   text: z.string().max(4000).optional(),
   audio: z.string().max(6_000_000).optional(),
   audioMime: z.string().max(60).default("audio/webm"),
-  levelNote: z.string().max(400).optional(),
+  level: z.string().max(40).optional(),
+  topicsDone: z.number().int().min(0).max(5000).optional(),
 });
 
 function fail(message: string): never {
@@ -159,7 +161,7 @@ export const teacherNanoTurn = createServerFn({ method: "POST" })
       mode: "economy",
       voice: data.voice,
       memory,
-      levelNote: data.levelNote,
+      levelNote: teacherLevelNote(data.level, data.topicsDone),
     });
     const input = [...history.map((m) => ({ role: m.role, content: m.content })), { role: "user" as const, content: userText }];
 

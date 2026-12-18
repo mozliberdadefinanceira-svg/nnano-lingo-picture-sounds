@@ -81,7 +81,8 @@ export function TeacherNano() {
   const objectUrls = useRef<string[]>([]);
   const endRef = useRef<HTMLDivElement>(null);
 
-  const levelNote = `Class level: ${progress.profile?.level || "not set"}; topics finished: ${progress.topicsDone.length}.`;
+  const level = progress.profile?.level || undefined;
+  const topicsDone = Math.min(5000, progress.topicsDone.length);
 
   // Premium: the tutor's live voice. The relay owns the session; this hook owns the media.
   const live = useLiveVoice({
@@ -199,7 +200,7 @@ export function TeacherNano() {
       setMood("think");
       try {
         const result = await teacherNanoTurn({
-          data: { threadId, kind, mode, voice, text: audio ? undefined : text, audio, audioMime: "audio/wav", levelNote },
+          data: { threadId, kind, mode, voice, text: audio ? undefined : text, audio, audioMime: "audio/wav", level, topicsDone },
         });
         setTurns((previous) => [
           ...previous,
@@ -217,7 +218,7 @@ export function TeacherNano() {
         setDraft("");
       }
     },
-    [threadId, busy, kind, mode, voice, levelNote, play, queryClient],
+    [threadId, busy, kind, mode, voice, level, topicsDone, play, queryClient],
   );
 
   const stopMic = useCallback(() => {

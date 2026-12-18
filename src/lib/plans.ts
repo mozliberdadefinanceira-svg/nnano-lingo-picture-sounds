@@ -79,3 +79,14 @@ export function maskPixCode(code: string, visible = 18) {
 }
 /** Checkout country follows the chosen method: Pix is paid in Brazil, mobile money in Mozambique. */
 export const countryForMethod = (m: Method): "MZ" | "BR" => (m === "pix" ? "BR" : "MZ");
+
+/** Proof links live only long enough to open the image, so they stop working soon after an administrator loses access. */
+export const PROOF_LINK_SECONDS = 300;
+
+/** True when the saved payment settings point at this exact image file. */
+export function referencesPaymentImage(settings: unknown, path: string): boolean {
+  if (typeof settings === "string") return settings === path;
+  if (Array.isArray(settings)) return settings.some(item => referencesPaymentImage(item, path));
+  if (settings && typeof settings === "object") return Object.values(settings).some(item => referencesPaymentImage(item, path));
+  return false;
+}

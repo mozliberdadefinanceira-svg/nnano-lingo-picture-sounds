@@ -4,13 +4,16 @@ import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 import { requireAdminRole } from "./admin";
 import { paymentDestinationReady, readPaymentSettings } from "./payments";
-import { asPlan, paymentImagePathSchema, paymentRequestSchema, reviewSchema, setPlanSchema } from "./plans";
+import { PROOF_LINK_SECONDS, asPlan, paymentImagePathSchema, referencesPaymentImage, paymentRequestSchema, reviewSchema, setPlanSchema } from "./plans";
 
 export const getPaymentImageUrl = createServerFn({ method: "POST" }).middleware([requireSupabaseAuth])
   .inputValidator((input: unknown) => z.object({ path: paymentImagePathSchema }).parse(input))
-  .handler(async ({ data }) => {
+  .handler(async ({ context, data }) => {
+    // Only images the payment settings actually show to students can be opened.
+    const info = await context.supabase.rpc("student_payment_info");
+    if (info.error || !referencesPaymentImage(info.data, data.path)) throw new Error("Não foi possível abrir a imagem de pagamento.");
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
-    const result = await supabaseAdmin.storage.from("payment-images").createSignedUrl(data.path, 3600);
+    const result = await supabaseAdmin.storage.from("payment-images").createSignedUrl(data.path, 600);
     if (result.error || !result.data?.signedUrl) throw new Error("Não foi possível abrir a imagem de pagamento.");
     const signed = new URL(result.data.signedUrl);
     const publicBase = process.env["VITE_SUPABASE_URL"];
@@ -117,7 +120,7 @@ export const listPaymentRequests = createServerFn({ method: "POST" }).middleware
     const s = list.find(x => x.id === r.user_id);
     let proofUrl = "";
     if (r.proof_path) {
-      const result = await context.supabase.storage.from("payment-proofs").createSignedUrl(r.proof_path, 3600);
+      const result = await context.supabase.storage.from("payment-proofs").createSignedUrl(r.proof_path, PROOF_LINK_SECONDS);
       if (result.error) throw new Error("Não foi possível abrir um comprovativo. Tenta novamente.");
       proofUrl = result.data?.signedUrl ?? "";
     }
